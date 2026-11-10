@@ -1,0 +1,43 @@
+# OS and editor state
+.DS_Store
+.idea/
+.vscode/
+xcuserdata/
+*.xcuserstate
+
+# Build products and test output
+.build/
+.build-device/
+build/
+DerivedData/
+TestResults/
+*.xcresult/
+*.app/
+*.ipa
+*.dSYM/
+
+# Local data, exports and credentials
+data/
+backups/
+exports/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.store
+*.store-*
+rhythm-v1.json
+training-store.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Screenshots are reviewed separately from the initial source import
+/Previews/
+/Documentation/Screenshots/
