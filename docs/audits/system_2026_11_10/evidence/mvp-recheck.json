@@ -1,0 +1,72 @@
+{
+  "source_head": "83b9779b9d65f98f5aba2408efe3f3474fcc9561",
+  "source_python_sha256": "c1e1d81ee45cfad9ffe1975831b2a948f4b281b5284885890ea78395878c69b7",
+  "python": "3.12.6",
+  "packages": {
+    "fastapi": "0.115.8",
+    "sqlalchemy": "2.0.38",
+    "pydantic": "2.10.6",
+    "pytest": "8.3.4",
+    "alembic": "1.14.1"
+  },
+  "copy_only_fix": "nullabe=True -> nullable=True in app/models/protocol.py",
+  "existing_tests": {
+    "exit_code": 0,
+    "summary": "28 passed in 0.46s"
+  },
+  "observations": {
+    "ordinary_goal": {
+      "http": 201,
+      "nutrition_plan": null
+    },
+    "failed_goal_transaction": {
+      "http": 500,
+      "goals_after_request": [
+        {
+          "type": "bulk",
+          "active": false
+        },
+        {
+          "type": "none",
+          "active": true
+        }
+      ],
+      "active_plan_count": 0
+    },
+    "adjustment_real_goal": {
+      "exception": "AttributeError",
+      "message": "'Goal' object has no attribute 'target_weight_change_kg_per_month'"
+    },
+    "adjustment_http": 500,
+    "adjustment_response_schema": {
+      "missing_fields": [
+        [
+          "recommended_callories"
+        ]
+      ]
+    },
+    "duplicate_meal_weekly_totals": {
+      "today_calories": 1000.0,
+      "week_day_calories": 500.0
+    },
+    "recipe_deletion_history": {
+      "http": 204,
+      "entries_before": 2,
+      "entries_after": 0
+    },
+    "read_creates_days": {
+      "http": 200,
+      "rows_before": 0,
+      "rows_after": 7
+    },
+    "protocol_result_fields": {
+      "http": 201,
+      "status": "partial",
+      "actual_value": null,
+      "notes": null,
+      "completion_percent": 0.0
+    }
+  },
+  "original_source_unchanged": true,
+  "original_git_status_unchanged": true
+}

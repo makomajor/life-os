@@ -1,0 +1,5 @@
+# Preserve the archived generated bundle byte for byte, including template literals.
+archive/mac-local-2026-11-10/static/assets/* -diff linguist-generated=true
+
+# Generated verification inventory remains available without dominating PR review.
+docs/collection/2026-11-25/source-manifest.json linguist-generated=true

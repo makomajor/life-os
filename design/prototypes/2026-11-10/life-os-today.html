@@ -1,0 +1,113 @@
+<div id="life-today-designs">
+  <style>
+    #life-today-designs { color-scheme:light dark; --paper:light-dark(#f8f7f4,#202321); --panel:light-dark(#ffffff,#282c29); --ink:light-dark(#26372d,#eef3ee); --quiet:light-dark(#68736c,#adb8af); --line:light-dark(#e2e7df,#404a42); --brand:light-dark(#3e614b,#a7d5b4); --tint:light-dark(#eaf0e6,#334c3a); font:14px/1.5 system-ui,sans-serif; color:var(--ink); }
+    #life-today-designs * { box-sizing:border-box; }
+    #life-today-designs .stage { min-height:740px; }
+    #life-today-designs .app { background:var(--paper); border:1px solid var(--line); border-radius:18px; overflow:hidden; min-height:720px; }
+    #life-today-designs .top { display:flex; align-items:center; gap:24px; padding:22px 28px; border-bottom:1px solid var(--line); background:var(--panel); flex-wrap:wrap; }
+    #life-today-designs .logo { font-weight:650; letter-spacing:-.5px; font-size:19px; margin-right:12px; }
+    #life-today-designs nav { display:flex; gap:18px; flex-wrap:wrap; }
+    #life-today-designs button, #life-today-designs input, #life-today-designs textarea { font:inherit; }
+    #life-today-designs button { cursor:pointer; }
+    #life-today-designs .navitem { background:none; border:0; color:var(--quiet); padding:6px 0; }
+    #life-today-designs .navitem[aria-current] { color:var(--brand); font-weight:650; }
+    #life-today-designs .main { padding:36px 40px 28px; }
+    #life-today-designs .eyebrow { color:var(--quiet); font-size:12px; letter-spacing:.09em; text-transform:uppercase; }
+    #life-today-designs h1 { margin:5px 0 3px; font-size:32px; font-weight:550; letter-spacing:-1px; }
+    #life-today-designs h2 { font-size:15px; font-weight:600; margin:0 0 14px; }
+    #life-today-designs p { margin:0; }
+    #life-today-designs .muted { color:var(--quiet); }
+    #life-today-designs .focus { border-left:3px solid var(--brand); padding:4px 0 4px 18px; margin:26px 0; }
+    #life-today-designs .focus strong { display:block; font-weight:550; font-size:19px; margin-top:4px; }
+    #life-today-designs .columns { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:32px; margin-top:30px; }
+    #life-today-designs .tasks { display:grid; gap:0; }
+    #life-today-designs .task { display:flex; align-items:flex-start; gap:12px; padding:16px 0; border-bottom:1px solid var(--line); cursor:pointer; }
+    #life-today-designs .task input { accent-color:var(--brand); width:19px; height:19px; flex-shrink:0; margin-top:3px; }
+    #life-today-designs .task small { display:block; color:var(--quiet); margin-top:4px; font-size:12px; }
+    #life-today-designs .task:has(input:checked) .tasktitle { text-decoration:line-through; color:var(--quiet); }
+    #life-today-designs .capture { display:flex; gap:8px; margin-top:24px; }
+    #life-today-designs .capture input { min-width:0; width:100%; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:12px; }
+    #life-today-designs .action { border:1px solid var(--line); color:var(--ink); background:var(--panel); border-radius:10px; padding:10px 14px; }
+    #life-today-designs .primary { color:var(--panel); background:var(--ink); border-color:var(--ink); }
+    #life-today-designs .schedule { padding:16px 0; border-bottom:1px solid var(--line); }
+    #life-today-designs .schedule strong { display:block; font-weight:550; }
+    #life-today-designs .schedule .action { margin-top:12px; }
+    #life-today-designs .note { margin-top:24px; color:var(--quiet); font-size:12px; }
+    #life-today-designs .status { color:var(--quiet); font-size:12px; min-height:24px; margin-top:10px; }
+    #life-today-designs .tiles { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:18px; margin-top:26px; }
+    #life-today-designs .tile { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px; }
+    #life-today-designs .hero { background:var(--tint); border-color:transparent; }
+    #life-today-designs .hero h2 { font-size:24px; line-height:1.25; font-weight:550; margin:10px 0 12px; letter-spacing:-.6px; }
+    #life-today-designs .hero .action { margin-top:20px; }
+    #life-today-designs .stack { display:grid; gap:18px; align-content:start; }
+    #life-today-designs .details { background:var(--panel); border:1px solid var(--line); padding:20px; border-radius:12px; margin-top:18px; }
+    #life-today-designs .details[hidden] { display:none; }
+    #life-today-designs .close { margin-top:12px; }
+    #life-today-designs .titleline { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    #life-today-designs .badge { color:var(--brand); font-size:12px; }
+    @media(max-width:650px) { #life-today-designs .main { padding:24px 20px; } #life-today-designs .top { padding:18px 20px; gap:10px; } #life-today-designs nav { gap:14px; } #life-today-designs .logo { width:100%; } #life-today-designs .columns, #life-today-designs .tiles { grid-template-columns:1fr; gap:22px; } #life-today-designs .stage { min-height:1100px; } #life-today-designs .app { min-height:1080px; } #life-today-designs .navitem { min-height:44px; } }
+    @media(prefers-reduced-motion:no-preference) { #life-today-designs .task { transition:opacity .15s; } }
+  </style>
+  <div class="viz-carousel" aria-label="Варианты экрана Сегодня" data-previous-label="Предыдущий" data-next-label="Следующий">
+    <section class="stage" data-variant="Спокойный список" aria-label="Спокойный список">
+      <div class="app" data-design="list">
+        <header class="top"><span class="logo">life os<span class="muted">.</span></span><nav aria-label="Разделы"><button class="navitem" aria-current="page" data-page="Сегодня">Сегодня</button><button class="navitem" data-page="Входящие">Входящие</button><button class="navitem" data-page="Проекты">Проекты</button><button class="navitem" data-page="Обзор">Обзор</button></nav></header>
+        <main class="main">
+          <p class="eyebrow">Вторник · 10 ноября</p><h1>Сегодня</h1><p class="muted">Один день. Несколько важных шагов.</p>
+          <div class="focus"><span class="eyebrow">Главный фокус</span><strong>Подготовка к собеседованию</strong></div>
+          <div class="columns"><section><div class="titleline"><h2>Следующие шаги</h2><span class="badge" data-count>0 из 3</span></div><div class="tasks" data-tasks></div><form class="capture"><input aria-label="Новый шаг" placeholder="Добавить шаг на сегодня…" required maxlength="180"><button class="action" aria-label="Добавить шаг">+</button></form></section>
+          <aside><h2>В течение дня</h2><div class="schedule"><span class="eyebrow">18:00 · Rhythm</span><strong>Силовая тренировка</strong><p class="muted">Обычная база · около 45 минут</p><button class="action" data-detail="training">Посмотреть план</button></div><div class="schedule"><span class="eyebrow">Fuel</span><strong>Дневник питания</strong><button class="action" data-detail="food">Записать питание</button></div></aside></div>
+          <div class="details" hidden></div><p class="status" aria-live="polite"></p><p class="note">Пример дня · изменения остаются в макете</p>
+        </main>
+      </div>
+    </section>
+    <section class="stage" data-variant="День по блокам" aria-label="День по блокам" hidden>
+      <div class="app" data-design="blocks">
+        <header class="top"><span class="logo">life os<span class="muted">.</span></span><nav aria-label="Разделы"><button class="navitem" aria-current="page" data-page="Сегодня">Сегодня</button><button class="navitem" data-page="Входящие">Входящие</button><button class="navitem" data-page="Проекты">Проекты</button><button class="navitem" data-page="Обзор">Обзор</button></nav></header>
+        <main class="main">
+          <p class="eyebrow">Вторник · 10 ноября</p><h1>Твой день, Марк</h1><p class="muted">Есть место для главного.</p>
+          <div class="tiles"><div class="stack"><section class="tile hero"><span class="eyebrow">Главный фокус</span><h2>Подготовка<br>к собеседованию</h2><p class="muted">Начни с одного небольшого шага.</p><button class="action primary" data-start>Разобрать ошибки в FastAPI →</button></section><section class="tile"><div class="titleline"><h2>Следующие шаги</h2><span class="badge" data-count>0 из 3</span></div><div class="tasks" data-tasks></div></section></div>
+          <aside class="stack"><section class="tile"><span class="eyebrow">18:00 · Rhythm</span><h2>Силовая тренировка</h2><p class="muted">Обычная база · около 45 минут</p><div class="schedule"><button class="action" data-detail="training">Посмотреть план</button></div></section><section class="tile"><span class="eyebrow">Fuel</span><h2>Дневник питания</h2><button class="action" data-detail="food">Записать питание</button></section><form class="capture"><input aria-label="Новый шаг" placeholder="Добавить шаг…" required maxlength="180"><button class="action" aria-label="Добавить шаг">+</button></form></aside></div>
+          <div class="details" hidden></div><p class="status" aria-live="polite"></p><p class="note">Пример дня · изменения остаются в макете</p>
+        </main>
+      </div>
+    </section>
+  </div>
+  <script>
+    (() => {
+      const root=document.getElementById('life-today-designs');
+      const defaults=[{id:1,title:'Разобрать обработку ошибок в FastAPI',meta:'Обучение · 30 минут'},{id:2,title:'Подготовить объяснение одного проекта',meta:'Карьера · 20 минут'},{id:3,title:'Прочитать следующую главу',meta:'Чтение · 15 минут'}];
+      let tasks=defaults.map(t=>({...t,done:false}));
+      const saved=window.openai?.widgetState;
+      if(saved?.privateContent?.tasks?.length && saved.privateContent.tasks.every(t=>typeof t.title==='string')) tasks=saved.privateContent.tasks;
+      function persist(){ window.openai?.setWidgetState?.({modelContent:{completed:tasks.filter(t=>t.done).map(t=>t.title),added:tasks.filter(t=>t.id>3).map(t=>t.title)},privateContent:{tasks}})?.catch(()=>{}); }
+      function render(){
+        root.querySelectorAll('[data-tasks]').forEach(list=>{
+          list.replaceChildren();
+          tasks.forEach(task=>{
+            const label=document.createElement('label'); label.className='task';
+            const check=document.createElement('input'); check.type='checkbox'; check.checked=task.done;
+            const span=document.createElement('span'); const title=document.createElement('span'); title.className='tasktitle'; title.textContent=task.title;
+            const small=document.createElement('small'); small.textContent=task.meta;
+            span.append(title,small); label.append(check,span); list.append(label);
+            check.addEventListener('change',()=>{task.done=check.checked;render();persist();});
+          });
+        });
+        root.querySelectorAll('[data-count]').forEach(el=>el.textContent=tasks.filter(t=>t.done).length+' из '+tasks.length);
+      }
+      root.querySelectorAll('.app').forEach(app=>{
+        const status=app.querySelector('.status'); const detail=app.querySelector('.details');
+        const show=(heading,text)=>{detail.replaceChildren();const h=document.createElement('h2');h.textContent=heading; const p=document.createElement('p');p.textContent=text;const close=document.createElement('button');close.className='action close';close.textContent='Закрыть';close.onclick=()=>{detail.hidden=true;}; detail.append(h,p,close);detail.hidden=false;};
+        app.querySelector('.capture').addEventListener('submit',e=>{e.preventDefault();const input=e.target.querySelector('input');if(!input.value.trim())return;tasks.push({id:Date.now(),title:input.value.trim(),meta:'Новый шаг · сегодня',done:false});input.value='';render();persist();status.textContent='Шаг добавлен в оба варианта.';});
+        app.querySelectorAll('[data-detail]').forEach(btn=>btn.addEventListener('click',()=>show(btn.dataset.detail==='training'?'Силовая тренировка · 18:00':'Запись питания',btn.dataset.detail==='training'?'Пример: разминка, приседания, тяга, жим. Подробная запись подходов будет доступна через интеграцию с Rhythm.':'Здесь можно будет быстро добавить приём пищи. Продукты, порции и БЖУ свяжем с Fuel.')));
+        app.querySelectorAll('[data-page]').forEach(btn=>btn.addEventListener('click',()=>{if(btn.dataset.page==='Сегодня'){detail.hidden=true;return;}show(btn.dataset.page,{'Входящие':'Быстро сохранить мысль, ссылку или идею и разобрать позже.','Проекты':'Цель проекта, текущий результат и один следующий шаг.','Обзор':'Результаты недели и изменения плана на следующую.'}[btn.dataset.page]);}));
+        app.querySelector('[data-start]')?.addEventListener('click',()=>{show('Обработка ошибок в FastAPI','Следующий шаг: разобрать один пример HTTPException и объяснить, какой ответ получит клиент.');status.textContent='Открыт пример учебного шага.';});
+        const settings={spacing:16,showFuel:true};
+        const apply=()=>{app.querySelectorAll('.task').forEach(el=>el.style.paddingBlock=settings.spacing+'px');app.querySelector('[data-detail="food"]').closest('.tile, .schedule').hidden=!settings.showFuel;};
+        if(globalThis.Tweak){const tweak=new Tweak({container:app,onChange:apply});tweak.addSlider(settings,'spacing',{label:'Пространство между шагами',min:10,max:24,unit:'px'});tweak.addToggle(settings,'showFuel',{label:'Показывать питание'});}
+      });
+      window.addEventListener('openai:set_globals',e=>{const next=e.detail?.globals?.widgetState?.privateContent?.tasks;if(next?.length && next.every(t=>typeof t.title==='string')){tasks=next;render();}});
+      render();
+    })();
+  </script>
+</div>

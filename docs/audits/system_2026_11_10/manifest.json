@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-10",
+  "status": "audit snapshot; architecture proposed; no deployment or migration performed",
+  "source_directory": "/Users/mako/Workspace/Code/apps/life-os/docs/audits/system_2026_11_10",
+  "files": {
+    "01_AUDIT.md": "c71c549bdff0804ba5f1fe401c870def17f234506c9e10da9494c153fab91219",
+    "02_PRODUCT.md": "d6a8b9ac82ea21452da2fc755240dc94e0dc5b932e73e94b1cb1550208f84f06",
+    "03_ARCHITECTURE.md": "4c0de7951fc6aab2e342876ed9b92351647ad995fa2a78adf349b07c2415a3f0",
+    "04_DATA_MODEL.md": "0a022b1e816e5aa036bdef789f70e84bb4273a95b7bac991f977ad8d8e7946e8",
+    "05_RUNTIME_AND_SYNC.md": "44f081c85432f8ae9200c64228ef965a90b36bab48b833d521fab1b67ceffa21",
+    "06_DELIVERY_PLAN.md": "85f2eaa2e3ca24298e64ebe9cd2debd3aec7e289ae5f1b4f43b1a2647fac85d4",
+    "07_ADR.md": "bbe4503d447c2a0d7951fac9148779a4a8a2264523c9383b809f973f343fddae",
+    "08_SOURCE_REGISTRY.md": "dfdc41e28c464fadcc59ea80e940fbc3171aaf9fa283586ddce3f8b34090cccb",
+    "09_REQUIREMENTS_AND_RISKS.md": "59ebc1e6a044ea3fcd474133bc467c758ce593cfbffd89600ee2a63c020eebc8",
+    "README.md": "91d972883b8e57d9a8d139614109acd0c5d3d7683fe6bc723a9cc28fd133a73a",
+    "evidence/document-index.md": "f5b3ae5f590e0ff649e14bee90ab36fed858305d9d9873d06d19e89f2e150e15",
+    "evidence/github.json": "58e355d02fb2aa6737854740bdea40d311ba53f512cb23c98e2eb1b91e8e93df",
+    "evidence/inventory.json": "9b478c1b71ccccf01460ec0f2397b18ef2f2121fed9a54783114f6967d54d2b4",
+    "evidence/local-fastapi-recheck.json": "753a865ff8b94867dffcdc722a15fee1e5982b515dad3e55629622cd4857ded8",
+    "evidence/mvp-recheck.json": "a68d78e08e56be6b3eb712118a6c2098e38d327c4932730abb3206488f726ed5",
+    "evidence/verification.json": "c87f08e578169488278bce8d6617b653efbc80daa14cd406283f8a47d05a2c1c"
+  }
+}

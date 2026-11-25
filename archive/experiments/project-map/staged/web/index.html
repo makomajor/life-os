@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f5f2">
+    <title>Life OS</title>
+    <script src="/api/translations.js"></script>
+    <script src="/i18n.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="К содержимому">Zum Inhalt</a>
+    <div id="page-progress" class="page-progress" role="progressbar" aria-hidden="true" data-i18n-aria-label="Загрузка"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand" aria-label="Life OS">
+          <span class="brand-mark">L</span>
+          <span class="brand-name">Life OS</span>
+        </div>
+
+        <nav class="main-nav" aria-label="Bereiche" data-i18n-aria-label="Разделы">
+          <button class="nav-button active" data-view="today" aria-current="page">
+            <span data-icon="sun"></span><span data-i18n="Сегодня">Heute</span>
+          </button>
+          <button class="nav-button" data-view="path"><span data-icon="target"></span><span data-i18n="План">Plan</span></button>
+          <button class="nav-button" data-view="journal">
+            <span data-icon="list"></span><span data-i18n="Журнал">Journal</span>
+          </button>
+          <button class="nav-button" data-view="review">
+            <span data-icon="chart"></span><span data-i18n="Обзор">Übersicht</span>
+          </button>
+          <button class="nav-button" data-view="books">
+            <span data-icon="book"></span><span data-i18n="Книги">Bücher</span>
+          </button>
+          <button class="nav-button" data-view="system">
+            <span data-icon="settings"></span><span data-i18n="Настройка">Einstellungen</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer"><span class="local-indicator" aria-hidden="true"></span><span data-i18n="Локальное хранение">Lokal gespeichert</span></div>
+        <button class="sidebar-add primary-command" data-open-capture>
+          <span data-icon="plus"></span><span data-i18n="Добавить">Hinzufügen</span>
+        </button>
+      </aside>
+
+      <main class="workspace" id="main-content" tabindex="-1">
+        <header class="topbar">
+          <div>
+            <p class="date-eyebrow" id="date-eyebrow"></p>
+            <h1 id="view-title" data-i18n="Сегодня">Heute</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-button" id="toggle-theme" type="button" title="Dunkles Design aktivieren" aria-label="Dunkles Design aktivieren"><span data-icon="moon"></span></button>
+            <button class="icon-button search-trigger" id="open-search" title="Suchen" aria-label="Suchen" data-i18n-title="Найти" data-i18n-aria-label="Найти"><span data-icon="search"></span><kbd>/</kbd></button>
+            <div class="date-controls" id="date-controls">
+              <button class="quiet-button today-shortcut hidden" id="go-today" type="button" data-i18n="Сегодня">Heute</button>
+              <button class="icon-button" id="previous-day" title="Vorheriger Tag" aria-label="Vorheriger Tag" data-i18n-title="Предыдущий день" data-i18n-aria-label="Предыдущий день"><span data-icon="chevron-left"></span></button>
+              <input id="active-date" class="date-input" type="date" aria-label="Datum" data-i18n-aria-label="Дата">
+              <button class="icon-button" id="next-day" title="Nächster Tag" aria-label="Nächster Tag" data-i18n-title="Следующий день" data-i18n-aria-label="Следующий день"><span data-icon="chevron-right"></span></button>
+            </div>
+          </div>
+        </header>
+
+        <div class="connection-notice hidden" id="connection-notice" role="status"><span id="connection-message"></span><button class="quiet-button" id="retry-load" type="button"><span data-icon="repeat"></span><span data-i18n="Обновить">Aktualisieren</span></button></div>
+
+        <section class="view active-view" id="view-today" data-view-panel="today">
+          <form id="quick-action-form" class="quick-capture" autocomplete="off">
+            <label for="quick-action-input" data-i18n="Что хочешь сделать?">Was möchtest du erledigen?</label>
+            <div class="quick-capture-row"><input id="quick-action-input" name="name" required maxlength="255" placeholder="Zum Beispiel: eine Aufgabe lösen" data-i18n-placeholder="Например: решить одну задачу"><button class="primary-button" id="quick-action-submit" type="submit"><span data-icon="plus"></span><span data-i18n="Добавить">Hinzufügen</span></button></div>
+            <p id="quick-action-error" class="form-error hidden" role="alert"></p>
+          </form>
+          <section class="focus-band compact-focus" id="focus-band">
+            <div>
+              <span class="section-kicker" data-i18n="Главный фокус">Fokus</span>
+              <h2 id="focus-title" data-i18n="Добавьте активную цель">Aktives Ziel hinzufügen</h2>
+              <p id="focus-detail"></p>
+            </div>
+            <button class="quiet-button" id="focus-action" title="Fokusziel ändern" aria-label="Fokusziel ändern" data-i18n-title="Изменить главную цель" data-i18n-aria-label="Изменить главную цель"><span data-icon="target"></span><span data-i18n="Цель">Ziel</span></button>
+          </section>
+
+          <div class="day-status sr-only" id="growth-pulse" role="status"></div>
+
+
+          <section class="guidance-band" id="guidance-band">
+            <span class="guidance-icon" data-icon="target"></span>
+            <div><span class="section-kicker" data-i18n="Сейчас">Jetzt</span><strong id="guidance-title"></strong><small id="guidance-detail"></small></div>
+            <button class="quiet-button hidden" id="guidance-action"></button>
+          </section>
+
+          <div class="today-grid">
+            <section class="content-section tasks-section">
+              <div class="section-head">
+                <div class="section-title"><h2 data-i18n="Шаги на сегодня">Schritte für heute</h2><span class="section-count" id="plan-count"></span></div>
+                <div class="section-tools">
+                  <button class="icon-button" data-open-item data-default-type="action" title="Einmalige Aufgabe hinzufügen" aria-label="Einmalige Aufgabe hinzufügen" data-i18n-title="Добавить разовое действие" data-i18n-aria-label="Добавить разовое действие"><span data-icon="plus"></span></button>
+                  <div class="segmented" role="tablist" aria-label="Tageszeit" data-i18n-aria-label="Время дня">
+                    <button class="segment active" role="tab" aria-selected="true" data-task-filter="all" data-i18n="Все">Alle</button>
+                    <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-task-filter="morning" title="Morgen" aria-label="Morgen" data-i18n-title="Утро" data-i18n-aria-label="Утро"><span data-icon="sunrise"></span><span data-i18n="Утро">Morgen</span></button>
+                    <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-task-filter="evening" title="Abend" aria-label="Abend" data-i18n-title="Вечер" data-i18n-aria-label="Вечер"><span data-icon="moon"></span><span data-i18n="Вечер">Abend</span></button>
+                  </div>
+                </div>
+              </div>
+              <div id="task-list" class="task-list"></div>
+            </section>
+
+            <section class="content-section day-log-section">
+              <div class="section-head">
+                <div class="section-title"><h2 data-i18n="За день">Tageseinträge</h2><span class="section-count" id="day-log-count"></span></div>
+                <div class="section-tools"><button class="quiet-button session-add" data-open-evidence data-i18n="Занятие">Lerneinheit</button>
+                <button class="icon-button" data-open-log title="Eintrag hinzufügen" aria-label="Eintrag hinzufügen" data-i18n-title="Добавить запись" data-i18n-aria-label="Добавить запись"><span data-icon="plus"></span></button></div>
+              </div>
+              <div id="today-log-list" class="log-list compact-list"></div>
+            </section>
+          </div>
+          <section class="week-adjustment hidden" id="week-adjustment"><span class="section-kicker" data-i18n="Изменение на неделю">Änderung für diese Woche</span><div id="today-experiment"></div><button class="text-button" data-view="review" data-i18n="Обзор">Übersicht</button></section>
+
+          <details class="health-details"><summary data-i18n="Самочувствие и измерения">Befinden und Messwerte</summary>
+          <section class="metric-strip" aria-label="Tagesübersicht" data-i18n-aria-label="Сводка дня">
+            <div class="score-metric">
+              <div class="metric-heading"><span data-i18n="Выполнение">Erledigung</span><strong id="score-value">—</strong></div>
+              <div class="progress-track" id="score-ring" aria-hidden="true"><span id="score-progress"></span></div>
+              <small id="task-metric" data-i18n="0 из 0">0 von 0</small>
+            </div>
+            <button class="metric-block metric-action" data-open-log="nutrition" title="Ernährung erfassen" data-i18n-title="Добавить питание"><span data-i18n="Калории">Kalorien</span><strong id="calorie-metric">0</strong><small id="calorie-target"></small><span class="metric-add" data-icon="plus"></span></button>
+            <button class="metric-block metric-action" data-open-log="workout_set" title="Satz hinzufügen" data-i18n-title="Добавить подход"><span data-i18n="Тренировка">Training</span><strong id="training-metric" data-i18n="0 подходов">0 Sätze</strong><small id="volume-metric"></small><span class="metric-add" data-icon="plus"></span></button>
+            <button class="metric-block metric-action" data-open-log="weight" title="Gewicht erfassen" data-i18n-title="Записать вес"><span data-i18n="Последний вес">Letztes Gewicht</span><strong id="weight-metric">—</strong><small id="weight-date"></small><span class="metric-add" data-icon="plus"></span></button>
+          </section>
+
+          </details>
+        </section>
+
+        <section class="view" id="view-path" data-view-panel="path">
+          <section class="content-section path-section"><div class="section-head"><div class="section-title"><h2 data-i18n="Цели">Ziele</h2><span class="section-count" id="plan-goal-count"></span></div><button class="quiet-button" data-open-item data-default-type="goal"><span data-icon="plus"></span><span data-i18n="Цель">Ziel</span></button></div><div id="plan-goals" class="path-cards"></div></section>
+          <section class="content-section path-section"><div class="section-head"><div class="section-title"><h2 data-i18n="Привычки">Gewohnheiten</h2><span class="section-count" id="plan-practice-count"></span></div><button class="quiet-button" data-open-item data-default-type="routine"><span data-icon="plus"></span><span data-i18n="Добавить привычку">Gewohnheit hinzufügen</span></button></div><div id="path-practices" class="path-cards"></div></section>
+          <section class="content-section path-section"><div class="section-head"><div class="section-title"><h2 data-i18n="Разовые действия">Einmalige Aufgaben</h2><span class="section-count" id="plan-action-count"></span></div><button class="quiet-button" data-open-item data-default-type="action"><span data-icon="plus"></span><span data-i18n="Действие">Aufgabe</span></button></div><div id="plan-actions" class="log-list"></div></section>
+          <details class="results-history"><summary data-i18n="Результаты занятий за 90 дней">Lernergebnisse aus 90 Tagen</summary><div id="path-evidence"></div></details>
+        </section>
+
+        <section class="view" id="view-journal" data-view-panel="journal">
+          <div class="journal-toolbar">
+            <div class="filter-chips" id="journal-filters">
+              <button class="filter-chip active" data-log-filter="all" data-i18n="Все">Alle</button>
+              <button class="filter-chip" data-log-filter="evidence" data-i18n="Результаты">Ergebnisse</button>
+              <button class="filter-chip" data-log-filter="checkin" data-i18n="Состояние">Befinden</button>
+              <button class="filter-chip" data-log-filter="nutrition" data-i18n="Питание">Ernährung</button>
+              <button class="filter-chip" data-log-filter="workout_set" data-i18n="Тренировки">Training</button>
+              <button class="filter-chip" data-log-filter="weight" data-i18n="Вес">Gewicht</button>
+              <button class="filter-chip" data-log-filter="reading" data-i18n="Чтение">Lesen</button>
+              <button class="filter-chip" data-log-filter="weekly_review" data-i18n="Итоги">Rückblicke</button>
+              <button class="filter-chip" data-log-filter="note" data-i18n="Заметки">Notizen</button>
+            </div>
+            <button class="add-button" data-open-log><span data-icon="plus"></span><span data-i18n="Запись">Eintrag</span></button>
+          </div>
+          <section class="content-section journal-section">
+            <div id="journal-list" class="log-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-review" data-view-panel="review">
+          <section class="content-section adjustment-section"><div class="section-head"><h2 data-i18n="Изменения привычек">Gewohnheiten anpassen</h2><button class="quiet-button" data-open-adjustment><span data-icon="plus"></span><span data-i18n="Попробовать изменение">Änderung testen</span></button></div><div id="adjustments-list"></div></section>
+          <section class="review-summary" id="review-summary"></section>
+          <div class="review-action-grid">
+            <section class="content-section review-assistant-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="По фактам">Aus Ihren Daten</span><h2 data-i18n="Наблюдения">Beobachtungen</h2></div></div>
+              <div id="review-signals" class="review-signals"></div>
+            </section>
+            <section class="content-section weekly-review-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="Решение">Entscheidung</span><h2 data-i18n="Итог недели">Wochenrückblick</h2></div><button class="quiet-button" id="open-weekly-review"><span data-icon="check"></span><span data-i18n="Подвести итог">Rückblick erstellen</span></button></div>
+              <div id="weekly-review-latest" class="weekly-review-latest"></div>
+            </section>
+          </div>
+          <div class="review-grid">
+            <section class="content-section chart-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="7 дней">7 Tage</span><h2 data-i18n="Ритм">Rhythmus</h2></div></div>
+              <div id="rhythm-chart" class="bar-chart" aria-label="Erledigung in 7 Tagen" data-i18n-aria-label="Выполнение за 7 дней"></div>
+            </section>
+            <section class="content-section chart-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="90 дней">90 Tage</span><h2 data-i18n="Вес">Gewicht</h2></div></div>
+              <div class="canvas-wrap"><canvas id="weight-chart" width="720" height="260"></canvas><div id="weight-empty" class="empty-state"></div></div>
+            </section>
+          </div>
+          <div class="review-detail-grid">
+            <section class="content-section review-detail-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="7 дней">7 Tage</span><h2 data-i18n="Питание">Ernährung</h2></div></div>
+              <div id="nutrition-review" class="nutrition-review"></div>
+            </section>
+            <section class="content-section review-detail-section">
+              <div class="section-head"><div><span class="section-kicker" data-i18n="30 дней">30 Tage</span><h2 data-i18n="Упражнения">Übungen</h2></div></div>
+              <div id="training-review" class="training-review"></div>
+            </section>
+          </div>
+          <section class="content-section state-review-section">
+            <div class="section-head"><div><span class="section-kicker" data-i18n="7 дней">7 Tage</span><h2 data-i18n="Состояние">Befinden</h2></div><button class="icon-button" data-open-log="checkin" title="Befinden erfassen" aria-label="Befinden erfassen" data-i18n-title="Отметить состояние" data-i18n-aria-label="Отметить состояние"><span data-icon="plus"></span></button></div>
+            <div id="state-review" class="state-review"></div>
+          </section>
+          <section class="content-section routine-stats-section">
+            <div class="section-head"><div><span class="section-kicker" data-i18n="30 дней">30 Tage</span><h2 data-i18n="Привычки и добавки">Routinen und Supplements</h2></div></div>
+            <div id="routine-stats-list" class="routine-stats-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-books" data-view-panel="books">
+          <div class="books-toolbar">
+            <div class="search-box"><span data-icon="search"></span><input id="book-search" type="search" placeholder="Buch suchen" aria-label="Buch suchen" data-i18n-placeholder="Найти книгу" data-i18n-aria-label="Найти книгу"></div>
+            <div class="segmented book-filters" role="tablist" aria-label="Buchstatus" data-i18n-aria-label="Статус книги">
+              <button class="segment active" role="tab" aria-selected="true" data-book-filter="all" data-i18n="Все">Alle</button>
+              <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-book-filter="started" data-i18n="Начато">Angefangen</button>
+              <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-book-filter="progress" data-i18n="В процессе">In Arbeit</button>
+              <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-book-filter="done" data-i18n="Завершено">Abgeschlossen</button>
+            </div>
+            <button class="add-button" data-open-item data-default-type="book"><span data-icon="plus"></span><span data-i18n="Книга">Buch</span></button>
+          </div>
+          <section class="book-summary" id="book-summary" aria-label="Buchübersicht" data-i18n-aria-label="Сводка по книгам"></section>
+          <section class="content-section books-section">
+            <div id="book-list" class="book-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-system" data-view-panel="system">
+          <section class="preferences-band settings-card" aria-labelledby="preferences-title">
+            <h2 id="preferences-title" data-i18n="Darstellung">Darstellung</h2>
+            <label><span data-i18n="Sprache">Sprache</span><select id="language-preference"><option value="de">Deutsch</option><option value="en">English</option><option value="ru">Русский</option></select></label>
+            <label><span data-i18n="Design">Design</span><select id="theme-preference"><option value="system" data-i18n="System">System</option><option value="light" data-i18n="Hell">Hell</option><option value="dark" data-i18n="Dunkel">Dunkel</option></select></label>
+          </section>
+          <div class="library-toolbar">
+            <div class="search-box"><span data-icon="search"></span><input id="library-search" type="search" placeholder="Suche" aria-label="Suche" data-i18n-placeholder="Поиск" data-i18n-aria-label="Поиск"></div>
+            <select id="library-type" aria-label="Typ" data-i18n-aria-label="Тип">
+              <option value="all" data-i18n="Все типы">Alle Typen</option><option value="goal" data-i18n="Цели">Ziele</option><option value="action" data-i18n="Разовые действия">Einmalige Aufgaben</option><option value="routine" data-i18n="Рутины">Routinen</option>
+              <option value="supplement" data-i18n="Добавки">Supplements</option><option value="exercise" data-i18n="Упражнения">Übungen</option>
+              <option value="food" data-i18n="Продукты и блюда">Lebensmittel und Gerichte</option>
+            </select>
+            <div class="segmented system-status" role="tablist" aria-label="Elementstatus" data-i18n-aria-label="Состояние элементов">
+              <button class="segment active" role="tab" aria-selected="true" data-system-status="active" data-i18n="Активные">Aktiv</button>
+              <button class="segment" role="tab" tabindex="-1" aria-selected="false" data-system-status="archived" data-i18n="Архив">Archiv</button>
+            </div>
+            <button class="add-button" data-open-item><span data-icon="plus"></span><span data-i18n="Добавить">Hinzufügen</span></button>
+          </div>
+          <section class="content-section library-section">
+            <div id="library-list" class="library-list"></div>
+          </section>
+          <section class="data-band">
+            <div><span class="section-kicker" data-i18n="Под вашим контролем">Unter Ihrer Kontrolle</span><h2 data-i18n="Данные">Daten</h2><p id="backup-status"></p></div>
+            <div class="data-actions">
+              <button class="quiet-button" id="backup-button"><span data-icon="shield"></span><span data-i18n="Копия">Sicherung</span></button>
+              <button class="quiet-button" id="import-button"><span data-icon="upload"></span><span data-i18n="Импорт">Import</span></button>
+              <a class="quiet-button" href="/api/export.json" download><span data-icon="download"></span><span>JSON</span></a>
+              <a class="quiet-button" href="/api/export.csv" download><span data-icon="table"></span><span>CSV</span></a>
+            </div>
+          </section>
+          <input id="import-file" class="hidden" type="file" accept="application/json,.json">
+          <section class="content-section backup-section">
+            <div class="section-head"><div><span class="section-kicker" data-i18n="Страховка">Absicherung</span><h2 data-i18n="Резервные копии">Sicherungen</h2></div><span class="section-count" id="backup-count"></span></div>
+            <div id="backup-list" class="backup-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <button class="mobile-add" id="mobile-add" data-open-capture aria-label="Hinzufügen" data-i18n-aria-label="Добавить"><span data-icon="plus"></span></button>
+
+    <dialog id="search-dialog" aria-labelledby="search-dialog-title" class="app-dialog search-dialog">
+      <div class="search-dialog-body">
+        <div class="dialog-head"><div><span class="section-kicker" data-i18n="Везде">Überall</span><h2 id="search-dialog-title" data-i18n="Поиск">Suche</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Schließen" data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+        <label class="search-dialog-input"><span data-icon="search"></span><input id="global-search-input" type="search" maxlength="120" autocomplete="off" placeholder="Ziele, Aufgaben, Einträge, Bücher" aria-label="In Life OS suchen" data-i18n-placeholder="Цели, действия, записи, книги" data-i18n-aria-label="Поиск по Life OS"></label>
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+      </div>
+    </dialog>
+
+    <dialog id="log-dialog" aria-labelledby="log-dialog-title" class="app-dialog">
+      <form id="log-form" method="dialog">
+        <div class="dialog-head"><div><span class="section-kicker" id="log-dialog-kicker" data-i18n="Дневник">Journal</span><h2 id="log-dialog-title" data-i18n="Новая заметка">Neue Notiz</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Schließen" data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+        <input type="hidden" name="id">
+        <div class="type-picker" id="log-type-picker" role="radiogroup" aria-label="Eintragstyp" data-i18n-aria-label="Тип записи"></div>
+        <div class="capture-date-row">
+          <label><span data-i18n="Дата">Datum</span><input name="log_date" type="date" required></label>
+        </div>
+
+        <div class="log-section" id="log-section-note" data-log-section="note">
+          <label class="input-label"><span data-i18n="Что важно зафиксировать?">Was möchten Sie festhalten?</span><textarea name="note_body" rows="6" maxlength="2000" placeholder="Gedanke, Ereignis, Entscheidung …" required data-i18n-placeholder="Мысль, событие, решение..."></textarea></label>
+        </div>
+
+        <div class="log-section hidden" id="log-section-weight" data-log-section="weight">
+          <div class="measure-input"><label><span data-i18n="Вес">Gewicht</span><input name="weight_value" type="number" min="1" max="500" step="0.1" inputmode="decimal" required></label><span data-i18n="кг">kg</span></div>
+          <label class="input-label"><span data-i18n="Комментарий">Kommentar</span><textarea name="weight_notes" rows="3" maxlength="2000" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+        </div>
+
+        <div class="log-section hidden" id="log-section-checkin" data-log-section="checkin">
+          <div class="checkin-grid">
+            <label class="checkin-measure"><span data-i18n="Сон, часов">Schlaf, Stunden</span><input name="sleep_hours" type="number" min="0" max="24" step="0.1" inputmode="decimal" placeholder="7.5"></label>
+            <fieldset class="rating-field"><legend data-i18n="Качество сна">Schlafqualität</legend><div class="rating-picker">
+              <label><input type="radio" name="sleep_quality" value="" aria-label="Keine Angabe" data-i18n-aria-label="Не указывать"><span>—</span></label><label><input type="radio" name="sleep_quality" value="1"><span>1</span></label><label><input type="radio" name="sleep_quality" value="2"><span>2</span></label><label><input type="radio" name="sleep_quality" value="3"><span>3</span></label><label><input type="radio" name="sleep_quality" value="4"><span>4</span></label><label><input type="radio" name="sleep_quality" value="5"><span>5</span></label>
+            </div></fieldset>
+            <fieldset class="rating-field"><legend data-i18n="Энергия">Energie</legend><div class="rating-picker">
+              <label><input type="radio" name="energy" value="" aria-label="Keine Angabe" data-i18n-aria-label="Не указывать"><span>—</span></label><label><input type="radio" name="energy" value="1"><span>1</span></label><label><input type="radio" name="energy" value="2"><span>2</span></label><label><input type="radio" name="energy" value="3"><span>3</span></label><label><input type="radio" name="energy" value="4"><span>4</span></label><label><input type="radio" name="energy" value="5"><span>5</span></label>
+            </div></fieldset>
+            <fieldset class="rating-field"><legend data-i18n="Настроение">Stimmung</legend><div class="rating-picker">
+              <label><input type="radio" name="mood" value="" aria-label="Keine Angabe" data-i18n-aria-label="Не указывать"><span>—</span></label><label><input type="radio" name="mood" value="1"><span>1</span></label><label><input type="radio" name="mood" value="2"><span>2</span></label><label><input type="radio" name="mood" value="3"><span>3</span></label><label><input type="radio" name="mood" value="4"><span>4</span></label><label><input type="radio" name="mood" value="5"><span>5</span></label>
+            </div></fieldset>
+            <label class="checkin-notes full-field"><span data-i18n="Комментарий">Kommentar</span><textarea name="checkin_notes" rows="3" maxlength="2000" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+          </div>
+        </div>
+
+        <div class="log-section hidden" id="log-section-nutrition" data-log-section="nutrition">
+          <div class="form-grid">
+            <div class="quick-entry full-field hidden" id="nutrition-recent">
+              <span data-i18n="Недавнее">Zuletzt verwendet</span>
+              <div class="quick-entry-list" id="nutrition-recent-list"></div>
+            </div>
+            <label class="full-field"><span data-i18n="Что было">Was gab es?</span><input name="nutrition_title" maxlength="255" placeholder="Zum Beispiel Frühstück" required data-i18n-placeholder="Например, завтрак"></label>
+            <label><span id="nutrition-item-label" data-i18n="Продукт или блюдо">Lebensmittel oder Gericht</span><select name="nutrition_item_id"><option value="" data-i18n="Не выбирать">Keine Auswahl</option></select></label>
+            <label><span id="nutrition-quantity-label" data-i18n="Количество, г">Menge, g</span><input name="nutrition_quantity" type="number" min="0.01" step="any" inputmode="decimal" placeholder="0"></label>
+            <div class="macro-fields full-field" id="macro-fields">
+              <label><span data-i18n="Ккал">Kcal</span><input name="calories" type="number" min="0" step="0.1" inputmode="decimal"></label>
+              <label><span data-i18n="Белок, г">Eiweiß, g</span><input name="protein" type="number" min="0" step="0.1" inputmode="decimal"></label>
+              <label><span data-i18n="Жиры, г">Fett, g</span><input name="fat" type="number" min="0" step="0.1" inputmode="decimal"></label>
+              <label><span data-i18n="Углеводы, г">Kohlenhydrate, g</span><input name="carbs" type="number" min="0" step="0.1" inputmode="decimal"></label>
+            </div>
+            <p class="calculation-note full-field hidden" id="nutrition-calculation" role="status"></p>
+            <label class="toggle-control full-field hidden" id="save-meal-option"><input name="save_as_meal" type="checkbox"><span data-i18n="Сохранить как готовое блюдо">Als Gericht speichern</span></label>
+            <label class="full-field"><span data-i18n="Комментарий">Kommentar</span><textarea name="nutrition_notes" rows="3" maxlength="2000" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+          </div>
+        </div>
+
+        <div class="log-section hidden" id="log-section-workout" data-log-section="workout_set">
+          <div class="form-grid">
+            <label><span data-i18n="Упражнение">Übung</span><select name="workout_item_id"><option value="" data-i18n="Не выбирать">Keine Auswahl</option></select></label>
+            <label><span data-i18n="Название">Name</span><input name="workout_title" maxlength="255" placeholder="Zum Beispiel Kniebeugen" required data-i18n-placeholder="Например, присед"></label>
+            <div class="workout-fields full-field" id="workout-fields">
+              <label><span data-i18n="Вес, кг">Gewicht, kg</span><input name="weight" type="number" min="0" step="0.25" inputmode="decimal"></label>
+              <label><span data-i18n="Повторы">Wiederholungen</span><input name="reps" type="number" min="1" step="1" inputmode="numeric" required></label>
+              <label>RPE<input name="rpe" type="number" min="1" max="10" step="0.5" inputmode="decimal"></label>
+              <label><span data-i18n="Подход №">Satz Nr.</span><input name="set_number" type="number" min="1" step="1" inputmode="numeric"></label>
+            </div>
+            <button class="repeat-button quiet-button full-field hidden" id="repeat-workout" type="button"><span data-icon="repeat"></span><span data-i18n="Повторить последний подход">Letzten Satz wiederholen</span></button>
+            <label class="full-field"><span data-i18n="Комментарий">Kommentar</span><textarea name="workout_notes" rows="2" maxlength="2000" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+          </div>
+        </div>
+
+        <div class="log-section hidden" id="log-section-reading" data-log-section="reading">
+          <div class="form-grid">
+            <label><span data-i18n="Книга">Buch</span><select name="reading_item_id"><option value="" data-i18n="Не выбирать">Keine Auswahl</option></select></label>
+            <label><span data-i18n="Название">Name</span><input name="reading_title" maxlength="255" placeholder="Was haben Sie gelesen?" required data-i18n-placeholder="Что читали"></label>
+            <label><span data-i18n="За этот раз, страниц">Seiten dieser Sitzung</span><input name="pages" type="number" min="0" step="1" inputmode="numeric"></label>
+            <p class="calculation-note full-field hidden" id="reading-progress" role="status"></p>
+            <label class="toggle-control full-field" id="save-book-option"><input name="save_as_book" type="checkbox" checked><span data-i18n="Добавить в раздел «Книги»">Zu „Bücher“ hinzufügen</span></label>
+            <label class="full-field"><span data-i18n="Заметка">Notiz</span><textarea name="reading_notes" rows="4" maxlength="2000" placeholder="Kerngedanke oder Zitat in eigenen Worten" data-i18n-placeholder="Главная мысль или цитата своими словами"></textarea></label>
+          </div>
+        </div>
+        <p class="form-error hidden" role="alert"></p>
+        <div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="quiet-button hidden" id="log-save-again" type="button"><span data-icon="plus"></span><span data-i18n="Ещё подход">Weiterer Satz</span></button><button class="primary-button" id="log-submit" type="submit"><span data-icon="check"></span><span data-i18n="Добавить">Hinzufügen</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog id="adjustment-dialog" class="app-dialog" aria-labelledby="adjustment-title"><form id="adjustment-form" method="dialog">
+      <div class="dialog-head"><h2 id="adjustment-title" data-i18n="Попробовать изменение">Änderung testen</h2><button class="icon-button" type="button" data-close-dialog data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+      <div class="review-form-fields">
+        <label><span data-i18n="Привычка">Gewohnheit</span><select name="item_id" required></select></label>
+        <label><span data-i18n="Что изменить">Was ändern</span><select name="field"><option value="cue" data-i18n="Когда начинать">Wann beginnen</option><option value="minimum" data-i18n="Минимальный объём">Mindestumfang</option><option value="environment" data-i18n="Что подготовить">Vorbereitung</option><option value="next_step" data-i18n="Следующий шаг">Nächster Schritt</option><option value="scheduled_time" data-i18n="Точное время">Uhrzeit</option></select></label>
+        <p class="current-setting" id="adjustment-current"></p>
+        <label><span data-i18n="Новый вариант">Neue Einstellung</span><input name="after" required maxlength="600"></label>
+        <label><span data-i18n="Что мешает сейчас">Was steht im Weg</span><textarea name="obstacle" rows="2" maxlength="1200"></textarea></label>
+        <label><span data-i18n="Как проверить результат">Wie prüfen</span><textarea name="criterion" rows="2" required maxlength="1200"></textarea></label>
+        <label><span data-i18n="Дата проверки">Prüfdatum</span><input name="review_date" type="date" required></label>
+      </div><p class="form-error hidden" role="alert"></p>
+      <div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="primary-button" type="submit" data-i18n="Применить и проверить">Anwenden und prüfen</button></div>
+    </form></dialog>
+    <dialog id="adjustment-result-dialog" class="app-dialog" aria-labelledby="adjustment-result-title"><form id="adjustment-result-form" method="dialog">
+      <div class="dialog-head"><h2 id="adjustment-result-title" data-i18n="Результат изменения">Ergebnis der Änderung</h2><button class="icon-button" type="button" data-close-dialog data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+      <input name="id" type="hidden"><p id="adjustment-result-context" class="current-setting"></p>
+      <div class="review-form-fields"><label><span data-i18n="Наблюдения">Beobachtungen</span><textarea name="result" rows="3" maxlength="1200"></textarea></label><label><span data-i18n="Решение">Entscheidung</span><select name="decision"><option value="keep" data-i18n="Оставить">Beibehalten</option><option value="revert" data-i18n="Вернуть прежний вариант">Vorherige Einstellung wiederherstellen</option><option value="adapt" data-i18n="Изменить ещё раз">Erneut anpassen</option></select></label></div>
+      <p class="form-error hidden" role="alert"></p><div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="primary-button" type="submit" data-i18n="Сохранить">Speichern</button></div>
+    </form></dialog>
+
+    <dialog id="evidence-dialog" class="app-dialog" aria-labelledby="evidence-title">
+      <form id="evidence-form" method="dialog">
+        <div class="dialog-head"><div><span class="section-kicker" data-i18n="Занятие">Beleg deiner Entwicklung</span><h2 id="evidence-title" data-i18n="Записать результат">Ergebnis festhalten</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Schließen" data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+        <input name="id" type="hidden">
+        <div class="form-grid">
+          <label><span data-i18n="Дата">Datum</span><input name="log_date" type="date" required></label>
+          <label><span data-i18n="Связь">Richtung</span><select name="item_id"></select></label>
+          <label class="full-field"><span data-i18n="Что сделано">Was habe ich geschafft oder verstanden?</span><input name="title" required maxlength="255" placeholder="Eine Funktion ohne Vorlage geschrieben" data-i18n-placeholder="Написал функцию без подсказки"></label>
+          <label class="full-field"><span data-i18n="Результат или заметка">Woran lässt sich das erkennen?</span><textarea name="notes" required rows="4" maxlength="2000" placeholder="Ergebnis, eigene Erklärung oder Link zur Arbeit" data-i18n-placeholder="Результат, объяснение своими словами или ссылка на работу"></textarea></label>
+          <label class="full-field"><span data-i18n="Следующий шаг">Nächster kleiner Schritt</span><textarea name="next_step" rows="2" maxlength="600" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+          <label class="toggle-control full-field"><input name="update_next_step" type="checkbox" checked><span data-i18n="Сохранить следующий шаг у привычки">Nächsten Schritt für die Gewohnheit speichern</span></label>
+        </div><p class="form-error hidden" role="alert"></p>
+        <div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="primary-button" id="evidence-submit" type="submit"><span data-icon="check"></span><span data-i18n="Сохранить">Speichern</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog id="weekly-review-dialog" aria-labelledby="weekly-review-title" class="app-dialog weekly-review-dialog">
+      <form id="weekly-review-form" method="dialog">
+        <div class="dialog-head"><div><span class="section-kicker" data-i18n="7 дней">7 Tage</span><h2 id="weekly-review-title" data-i18n="Итог недели">Wochenrückblick</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Schließen" data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+        <input type="hidden" name="id">
+        <input type="hidden" name="period_start">
+        <input type="hidden" name="period_end">
+        <div class="weekly-review-summary" id="weekly-review-summary"></div>
+        <p class="previous-experiment" id="weekly-review-previous"></p>
+        <div class="review-form-fields">
+          <label><span data-i18n="Что показало прошлое изменение?">Was hat die letzte Änderung bewirkt?</span><textarea name="experiment_result" rows="2" maxlength="1200" data-i18n-placeholder="Что получилось? Сохранить, изменить или отказаться?" placeholder="Was ist passiert? Beibehalten, anpassen oder verwerfen?"></textarea></label>
+          <label><span data-i18n="Что помогло двигаться?">Was hat Sie weitergebracht?</span><textarea name="worked" rows="3" maxlength="1200" placeholder="Konkrete Handlungen, Bedingungen oder Entscheidungen" data-i18n-placeholder="Конкретные действия, условия или решения"></textarea></label>
+          <label><span data-i18n="Что мешало?">Was hat Sie behindert?</span><textarea name="obstacle" rows="3" maxlength="1200" placeholder="Beobachtungen, ohne Selbstbewertung" data-i18n-placeholder="Без самооценки — только наблюдение"></textarea></label>
+          <label><span data-i18n="Что изменить на следующей неделе?">Was soll sich nächste Woche ändern?</span><textarea name="adjustment" rows="4" maxlength="1200" placeholder="Eine realistische Änderung" data-i18n-placeholder="Одно реалистичное изменение"></textarea></label>
+        </div>
+        <label class="input-label"><span data-i18n="Как пойму, что стало лучше?">Woran erkenne ich eine Verbesserung?</span><textarea name="success_signal" rows="2" maxlength="1200" placeholder="Zum Beispiel: an drei Abenden ohne Ablenkung anfangen" data-i18n-placeholder="Например: начать без отвлечений в три вечера"></textarea></label>
+        <p class="form-error hidden" role="alert"></p>
+        <div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="primary-button" id="weekly-review-submit" type="submit"><span data-icon="check"></span><span data-i18n="Сохранить итог">Rückblick speichern</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog id="item-dialog" aria-labelledby="item-dialog-title" class="app-dialog">
+      <form id="item-form" method="dialog">
+        <div class="dialog-head"><div><span class="section-kicker" id="item-dialog-kicker" data-i18n="Настройка">Einstellungen</span><h2 id="item-dialog-title" data-i18n="Новая цель">Neues Ziel</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Schließen" data-i18n-aria-label="Закрыть"><span data-icon="x"></span></button></div>
+        <input type="hidden" name="id">
+        <div class="form-grid">
+          <label id="item-type-field"><span data-i18n="Тип">Typ</span><select name="type" required><option value="goal" data-i18n="Цель">Ziel</option><option value="action" data-i18n="Разовое действие">Einmalige Aufgabe</option><option value="routine" data-i18n="Привычка">Gewohnheit</option><option value="supplement" data-i18n="Добавка">Supplement</option><option value="exercise" data-i18n="Упражнение">Übung</option><option value="food" data-i18n="Продукт / блюдо">Lebensmittel / Gericht</option><option value="book" data-i18n="Книга">Buch</option></select></label>
+          <label id="item-area-field"><span data-i18n="Сфера">Lebensbereich</span><select name="area"><option value="body" data-i18n="Тело">Körper</option><option value="mind" data-i18n="Состояние">Befinden</option><option value="work" data-i18n="Работа">Arbeit</option><option value="finance" data-i18n="Финансы">Finanzen</option><option value="relationships" data-i18n="Отношения">Beziehungen</option><option value="home" data-i18n="Дом">Zuhause</option><option value="growth" data-i18n="Развитие">Entwicklung</option></select></label>
+          <label class="full-field"><span id="item-name-label" data-i18n="Название цели">Zielname</span><input name="name" required maxlength="255"></label>
+          <fieldset class="form-section full-field blueprint-fields" id="practice-fields"><legend data-i18n="Условия выполнения">Ausführung</legend>
+            <label><span data-i18n="Когда начинать">Wann beginnen</span><input name="cue" maxlength="600" placeholder="Nach dem Frühstück" data-i18n-placeholder="После завтрака"></label>
+            <label><span data-i18n="Следующий шаг">Nächster Schritt</span><input name="next_step" maxlength="600" placeholder="Aufgabe 3 öffnen" data-i18n-placeholder="Открыть задачу 3"></label>
+            <details class="habit-options"><summary data-i18n="Дополнительные условия">Weitere Optionen</summary>
+              <label><span data-i18n="Минимальный объём">Mindestumfang</span><input name="minimum" maxlength="600" placeholder="Den ersten Schritt notieren" data-i18n-placeholder="Записать первый шаг решения"></label>
+              <label><span data-i18n="Что подготовить">Vorbereitung</span><input name="environment" maxlength="600"></label>
+              <label><span data-i18n="После выполнения">Nach der Ausführung</span><input name="reward" maxlength="600"></label>
+              <label><span data-i18n="Материал или задание">Material oder Aufgabe</span><input name="resource_url" type="url" maxlength="2000" placeholder="https://…"></label>
+              <label><span data-i18n="После другой привычки">Nach einer anderen Gewohnheit</span><select name="after_item_id"></select></label>
+            </details>
+          </fieldset>
+          <div class="target-fields full-field" id="target-fields">
+            <label><span id="target-value-label" data-i18n="Результат">Zielwert</span><input name="target_value" type="number" min="0" step="0.01" inputmode="decimal"></label>
+            <label><span data-i18n="Единица">Einheit</span><input name="target_unit" maxlength="50" placeholder="kg, Mal, Minuten …" data-i18n-placeholder="кг, раз, минут..."></label>
+          </div>
+          <fieldset class="form-section schedule-fields full-field" id="schedule-fields"><legend id="schedule-legend" data-i18n="Расписание">Zeitplan</legend>
+            <label id="frequency-field"><span data-i18n="Повтор">Wiederholung</span><select name="frequency"><option value="daily" data-i18n="Каждый день">Täglich</option><option value="weekdays" data-i18n="По дням недели">An Wochentagen</option><option value="interval" data-i18n="Через интервал">In Intervallen</option><option value="none" data-i18n="Не показывать в плане">Nicht im Plan anzeigen</option></select></label>
+            <label id="time-of-day-field"><span data-i18n="Период">Zeitraum</span><select name="time_of_day"><option value="morning" data-i18n="Утро">Morgen</option><option value="anytime" data-i18n="В любое время">Jederzeit</option><option value="evening" data-i18n="Вечер">Abend</option></select></label>
+            <label><span data-i18n="Точное время">Genaue Uhrzeit</span><input name="scheduled_time" type="time"></label>
+            <label id="interval-field"><span data-i18n="Интервал, дней">Intervall, Tage</span><input name="frequency_interval" type="number" min="1" max="365" value="1"></label>
+            <label><span id="start-date-label" data-i18n="Начало">Beginn</span><input name="start_date" type="date"></label>
+            <fieldset class="weekday-field full-field" id="weekday-field"><legend data-i18n="Дни недели">Wochentage</legend><div class="weekday-picker">
+              <label><input type="checkbox" name="weekdays" value="0"><span data-i18n="Пн">Mo</span></label><label><input type="checkbox" name="weekdays" value="1"><span data-i18n="Вт">Di</span></label><label><input type="checkbox" name="weekdays" value="2"><span data-i18n="Ср">Mi</span></label><label><input type="checkbox" name="weekdays" value="3"><span data-i18n="Чт">Do</span></label><label><input type="checkbox" name="weekdays" value="4"><span data-i18n="Пт">Fr</span></label><label><input type="checkbox" name="weekdays" value="5"><span data-i18n="Сб">Sa</span></label><label><input type="checkbox" name="weekdays" value="6"><span data-i18n="Вс">So</span></label>
+            </div></fieldset>
+          </fieldset>
+          <fieldset class="form-section goal-link-fields full-field" id="goal-link-fields"><legend data-i18n="Связь с целью">Verknüpfung mit Ziel</legend>
+            <label><span data-i18n="Цель">Ziel</span><select name="goal_id"><option value="" data-i18n="Без связи">Ohne Verknüpfung</option></select></label>
+          </fieldset>
+          <fieldset class="form-section goal-options full-field" id="goal-options"><legend data-i18n="Роль цели">Rolle des Ziels</legend>
+            <label class="toggle-control"><input name="primary_goal" type="checkbox"><span data-i18n="Главный фокус">Fokus</span></label>
+            <label class="toggle-control"><input name="nutrition_goal" type="checkbox"><span data-i18n="Ориентиры питания">Ernährungsziele</span></label>
+          </fieldset>
+          <fieldset class="form-section goal-fields full-field" id="goal-fields"><legend data-i18n="Питание за день">Tägliche Ernährung</legend>
+            <label><span data-i18n="Калории">Kalorien</span><input name="calorie_target" type="number" min="0" step="1"></label><label><span data-i18n="Белок, г">Eiweiß, g</span><input name="protein_target" type="number" min="0" step="1"></label><label><span data-i18n="Жиры, г">Fett, g</span><input name="fat_target" type="number" min="0" step="1"></label><label><span data-i18n="Углеводы, г">Kohlenhydrate, g</span><input name="carb_target" type="number" min="0" step="1"></label>
+          </fieldset>
+          <fieldset class="form-section food-fields full-field" id="food-fields"><legend id="food-fields-legend" data-i18n="Пищевая ценность">Nährwerte</legend>
+            <label><span data-i18n="Расчёт">Berechnung</span><select name="nutrition_basis"><option value="100g" data-i18n="На 100 граммов">Pro 100 g</option><option value="serving" data-i18n="На порцию">Pro Portion</option></select></label>
+            <label id="serving-label-field"><span data-i18n="Название порции">Bezeichnung der Portion</span><input name="serving_label" maxlength="50" placeholder="Portion, Teller, Stück" data-i18n-placeholder="порция, тарелка, штука"></label>
+            <div class="macro-fields full-field" id="food-macro-fields">
+              <label><span data-i18n="Ккал">Kcal</span><input name="food_calories" type="number" min="0" step="0.1"></label><label><span data-i18n="Белок, г">Eiweiß, g</span><input name="food_protein" type="number" min="0" step="0.1"></label><label><span data-i18n="Жиры, г">Fett, g</span><input name="food_fat" type="number" min="0" step="0.1"></label><label><span data-i18n="Углеводы, г">Kohlenhydrate, g</span><input name="food_carbs" type="number" min="0" step="0.1"></label>
+            </div>
+          </fieldset>
+          <fieldset class="form-section book-fields full-field" id="book-fields"><legend data-i18n="Книга">Buch</legend>
+            <label><span data-i18n="Автор">Autor</span><input name="author" maxlength="255"></label>
+            <label><span data-i18n="Страниц">Seiten</span><input name="total_pages" type="number" min="1" step="1" inputmode="numeric"></label>
+            <label><span data-i18n="Статус">Status</span><select name="reading_status"><option value="started" data-i18n="Начато">Angefangen</option><option value="progress" data-i18n="В процессе">In Arbeit</option><option value="done" data-i18n="Завершено">Abgeschlossen</option></select></label>
+          </fieldset>
+          <label class="full-field"><span id="item-notes-label" data-i18n="Описание">Beschreibung</span><textarea name="notes" rows="3" maxlength="2000" placeholder="Optional" data-i18n-placeholder="Необязательно"></textarea></label>
+        </div>
+        <p class="form-error hidden" role="alert"></p>
+        <div class="dialog-actions"><button class="quiet-button" type="button" data-close-dialog data-i18n="Отмена">Abbrechen</button><button class="primary-button" id="item-submit" type="submit"><span data-icon="check"></span><span data-i18n="Добавить">Hinzufügen</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title" class="confirm-dialog">
+      <div><span class="danger-icon" id="confirm-icon" data-icon="trash"></span><h2 id="confirm-title" data-i18n="Удалить запись?">Eintrag löschen?</h2><p id="confirm-message"></p><div class="dialog-actions"><button class="quiet-button" id="confirm-cancel" data-i18n="Отмена">Abbrechen</button><button class="danger-button" id="confirm-accept" data-i18n="Подтвердить">Bestätigen</button></div></div>
+    </dialog>
+
+    <dialog id="import-dialog" class="confirm-dialog import-dialog">
+      <div><span class="action-icon" data-icon="upload"></span><h2 data-i18n="Импортировать данные?">Daten importieren?</h2><p id="import-file-name"></p><div class="import-summary" id="import-summary"></div><p data-i18n="Текущая база будет сохранена в резервной копии, затем заменена данными из файла.">Die aktuelle Datenbank wird gesichert und anschließend durch die Daten aus der Datei ersetzt.</p><div class="dialog-actions"><button class="quiet-button" id="import-cancel" data-i18n="Отмена">Abbrechen</button><button class="danger-button" id="import-accept" data-i18n="Импортировать">Importieren</button></div></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

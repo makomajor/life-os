@@ -23,7 +23,7 @@ def running_instance(url: str) -> dict | None:
         return None
 
 
-def main() -> None:
+def _main() -> None:
     parser = argparse.ArgumentParser(description="Life OS lokal starten")
     parser.add_argument("--port", type=int, default=lifeos.PORT, help="Lokaler Port (Standard: 8765)")
     parser.add_argument("--no-browser", action="store_true", help="Browser nicht automatisch öffnen")
@@ -42,22 +42,28 @@ def main() -> None:
             webbrowser.open(url)
         return
 
-    try:
-        server = ThreadingHTTPServer(("127.0.0.1", args.port), lifeos.LifeOSHandler)
-    except OSError as exc:
-        raise SystemExit(f"Port {args.port} ist belegt oder nicht verfügbar. Verwenden Sie --port {alternate_port}.") from exc
-    try:
-        lifeos.init_db()
-        print(f"Life OS: {url}\nDatenbank: {lifeos.DB_PATH}\nBeenden: Ctrl+C", flush=True)
-        if not args.no_browser:
-            timer = threading.Timer(0.3, webbrowser.open, args=(url,))
-            timer.daemon = True
-            timer.start()
-        server.serve_forever()
-    except KeyboardInterrupt:
-        print("\nLife OS wurde beendet.", flush=True)
-    finally:
-        server.server_close()
+    from app.ownership import DatabaseLease
+    with DatabaseLease(lifeos.DB_PATH):
+        try:
+            server = ThreadingHTTPServer(("127.0.0.1", args.port), lifeos.LifeOSHandler)
+        except OSError as exc:
+            raise SystemExit(f"Port {args.port} ist belegt oder nicht verfügbar. Verwenden Sie --port {alternate_port}.") from exc
+        try:
+            lifeos.init_db()
+            print(f"Life OS: {url}\nDatenbank: {lifeos.DB_PATH}\nBeenden: Ctrl+C", flush=True)
+            if not args.no_browser:
+                timer = threading.Timer(0.3, webbrowser.open, args=(url,))
+                timer.daemon = True
+                timer.start()
+            server.serve_forever()
+        except KeyboardInterrupt:
+            print("\nLife OS wurde beendet.", flush=True)
+        finally:
+            server.server_close()
+
+
+def main() -> None:
+    _main()
 
 
 if __name__ == "__main__":

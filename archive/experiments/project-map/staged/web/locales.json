@@ -1,0 +1,2990 @@
+{
+  "Автоматическая": {
+    "de": "Automatisch",
+    "en": "Automatic"
+  },
+  "Ручная": {
+    "de": "Manuell",
+    "en": "Manual"
+  },
+  "Перед заменой данных": {
+    "de": "Vor dem Datenaustausch",
+    "en": "Before replacing data"
+  },
+  "Перед обновлением": {
+    "de": "Vor dem Update",
+    "en": "Before update"
+  },
+  "Б": {
+    "de": "P",
+    "en": "P"
+  },
+  "КБ": {
+    "de": "KB",
+    "en": "KB"
+  },
+  "МБ": {
+    "de": "MB",
+    "en": "MB"
+  },
+  "Нет связи с Life OS. Проверьте, что приложение запущено, и повторите действие.": {
+    "de": "Keine Verbindung zu Life OS. Prüfen Sie, ob die Anwendung läuft, und versuchen Sie es erneut.",
+    "en": "Cannot connect to Life OS. Check that the application is running and try again."
+  },
+  "Не удалось выполнить действие": {
+    "de": "Die Aktion konnte nicht ausgeführt werden.",
+    "en": "The action could not be completed."
+  },
+  "Изменения сохранены. Не удалось обновить экран:": {
+    "de": "Änderungen gespeichert. Die Ansicht konnte nicht aktualisiert werden:",
+    "en": "Changes saved. The view could not be refreshed:"
+  },
+  "Закрыть без сохранения?": {
+    "de": "Ohne Speichern schließen?",
+    "en": "Close without saving?"
+  },
+  "Внесённые изменения не будут сохранены.": {
+    "de": "Ihre Änderungen werden nicht gespeichert.",
+    "en": "Your changes will not be saved."
+  },
+  "Не сохранять": {
+    "de": "Verwerfen",
+    "en": "Discard"
+  },
+  "Цель": {
+    "de": "Ziel",
+    "en": "Goal"
+  },
+  "Действие": {
+    "de": "Aufgabe",
+    "en": "Task"
+  },
+  "Рутина": {
+    "de": "Routine",
+    "en": "Routine"
+  },
+  "Добавка": {
+    "de": "Supplement",
+    "en": "Supplement"
+  },
+  "Упражнение": {
+    "de": "Übung",
+    "en": "Exercise"
+  },
+  "Продукт": {
+    "de": "Lebensmittel",
+    "en": "Food"
+  },
+  "Книга": {
+    "de": "Buch",
+    "en": "Book"
+  },
+  "Состояние": {
+    "de": "Befinden",
+    "en": "Check-in"
+  },
+  "Вес": {
+    "de": "Gewicht",
+    "en": "Weight"
+  },
+  "Питание": {
+    "de": "Ernährung",
+    "en": "Nutrition"
+  },
+  "Подход": {
+    "de": "Satz",
+    "en": "Set"
+  },
+  "Пропущено": {
+    "de": "Ausgelassen",
+    "en": "Skipped"
+  },
+  "Чтение": {
+    "de": "Lesen",
+    "en": "Reading"
+  },
+  "Итог недели": {
+    "de": "Wochenrückblick",
+    "en": "Weekly review"
+  },
+  "Заметка": {
+    "de": "Notiz",
+    "en": "Note"
+  },
+  "Тело": {
+    "de": "Körper",
+    "en": "Body"
+  },
+  "Работа": {
+    "de": "Arbeit",
+    "en": "Work"
+  },
+  "Финансы": {
+    "de": "Finanzen",
+    "en": "Finances"
+  },
+  "Отношения": {
+    "de": "Beziehungen",
+    "en": "Relationships"
+  },
+  "Дом": {
+    "de": "Zuhause",
+    "en": "Home"
+  },
+  "Развитие": {
+    "de": "Entwicklung",
+    "en": "Growth"
+  },
+  "Начато": {
+    "de": "Angefangen",
+    "en": "Started"
+  },
+  "В процессе": {
+    "de": "In Arbeit",
+    "en": "In progress"
+  },
+  "Завершено": {
+    "de": "Abgeschlossen",
+    "en": "Completed"
+  },
+  "Без даты": {
+    "de": "Ohne Datum",
+    "en": "No date"
+  },
+  "Просрочено ·": {
+    "de": "Überfällig ·",
+    "en": "Overdue ·"
+  },
+  "Выполнено": {
+    "de": "Erledigt",
+    "en": "Done"
+  },
+  "· план": {
+    "de": "· geplant",
+    "en": "· planned"
+  },
+  "Каждый день": {
+    "de": "Täglich",
+    "en": "Every day"
+  },
+  "Каждое утро": {
+    "de": "Jeden Morgen",
+    "en": "Every morning"
+  },
+  "Каждый вечер": {
+    "de": "Jeden Abend",
+    "en": "Every evening"
+  },
+  "Каждые": {
+    "de": "Alle",
+    "en": "Every"
+  },
+  "дн.": {
+    "de": "Tage",
+    "en": "days"
+  },
+  "Пн": {
+    "de": "Mo",
+    "en": "Mon"
+  },
+  "Вт": {
+    "de": "Di",
+    "en": "Tue"
+  },
+  "Ср": {
+    "de": "Mi",
+    "en": "Wed"
+  },
+  "Чт": {
+    "de": "Do",
+    "en": "Thu"
+  },
+  "Пт": {
+    "de": "Fr",
+    "en": "Fri"
+  },
+  "Сб": {
+    "de": "Sa",
+    "en": "Sat"
+  },
+  "Вс": {
+    "de": "So",
+    "en": "Sun"
+  },
+  "По дням недели": {
+    "de": "An Wochentagen",
+    "en": "On weekdays"
+  },
+  "Не показывается в плане": {
+    "de": "Nicht im Tagesplan",
+    "en": "Not in the daily plan"
+  },
+  "Следующая неделя:": {
+    "de": "Nächste Woche:",
+    "en": "Next week:"
+  },
+  "г": {
+    "de": "g",
+    "en": "g"
+  },
+  "ккал": {
+    "de": "kcal",
+    "en": "kcal"
+  },
+  "Ж": {
+    "de": "F",
+    "en": "F"
+  },
+  "У": {
+    "de": "KH",
+    "en": "C"
+  },
+  "Сон": {
+    "de": "Schlaf",
+    "en": "Sleep"
+  },
+  "ч": {
+    "de": "h",
+    "en": "h"
+  },
+  "качество": {
+    "de": "Qualität",
+    "en": "quality"
+  },
+  "энергия": {
+    "de": "Energie",
+    "en": "energy"
+  },
+  "настроение": {
+    "de": "Stimmung",
+    "en": "mood"
+  },
+  "кг": {
+    "de": "kg",
+    "en": "kg"
+  },
+  "повт.": {
+    "de": "Wdh.",
+    "en": "reps"
+  },
+  "порция": {
+    "de": "Portion",
+    "en": "portion"
+  },
+  "порции": {
+    "de": "Portionen",
+    "en": "portions"
+  },
+  "Редактировать": {
+    "de": "Bearbeiten",
+    "en": "Edit"
+  },
+  "Удалить": {
+    "de": "Löschen",
+    "en": "Delete"
+  },
+  "Главный фокус не выбран": {
+    "de": "Kein Fokus ausgewählt",
+    "en": "No focus selected"
+  },
+  "Редактировать главную цель": {
+    "de": "Fokusziel bearbeiten",
+    "en": "Edit focus goal"
+  },
+  "Добавить главную цель": {
+    "de": "Fokusziel hinzufügen",
+    "en": "Add focus goal"
+  },
+  "из": {
+    "de": "von",
+    "en": "of"
+  },
+  "цель не задана": {
+    "de": "kein Ziel festgelegt",
+    "en": "no target set"
+  },
+  "подход": {
+    "de": "Satz",
+    "en": "set"
+  },
+  "подхода": {
+    "de": "Sätze",
+    "en": "sets"
+  },
+  "подходов": {
+    "de": "Sätze",
+    "en": "sets"
+  },
+  "кг объёма": {
+    "de": "kg Volumen",
+    "en": "kg volume"
+  },
+  "нет записей": {
+    "de": "keine Einträge",
+    "en": "no entries"
+  },
+  "Все записи (": {
+    "de": "Alle Einträge (",
+    "en": "All entries ("
+  },
+  "Записей пока нет": {
+    "de": "Noch keine Einträge",
+    "en": "No entries yet"
+  },
+  "Добавить": {
+    "de": "Hinzufügen",
+    "en": "Add"
+  },
+  "Отменить выполнение": {
+    "de": "Als offen markieren",
+    "en": "Mark as pending"
+  },
+  "Вернуть в план": {
+    "de": "Zurück in den Plan",
+    "en": "Return to plan"
+  },
+  "Отметить выполнение": {
+    "de": "Als erledigt markieren",
+    "en": "Mark as done"
+  },
+  "Пропустить": {
+    "de": "Auslassen",
+    "en": "Skip"
+  },
+  "Просрочено": {
+    "de": "Überfällig",
+    "en": "Overdue"
+  },
+  "На это время действий нет": {
+    "de": "Keine Aufgaben für diesen Zeitraum",
+    "en": "No tasks for this time"
+  },
+  "На сегодня ничего не запланировано": {
+    "de": "Für heute ist nichts geplant",
+    "en": "Nothing planned for today"
+  },
+  "Добавить действие": {
+    "de": "Aufgabe hinzufügen",
+    "en": "Add task"
+  },
+  "Записей за этот день нет": {
+    "de": "Keine Einträge für diesen Tag",
+    "en": "No entries for this day"
+  },
+  "Добавить запись": {
+    "de": "Eintrag hinzufügen",
+    "en": "Add entry"
+  },
+  "Последняя:": {
+    "de": "Letzte Sicherung:",
+    "en": "Latest:"
+  },
+  "Копия": {
+    "de": "Sicherung",
+    "en": "Backup"
+  },
+  "Резервных копий пока нет": {
+    "de": "Noch keine Sicherungen",
+    "en": "No backups yet"
+  },
+  "копия": {
+    "de": "Sicherung",
+    "en": "backup"
+  },
+  "копии": {
+    "de": "Sicherungen",
+    "en": "backups"
+  },
+  "копий": {
+    "de": "Sicherungen",
+    "en": "backups"
+  },
+  "Скачать": {
+    "de": "Herunterladen",
+    "en": "Download"
+  },
+  "Скачать резервную копию": {
+    "de": "Sicherung herunterladen",
+    "en": "Download backup"
+  },
+  "Восстановить": {
+    "de": "Wiederherstellen",
+    "en": "Restore"
+  },
+  "Восстановить резервную копию": {
+    "de": "Sicherung wiederherstellen",
+    "en": "Restore backup"
+  },
+  "Копий пока нет": {
+    "de": "Noch keine Sicherungen",
+    "en": "No backups yet"
+  },
+  "Создать копию": {
+    "de": "Sicherung erstellen",
+    "en": "Create backup"
+  },
+  "Блюдо": {
+    "de": "Gericht",
+    "en": "Meal"
+  },
+  "Архивировать": {
+    "de": "Archivieren",
+    "en": "Archive"
+  },
+  "Архив пуст": {
+    "de": "Das Archiv ist leer",
+    "en": "The archive is empty"
+  },
+  "Ничего не найдено": {
+    "de": "Keine Ergebnisse",
+    "en": "Nothing found"
+  },
+  "Создать": {
+    "de": "Erstellen",
+    "en": "Create"
+  },
+  "на 100 г": {
+    "de": "pro 100 g",
+    "en": "per 100 g"
+  },
+  "Главный фокус": {
+    "de": "Fokus",
+    "en": "Main focus"
+  },
+  "стр.": {
+    "de": "S.",
+    "en": "pages"
+  },
+  "стр. ·": {
+    "de": "S. ·",
+    "en": "pages ·"
+  },
+  "Сейчас:": {
+    "de": "Aktuell:",
+    "en": "Current:"
+  },
+  "После записи:": {
+    "de": "Nach dem Speichern:",
+    "en": "After saving:"
+  },
+  "Всего": {
+    "de": "Gesamt",
+    "en": "Total"
+  },
+  "Прогресс": {
+    "de": "Fortschritt",
+    "en": "Progress"
+  },
+  "стр. прочитано": {
+    "de": "Seiten gelesen",
+    "en": "pages read"
+  },
+  "Чтение ещё не записывалось": {
+    "de": "Noch keine Leseeinträge",
+    "en": "No reading logged yet"
+  },
+  "Статус книги": {
+    "de": "Buchstatus",
+    "en": "Book status"
+  },
+  "Записать чтение": {
+    "de": "Lesen erfassen",
+    "en": "Log reading"
+  },
+  "Автор не указан": {
+    "de": "Kein Autor angegeben",
+    "en": "No author specified"
+  },
+  "Книг с таким статусом нет": {
+    "de": "Keine Bücher mit diesem Status",
+    "en": "No books with this status"
+  },
+  "Добавить книгу": {
+    "de": "Buch hinzufügen",
+    "en": "Add book"
+  },
+  "пропуск": {
+    "de": "Auslassung",
+    "en": "skip"
+  },
+  "пропуска": {
+    "de": "Auslassungen",
+    "en": "skips"
+  },
+  "пропусков": {
+    "de": "Auslassungen",
+    "en": "skips"
+  },
+  "день с планом": {
+    "de": "Tag mit Plan",
+    "en": "day with a plan"
+  },
+  "дня с планом": {
+    "de": "Tage mit Plan",
+    "en": "days with a plan"
+  },
+  "дней с планом": {
+    "de": "Tage mit Plan",
+    "en": "days with a plan"
+  },
+  "планов пока нет": {
+    "de": "noch keine Pläne",
+    "en": "no plans yet"
+  },
+  "сон": {
+    "de": "Schlaf",
+    "en": "sleep"
+  },
+  "Выполнение": {
+    "de": "Erledigung",
+    "en": "Completion"
+  },
+  "Тренировки": {
+    "de": "Training",
+    "en": "Workouts"
+  },
+  "дн. ·": {
+    "de": "Tage ·",
+    "en": "days ·"
+  },
+  "подходов пока нет": {
+    "de": "noch keine Sätze",
+    "en": "no sets yet"
+  },
+  "ккал · Б": {
+    "de": "kcal · P",
+    "en": "kcal · P"
+  },
+  "записей пока нет": {
+    "de": "noch keine Einträge",
+    "en": "no entries yet"
+  },
+  "запись": {
+    "de": "Eintrag",
+    "en": "entry"
+  },
+  "записи": {
+    "de": "Einträge",
+    "en": "entries"
+  },
+  "записей": {
+    "de": "Einträge",
+    "en": "entries"
+  },
+  "Отмечайте сон, энергию или настроение, чтобы видеть средние значения": {
+    "de": "Erfassen Sie Schlaf, Energie oder Stimmung für die Auswertung.",
+    "en": "Log sleep, energy or mood to see averages."
+  },
+  "Отметить состояние": {
+    "de": "Befinden erfassen",
+    "en": "Log check-in"
+  },
+  "Дней": {
+    "de": "Tage",
+    "en": "Days"
+  },
+  "из 7": {
+    "de": "von 7",
+    "en": "of 7"
+  },
+  "в среднем": {
+    "de": "im Durchschnitt",
+    "en": "on average"
+  },
+  "Энергия": {
+    "de": "Energie",
+    "en": "Energy"
+  },
+  "Настроение": {
+    "de": "Stimmung",
+    "en": "Mood"
+  },
+  "Данных пока недостаточно для устойчивых наблюдений": {
+    "de": "Noch nicht genügend Daten für verlässliche Beobachtungen",
+    "en": "Not enough data for reliable observations yet"
+  },
+  "Изменить итог": {
+    "de": "Rückblick bearbeiten",
+    "en": "Edit review"
+  },
+  "Подвести итог": {
+    "de": "Rückblick erstellen",
+    "en": "Write review"
+  },
+  "Зафиксируйте одно решение на следующую неделю": {
+    "de": "Halten Sie eine Entscheidung für die nächste Woche fest.",
+    "en": "Record one decision for next week."
+  },
+  "Сработало": {
+    "de": "Was geholfen hat",
+    "en": "What worked"
+  },
+  "Мешало": {
+    "de": "Hindernisse",
+    "en": "Obstacles"
+  },
+  "Изменить": {
+    "de": "Änderung",
+    "en": "Change"
+  },
+  "Последнее сохранённое решение": {
+    "de": "Zuletzt gespeicherte Entscheidung",
+    "en": "Last saved decision"
+  },
+  "Изменить итог недели": {
+    "de": "Wochenrückblick bearbeiten",
+    "en": "Edit weekly review"
+  },
+  "Период": {
+    "de": "Zeitraum",
+    "en": "Period"
+  },
+  "План": {
+    "de": "Plan",
+    "en": "Plan"
+  },
+  "день": {
+    "de": "Tag",
+    "en": "day"
+  },
+  "дня": {
+    "de": "Tage",
+    "en": "days"
+  },
+  "дней": {
+    "de": "Tage",
+    "en": "days"
+  },
+  "Сохранить изменения": {
+    "de": "Änderungen speichern",
+    "en": "Save changes"
+  },
+  "Сохранить итог": {
+    "de": "Rückblick speichern",
+    "en": "Save review"
+  },
+  "Добавьте хотя бы один вывод недели": {
+    "de": "Tragen Sie mindestens eine Erkenntnis der Woche ein.",
+    "en": "Add at least one reflection for the week."
+  },
+  "Итог недели ·": {
+    "de": "Wochenrückblick ·",
+    "en": "Weekly review ·"
+  },
+  "Сохраняю": {
+    "de": "Wird gespeichert",
+    "en": "Saving"
+  },
+  "Итог недели обновлён": {
+    "de": "Wochenrückblick aktualisiert",
+    "en": "Weekly review updated"
+  },
+  "Итог недели сохранён": {
+    "de": "Wochenrückblick gespeichert",
+    "en": "Weekly review saved"
+  },
+  "Калории": {
+    "de": "Kalorien",
+    "en": "Calories"
+  },
+  "Белок": {
+    "de": "Eiweiß",
+    "en": "Protein"
+  },
+  "Жиры": {
+    "de": "Fett",
+    "en": "Fat"
+  },
+  "Углеводы": {
+    "de": "Kohlenhydrate",
+    "en": "Carbohydrates"
+  },
+  "дн. с расчётом": {
+    "de": "Tage mit Nährwerten",
+    "en": "days with nutrition data"
+  },
+  "ориентир": {
+    "de": "Zielwert",
+    "en": "target"
+  },
+  "ориентир не задан": {
+    "de": "kein Zielwert festgelegt",
+    "en": "no target set"
+  },
+  "нет расчёта": {
+    "de": "keine Nährwertangaben",
+    "en": "no nutrition data"
+  },
+  "Записывайте питание, чтобы видеть средние значения": {
+    "de": "Erfassen Sie Mahlzeiten für die Durchschnittswerte.",
+    "en": "Log nutrition to see averages."
+  },
+  "кг ×": {
+    "de": "kg ×",
+    "en": "kg ×"
+  },
+  "подх. ·": {
+    "de": "Sätze ·",
+    "en": "sets ·"
+  },
+  "Последний:": {
+    "de": "Zuletzt:",
+    "en": "Last:"
+  },
+  "расч. максимум": {
+    "de": "geschätztes Maximum",
+    "en": "estimated max"
+  },
+  "Добавьте подход, чтобы увидеть историю упражнений": {
+    "de": "Erfassen Sie einen Satz, um den Trainingsverlauf zu sehen.",
+    "en": "Log a set to see exercise history."
+  },
+  "выполнено ·": {
+    "de": "erledigt ·",
+    "en": "done ·"
+  },
+  "пропущено ·": {
+    "de": "ausgelassen ·",
+    "en": "skipped ·"
+  },
+  "без отметки": {
+    "de": "ohne Eintrag",
+    "en": "unmarked"
+  },
+  "Пока нет истории": {
+    "de": "Noch kein Verlauf",
+    "en": "No history yet"
+  },
+  "· серия": {
+    "de": "· Serie",
+    "en": "· streak"
+  },
+  "Добавьте рутину, чтобы видеть стабильность": {
+    "de": "Fügen Sie eine Routine hinzu, um ihre Regelmäßigkeit zu verfolgen.",
+    "en": "Add a routine to track consistency."
+  },
+  "Добавьте вес, чтобы увидеть динамику": {
+    "de": "Erfassen Sie Ihr Gewicht für den Verlauf.",
+    "en": "Log your weight to see the trend."
+  },
+  "Архив": {
+    "de": "Archiv",
+    "en": "Archive"
+  },
+  "Сегодня": {
+    "de": "Heute",
+    "en": "Today"
+  },
+  "Журнал": {
+    "de": "Journal",
+    "en": "Journal"
+  },
+  "Обзор": {
+    "de": "Übersicht",
+    "en": "Overview"
+  },
+  "Книги": {
+    "de": "Bücher",
+    "en": "Books"
+  },
+  "Настройка": {
+    "de": "Einstellungen",
+    "en": "Settings"
+  },
+  "Добавить в настройку": {
+    "de": "Element hinzufügen",
+    "en": "Add item"
+  },
+  "Новая заметка": {
+    "de": "Neue Notiz",
+    "en": "New note"
+  },
+  "Добавить питание": {
+    "de": "Ernährung erfassen",
+    "en": "Log nutrition"
+  },
+  "Записать подход": {
+    "de": "Satz erfassen",
+    "en": "Log set"
+  },
+  "Записать вес": {
+    "de": "Gewicht erfassen",
+    "en": "Log weight"
+  },
+  "Добавить чтение": {
+    "de": "Lesen erfassen",
+    "en": "Log reading"
+  },
+  "цель": {
+    "de": "Ziel",
+    "en": "goal"
+  },
+  "Название цели": {
+    "de": "Zielname",
+    "en": "Goal name"
+  },
+  "Результат": {
+    "de": "Zielwert",
+    "en": "Target"
+  },
+  "Описание": {
+    "de": "Beschreibung",
+    "en": "Description"
+  },
+  "действие": {
+    "de": "Aufgabe",
+    "en": "task"
+  },
+  "Что нужно сделать?": {
+    "de": "Was ist zu tun?",
+    "en": "What needs to be done?"
+  },
+  "Комментарий": {
+    "de": "Kommentar",
+    "en": "Comment"
+  },
+  "рутину": {
+    "de": "Routine",
+    "en": "routine"
+  },
+  "Название рутины": {
+    "de": "Name der Routine",
+    "en": "Routine name"
+  },
+  "Количество": {
+    "de": "Menge",
+    "en": "Amount"
+  },
+  "добавку": {
+    "de": "Supplement",
+    "en": "supplement"
+  },
+  "Название добавки": {
+    "de": "Name des Supplements",
+    "en": "Supplement name"
+  },
+  "Доза": {
+    "de": "Dosis",
+    "en": "Dose"
+  },
+  "упражнение": {
+    "de": "Übung",
+    "en": "exercise"
+  },
+  "Название упражнения": {
+    "de": "Übungsname",
+    "en": "Exercise name"
+  },
+  "Техника или комментарий": {
+    "de": "Technik oder Kommentar",
+    "en": "Technique or comment"
+  },
+  "продукт или блюдо": {
+    "de": "Lebensmittel oder Gericht",
+    "en": "food or meal"
+  },
+  "Название продукта или блюда": {
+    "de": "Name des Lebensmittels oder Gerichts",
+    "en": "Food or meal name"
+  },
+  "книгу": {
+    "de": "Buch",
+    "en": "book"
+  },
+  "Название книги": {
+    "de": "Buchtitel",
+    "en": "Book title"
+  },
+  "Редактировать запись": {
+    "de": "Eintrag bearbeiten",
+    "en": "Edit entry"
+  },
+  " · Архив": {
+    "de": " · Archiv",
+    "en": " · Archive"
+  },
+  "Не выбирать": {
+    "de": "Keine Auswahl",
+    "en": "No selection"
+  },
+  "Блюда": {
+    "de": "Gerichte",
+    "en": "Meals"
+  },
+  "Продукты": {
+    "de": "Lebensmittel",
+    "en": "Foods"
+  },
+  "Количество,": {
+    "de": "Menge,",
+    "en": "Amount,"
+  },
+  "Количество, г": {
+    "de": "Menge, g",
+    "en": "Amount, g"
+  },
+  "Подставить значения последнего подхода": {
+    "de": "Werte des letzten Satzes übernehmen",
+    "en": "Use values from the last set"
+  },
+  "Дневник": {
+    "de": "Journal",
+    "en": "Journal"
+  },
+  "Сохранить": {
+    "de": "Speichern",
+    "en": "Save"
+  },
+  "Быстрый ввод": {
+    "de": "Schnelleingabe",
+    "en": "Quick entry"
+  },
+  "Что добавить?": {
+    "de": "Was möchten Sie hinzufügen?",
+    "en": "What would you like to add?"
+  },
+  "План дня": {
+    "de": "Tagesplan",
+    "en": "Daily plan"
+  },
+  "Значение": {
+    "de": "Wert",
+    "en": "Value"
+  },
+  "Расписание": {
+    "de": "Zeitplan",
+    "en": "Schedule"
+  },
+  "Дата": {
+    "de": "Datum",
+    "en": "Date"
+  },
+  "Начало": {
+    "de": "Beginn",
+    "en": "Start"
+  },
+  "Без связи": {
+    "de": "Ohne Verknüpfung",
+    "en": "No link"
+  },
+  "Пищевая ценность одной порции": {
+    "de": "Nährwerte pro Portion",
+    "en": "Nutrition per serving"
+  },
+  "Пищевая ценность на 100 граммов": {
+    "de": "Nährwerte pro 100 g",
+    "en": "Nutrition per 100 g"
+  },
+  "Редактировать:": {
+    "de": "Bearbeiten:",
+    "en": "Edit:"
+  },
+  "Запись": {
+    "de": "Eintrag",
+    "en": "Entry"
+  },
+  "Отметьте хотя бы один показатель": {
+    "de": "Geben Sie mindestens einen Wert an.",
+    "en": "Enter at least one value."
+  },
+  "Укажите количество продукта или блюда": {
+    "de": "Geben Sie die Menge des Lebensmittels oder Gerichts an.",
+    "en": "Enter the amount of food or meal."
+  },
+  "Укажите количество, пищевую ценность или комментарий": {
+    "de": "Geben Sie eine Menge, Nährwerte oder einen Kommentar an.",
+    "en": "Enter an amount, nutrition values or a comment."
+  },
+  "Укажите пищевую ценность блюда": {
+    "de": "Geben Sie die Nährwerte des Gerichts an.",
+    "en": "Enter the meal’s nutrition values."
+  },
+  "Состояние обновлено": {
+    "de": "Befinden aktualisiert",
+    "en": "Check-in updated"
+  },
+  "Состояние сохранено": {
+    "de": "Befinden gespeichert",
+    "en": "Check-in saved"
+  },
+  "Запись обновлена": {
+    "de": "Eintrag aktualisiert",
+    "en": "Entry updated"
+  },
+  "Блюдо сохранено и добавлено": {
+    "de": "Gericht gespeichert und erfasst",
+    "en": "Meal saved and logged"
+  },
+  "Книга и чтение добавлены": {
+    "de": "Buch und Leseeintrag hinzugefügt",
+    "en": "Book and reading entry added"
+  },
+  "Запись добавлена": {
+    "de": "Eintrag hinzugefügt",
+    "en": "Entry added"
+  },
+  "Следующий подход": {
+    "de": "Nächster Satz",
+    "en": "Next set"
+  },
+  "Выберите хотя бы один день недели": {
+    "de": "Wählen Sie mindestens einen Wochentag.",
+    "en": "Select at least one weekday."
+  },
+  "Изменения сохранены": {
+    "de": "Änderungen gespeichert",
+    "en": "Changes saved"
+  },
+  "Действие добавлено в план": {
+    "de": "Aufgabe zum Plan hinzugefügt",
+    "en": "Task added to plan"
+  },
+  "Книга добавлена": {
+    "de": "Buch hinzugefügt",
+    "en": "Book added"
+  },
+  "Блюдо добавлено": {
+    "de": "Gericht hinzugefügt",
+    "en": "Meal added"
+  },
+  "Продукт добавлен": {
+    "de": "Lebensmittel hinzugefügt",
+    "en": "Food added"
+  },
+  "Элемент добавлен": {
+    "de": "Element hinzugefügt",
+    "en": "Item added"
+  },
+  "Возвращено в план": {
+    "de": "Zurück im Plan",
+    "en": "Returned to plan"
+  },
+  "Отметка отменена": {
+    "de": "Markierung aufgehoben",
+    "en": "Mark removed"
+  },
+  "Подтвердить": {
+    "de": "Bestätigen",
+    "en": "Confirm"
+  },
+  "Запись удалена": {
+    "de": "Eintrag gelöscht",
+    "en": "Entry deleted"
+  },
+  "Перемещено в архив": {
+    "de": "Ins Archiv verschoben",
+    "en": "Moved to archive"
+  },
+  "Восстановлено": {
+    "de": "Wiederhergestellt",
+    "en": "Restored"
+  },
+  "Статус:": {
+    "de": "Status:",
+    "en": "Status:"
+  },
+  "Резервная копия создана": {
+    "de": "Sicherung erstellt",
+    "en": "Backup created"
+  },
+  "Файл больше 20 МБ": {
+    "de": "Die Datei ist größer als 20 MB.",
+    "en": "The file exceeds 20 MB."
+  },
+  "Не удалось прочитать JSON-файл": {
+    "de": "Die JSON-Datei konnte nicht gelesen werden.",
+    "en": "The JSON file could not be read."
+  },
+  "Нет записей": {
+    "de": "Keine Einträge",
+    "en": "No entries"
+  },
+  "Элементы": {
+    "de": "Elemente",
+    "en": "Items"
+  },
+  "Записи": {
+    "de": "Einträge",
+    "en": "Entries"
+  },
+  "Экспорт": {
+    "de": "Export",
+    "en": "Export"
+  },
+  "Не указано": {
+    "de": "Nicht angegeben",
+    "en": "Not specified"
+  },
+  "Импортирую": {
+    "de": "Wird importiert",
+    "en": "Importing"
+  },
+  "Импортировано:": {
+    "de": "Importiert:",
+    "en": "Imported:"
+  },
+  "элемент": {
+    "de": "Element",
+    "en": "item"
+  },
+  "элемента": {
+    "de": "Elemente",
+    "en": "items"
+  },
+  "элементов": {
+    "de": "Elemente",
+    "en": "items"
+  },
+  "Импортировать": {
+    "de": "Importieren",
+    "en": "Import"
+  },
+  "Восстановлено:": {
+    "de": "Wiederhergestellt:",
+    "en": "Restored:"
+  },
+  "Удалить запись?": {
+    "de": "Eintrag löschen?",
+    "en": "Delete entry?"
+  },
+  "Запись исчезнет из журнала и расчётов.": {
+    "de": "Der Eintrag wird aus dem Journal und den Berechnungen entfernt.",
+    "en": "The entry will be removed from the journal and calculations."
+  },
+  "Архивировать?": {
+    "de": "Archivieren?",
+    "en": "Archive?"
+  },
+  "Элемент исчезнет из активных списков, но его история сохранится.": {
+    "de": "Das Element wird aus den aktiven Listen entfernt. Der Verlauf bleibt erhalten.",
+    "en": "The item will be removed from active lists. Its history will be kept."
+  },
+  "Восстановить копию?": {
+    "de": "Sicherung wiederherstellen?",
+    "en": "Restore backup?"
+  },
+  "Текущее состояние будет сохранено в новой копии, затем данные будут заменены.": {
+    "de": "Der aktuelle Stand wird gesichert. Danach werden die Daten ersetzt.",
+    "en": "The current state will be backed up before the data is replaced."
+  },
+  "0 из 0": {
+    "de": "0 von 0",
+    "en": "0 of 0"
+  },
+  "0 подходов": {
+    "de": "0 Sätze",
+    "en": "0 sets"
+  },
+  "30 дней": {
+    "de": "30 Tage",
+    "en": "30 days"
+  },
+  "7 дней": {
+    "de": "7 Tage",
+    "en": "7 days"
+  },
+  "90 дней": {
+    "de": "90 Tage",
+    "en": "90 days"
+  },
+  "Автор": {
+    "de": "Autor",
+    "en": "Author"
+  },
+  "Активные": {
+    "de": "Aktiv",
+    "en": "Active"
+  },
+  "Без самооценки — только наблюдение": {
+    "de": "Beobachtungen, ohne Selbstbewertung",
+    "en": "Observations, without self-judgment"
+  },
+  "Белок, г": {
+    "de": "Eiweiß, g",
+    "en": "Protein, g"
+  },
+  "В любое время": {
+    "de": "Jederzeit",
+    "en": "Any time"
+  },
+  "Везде": {
+    "de": "Überall",
+    "en": "Everywhere"
+  },
+  "Вес, кг": {
+    "de": "Gewicht, kg",
+    "en": "Weight, kg"
+  },
+  "Вечер": {
+    "de": "Abend",
+    "en": "Evening"
+  },
+  "Время дня": {
+    "de": "Tageszeit",
+    "en": "Time of day"
+  },
+  "Все": {
+    "de": "Alle",
+    "en": "All"
+  },
+  "Все типы": {
+    "de": "Alle Typen",
+    "en": "All types"
+  },
+  "Главная мысль или цитата своими словами": {
+    "de": "Kerngedanke oder Zitat in eigenen Worten",
+    "en": "Key idea or quote in your own words"
+  },
+  "Данные": {
+    "de": "Daten",
+    "en": "Data"
+  },
+  "Действия": {
+    "de": "Aufgaben",
+    "en": "Tasks"
+  },
+  "Дни недели": {
+    "de": "Wochentage",
+    "en": "Weekdays"
+  },
+  "Добавить в раздел «Книги»": {
+    "de": "Zu „Bücher“ hinzufügen",
+    "en": "Add to Books"
+  },
+  "Добавить подход": {
+    "de": "Satz hinzufügen",
+    "en": "Add set"
+  },
+  "Добавить разовое действие": {
+    "de": "Einmalige Aufgabe hinzufügen",
+    "en": "Add one-time task"
+  },
+  "Добавки": {
+    "de": "Supplements",
+    "en": "Supplements"
+  },
+  "Добавьте активную цель": {
+    "de": "Aktives Ziel hinzufügen",
+    "en": "Add an active goal"
+  },
+  "Единица": {
+    "de": "Einheit",
+    "en": "Unit"
+  },
+  "Ещё подход": {
+    "de": "Weiterer Satz",
+    "en": "Another set"
+  },
+  "Жиры, г": {
+    "de": "Fett, g",
+    "en": "Fat, g"
+  },
+  "За день": {
+    "de": "Tageseinträge",
+    "en": "Daily entries"
+  },
+  "За этот раз, страниц": {
+    "de": "Seiten dieser Sitzung",
+    "en": "Pages this session"
+  },
+  "Закрыть": {
+    "de": "Schließen",
+    "en": "Close"
+  },
+  "Заметки": {
+    "de": "Notizen",
+    "en": "Notes"
+  },
+  "Зафиксировать итог": {
+    "de": "Fazit festhalten",
+    "en": "Record a reflection"
+  },
+  "Изменить главную цель": {
+    "de": "Fokusziel ändern",
+    "en": "Change focus goal"
+  },
+  "Импорт": {
+    "de": "Import",
+    "en": "Import"
+  },
+  "Импортировать данные?": {
+    "de": "Daten importieren?",
+    "en": "Import data?"
+  },
+  "Интервал, дней": {
+    "de": "Intervall, Tage",
+    "en": "Interval, days"
+  },
+  "Итоги": {
+    "de": "Rückblicke",
+    "en": "Reviews"
+  },
+  "К плану": {
+    "de": "Zum Plan",
+    "en": "Go to plan"
+  },
+  "Качество сна": {
+    "de": "Schlafqualität",
+    "en": "Sleep quality"
+  },
+  "Ккал": {
+    "de": "Kcal",
+    "en": "Kcal"
+  },
+  "Конкретные действия, условия или решения": {
+    "de": "Konkrete Handlungen, Bedingungen oder Entscheidungen",
+    "en": "Specific actions, conditions or decisions"
+  },
+  "Мысль, событие, решение...": {
+    "de": "Gedanke, Ereignis, Entscheidung …",
+    "en": "Thought, event, decision …"
+  },
+  "На 100 граммов": {
+    "de": "Pro 100 g",
+    "en": "Per 100 g"
+  },
+  "На порцию": {
+    "de": "Pro Portion",
+    "en": "Per serving"
+  },
+  "Наблюдения": {
+    "de": "Beobachtungen",
+    "en": "Observations"
+  },
+  "Название": {
+    "de": "Name",
+    "en": "Name"
+  },
+  "Название порции": {
+    "de": "Bezeichnung der Portion",
+    "en": "Serving label"
+  },
+  "Найти": {
+    "de": "Suchen",
+    "en": "Search"
+  },
+  "Найти книгу": {
+    "de": "Buch suchen",
+    "en": "Find a book"
+  },
+  "Например, завтрак": {
+    "de": "Zum Beispiel Frühstück",
+    "en": "For example, breakfast"
+  },
+  "Например, присед": {
+    "de": "Zum Beispiel Kniebeugen",
+    "en": "For example, squat"
+  },
+  "Не показывать в плане": {
+    "de": "Nicht im Plan anzeigen",
+    "en": "Hide from plan"
+  },
+  "Не указывать": {
+    "de": "Keine Angabe",
+    "en": "Not specified"
+  },
+  "Недавнее": {
+    "de": "Zuletzt verwendet",
+    "en": "Recent"
+  },
+  "Необязательно": {
+    "de": "Optional",
+    "en": "Optional"
+  },
+  "Новая цель": {
+    "de": "Neues Ziel",
+    "en": "New goal"
+  },
+  "Обновить": {
+    "de": "Aktualisieren",
+    "en": "Refresh"
+  },
+  "Одно реалистичное изменение": {
+    "de": "Eine realistische Änderung",
+    "en": "One realistic change"
+  },
+  "Ориентиры питания": {
+    "de": "Ernährungsziele",
+    "en": "Nutrition targets"
+  },
+  "Отмена": {
+    "de": "Abbrechen",
+    "en": "Cancel"
+  },
+  "Под вашим контролем": {
+    "de": "Unter Ihrer Kontrolle",
+    "en": "Under your control"
+  },
+  "Повтор": {
+    "de": "Wiederholung",
+    "en": "Repeat"
+  },
+  "Повторить последний подход": {
+    "de": "Letzten Satz wiederholen",
+    "en": "Repeat last set"
+  },
+  "Повторы": {
+    "de": "Wiederholungen",
+    "en": "Repetitions"
+  },
+  "Подход №": {
+    "de": "Satz Nr.",
+    "en": "Set no."
+  },
+  "Поиск": {
+    "de": "Suche",
+    "en": "Search"
+  },
+  "Поиск по Life OS": {
+    "de": "In Life OS suchen",
+    "en": "Search Life OS"
+  },
+  "Предыдущий день": {
+    "de": "Vorheriger Tag",
+    "en": "Previous day"
+  },
+  "Продукт / блюдо": {
+    "de": "Lebensmittel / Gericht",
+    "en": "Food / meal"
+  },
+  "Продукт или блюдо": {
+    "de": "Lebensmittel oder Gericht",
+    "en": "Food or meal"
+  },
+  "Продукты и блюда": {
+    "de": "Lebensmittel und Gerichte",
+    "en": "Foods and meals"
+  },
+  "Разделы": {
+    "de": "Bereiche",
+    "en": "Sections"
+  },
+  "Разовое действие": {
+    "de": "Einmalige Aufgabe",
+    "en": "One-time task"
+  },
+  "Разовые действия": {
+    "de": "Einmalige Aufgaben",
+    "en": "One-time tasks"
+  },
+  "Расчёт": {
+    "de": "Berechnung",
+    "en": "Calculation"
+  },
+  "Резервные копии": {
+    "de": "Sicherungen",
+    "en": "Backups"
+  },
+  "Решение": {
+    "de": "Entscheidung",
+    "en": "Decision"
+  },
+  "Ритм": {
+    "de": "Rhythmus",
+    "en": "Rhythm"
+  },
+  "Роль цели": {
+    "de": "Rolle des Ziels",
+    "en": "Goal role"
+  },
+  "Рутины": {
+    "de": "Routinen",
+    "en": "Routines"
+  },
+  "Рутины и добавки": {
+    "de": "Routinen und Supplements",
+    "en": "Routines and supplements"
+  },
+  "Сводка дня": {
+    "de": "Tagesübersicht",
+    "en": "Daily summary"
+  },
+  "Сводка по книгам": {
+    "de": "Buchübersicht",
+    "en": "Book summary"
+  },
+  "Связь с целью": {
+    "de": "Verknüpfung mit Ziel",
+    "en": "Goal link"
+  },
+  "Сейчас": {
+    "de": "Jetzt",
+    "en": "Now"
+  },
+  "Следующий день": {
+    "de": "Nächster Tag",
+    "en": "Next day"
+  },
+  "Сон, часов": {
+    "de": "Schlaf, Stunden",
+    "en": "Sleep, hours"
+  },
+  "Состояние элементов": {
+    "de": "Elementstatus",
+    "en": "Item status"
+  },
+  "Сохранить как готовое блюдо": {
+    "de": "Als Gericht speichern",
+    "en": "Save as a meal"
+  },
+  "Статус": {
+    "de": "Status",
+    "en": "Status"
+  },
+  "Страниц": {
+    "de": "Seiten",
+    "en": "Pages"
+  },
+  "Страховка": {
+    "de": "Absicherung",
+    "en": "Safety net"
+  },
+  "Сфера": {
+    "de": "Lebensbereich",
+    "en": "Life area"
+  },
+  "Текущая база будет сохранена в резервной копии, затем заменена данными из файла.": {
+    "de": "Die aktuelle Datenbank wird gesichert und anschließend durch die Daten aus der Datei ersetzt.",
+    "en": "The current database will be backed up, then replaced with the data from this file."
+  },
+  "Тип": {
+    "de": "Typ",
+    "en": "Type"
+  },
+  "Тип записи": {
+    "de": "Eintragstyp",
+    "en": "Entry type"
+  },
+  "Точное время": {
+    "de": "Genaue Uhrzeit",
+    "en": "Exact time"
+  },
+  "Тренировка": {
+    "de": "Training",
+    "en": "Workout"
+  },
+  "Углеводы, г": {
+    "de": "Kohlenhydrate, g",
+    "en": "Carbohydrates, g"
+  },
+  "Упражнения": {
+    "de": "Übungen",
+    "en": "Exercises"
+  },
+  "Утро": {
+    "de": "Morgen",
+    "en": "Morning"
+  },
+  "Факты": {
+    "de": "Einträge",
+    "en": "Entries"
+  },
+  "Цели": {
+    "de": "Ziele",
+    "en": "Goals"
+  },
+  "Цели, действия, записи, книги": {
+    "de": "Ziele, Aufgaben, Einträge, Bücher",
+    "en": "Goals, tasks, entries, books"
+  },
+  "Через интервал": {
+    "de": "In Intervallen",
+    "en": "At intervals"
+  },
+  "Что было": {
+    "de": "Was gab es?",
+    "en": "What did you have?"
+  },
+  "Что важно зафиксировать?": {
+    "de": "Was möchten Sie festhalten?",
+    "en": "What would you like to record?"
+  },
+  "Что изменить на следующей неделе?": {
+    "de": "Was soll sich nächste Woche ändern?",
+    "en": "What should change next week?"
+  },
+  "Что мешало?": {
+    "de": "Was hat Sie behindert?",
+    "en": "What got in the way?"
+  },
+  "Что помогло двигаться?": {
+    "de": "Was hat Sie weitergebracht?",
+    "en": "What helped you move forward?"
+  },
+  "Что читали": {
+    "de": "Was haben Sie gelesen?",
+    "en": "What did you read?"
+  },
+  "кг, раз, минут...": {
+    "de": "kg, Mal, Minuten …",
+    "en": "kg, times, minutes …"
+  },
+  "порция, тарелка, штука": {
+    "de": "Portion, Teller, Stück",
+    "en": "serving, plate, piece"
+  },
+  "{0} без отметки, {1} осознанно пропущено за 30 дней": {
+    "de": "{0} ohne Eintrag, {1} bewusst ausgelassen in 30 Tagen",
+    "en": "{0} unmarked, {1} intentionally skipped over 30 days"
+  },
+  "{0} осталось в плане": {
+    "de": "Noch {0} Aufgaben im Plan",
+    "en": "{0} tasks remaining in the plan"
+  },
+  "{0}: в среднем {1} {2}": {
+    "de": "{0}: durchschnittlich {1} {2}",
+    "en": "{0}: average {1} {2}"
+  },
+  "{0}: выполнено {1}%": {
+    "de": "{0}: {1}% erledigt",
+    "en": "{0}: {1}% completed"
+  },
+  "{0}: серия {1}": {
+    "de": "{0}: Serie von {1}",
+    "en": "{0}: streak of {1}"
+  },
+  "В этот день не было запланированных действий": {
+    "de": "Für diesen Tag waren keine Aufgaben geplant.",
+    "en": "No tasks were planned for this day."
+  },
+  "Вес на {0} кг {1}": {
+    "de": "Gewicht um {0} kg {1}",
+    "en": "Weight {0} kg {1}"
+  },
+  "Выполнено {0} из {1}": {
+    "de": "{0} von {1} erledigt",
+    "en": "{0} of {1} completed"
+  },
+  "Выполнено {0}% запланированных дней": {
+    "de": "An {0}% der geplanten Tage erledigt",
+    "en": "Completed on {0}% of scheduled days"
+  },
+  "Выполнено {0}, осознанно пропущено {1}": {
+    "de": "{0} erledigt, {1} bewusst ausgelassen",
+    "en": "{0} completed, {1} intentionally skipped"
+  },
+  "Выполнено {0}, пропущено {1} · можно отметить состояние": {
+    "de": "{0} erledigt, {1} ausgelassen · Zeit für einen Check-in",
+    "en": "{0} completed, {1} skipped · you can log a check-in"
+  },
+  "Главный фокус: {0}": {
+    "de": "Fokus: {0}",
+    "en": "Main focus: {0}"
+  },
+  "Добавьте один выполнимый шаг": {
+    "de": "Fügen Sie eine machbare Aufgabe hinzu.",
+    "en": "Add one achievable task."
+  },
+  "Закрыто {0} из {1} действий": {
+    "de": "{0} von {1} Aufgaben erledigt",
+    "en": "{0} of {1} tasks completed"
+  },
+  "Закрыто {0} из {1} действий · можно отметить состояние": {
+    "de": "{0} von {1} Aufgaben erledigt · Zeit für einen Check-in",
+    "en": "{0} of {1} tasks completed · you can log a check-in"
+  },
+  "История прогрессии начнётся с первой записи": {
+    "de": "Der Fortschrittsverlauf beginnt mit dem ersten Eintrag.",
+    "en": "Your progress history starts with the first entry."
+  },
+  "Итог выбранного дня": {
+    "de": "Rückblick für den gewählten Tag",
+    "en": "Selected day’s summary"
+  },
+  "На сегодня не осталось действий": {
+    "de": "Für heute sind keine Aufgaben mehr offen.",
+    "en": "No tasks left for today."
+  },
+  "На сегодня нет конкретного шага": {
+    "de": "Noch keine konkrete Aufgabe für heute",
+    "en": "No specific task for today yet"
+  },
+  "Ориентир {0} {1} · дней с записями: {2}": {
+    "de": "Zielwert {0} {1} · {2} Tage mit Einträgen",
+    "en": "Target {0} {1} · {2} days with entries"
+  },
+  "Пересмотреть": {
+    "de": "Überprüfen",
+    "en": "Review"
+  },
+  "План на сегодня выполнен": {
+    "de": "Tagesplan erledigt",
+    "en": "Today’s plan is complete"
+  },
+  "По фактам": {
+    "de": "Aus Ihren Daten",
+    "en": "From your data"
+  },
+  "Подходов: {0} · общий объём {1} кг": {
+    "de": "{0} Sätze · Gesamtvolumen {1} kg",
+    "en": "{0} sets · total volume {1} kg"
+  },
+  "Последнее незавершённое действие на сегодня": {
+    "de": "Letzte offene Aufgabe für heute",
+    "en": "Last pending task for today"
+  },
+  "Просроченный шаг": {
+    "de": "Überfällige Aufgabe",
+    "en": "Overdue task"
+  },
+  "С {0} по {1}": {
+    "de": "Von {0} bis {1}",
+    "en": "From {0} to {1}"
+  },
+  "С чего стоит начать сегодня?": {
+    "de": "Womit möchten Sie heute beginnen?",
+    "en": "Where would you like to start today?"
+  },
+  "Следующее{0}: {1}": {
+    "de": "Als Nächstes{0}: {1}",
+    "en": "Next{0}: {1}"
+  },
+  "Тренировочных дней за месяц: {0}": {
+    "de": "Trainingstage in 30 Tagen: {0}",
+    "en": "Workout days in 30 days: {0}"
+  },
+  "Упражнения настроены, подходов пока нет": {
+    "de": "Übungen angelegt, aber noch keine Sätze erfasst",
+    "en": "Exercises set up, but no sets logged yet"
+  },
+  "выше": {
+    "de": "höher",
+    "en": "higher"
+  },
+  "ниже": {
+    "de": "niedriger",
+    "en": "lower"
+  },
+  "Поле обязательно": {
+    "de": "Dieses Feld ist erforderlich.",
+    "en": "This field is required."
+  },
+  "Слишком длинное значение, максимум {0} символов": {
+    "de": "Der Wert ist zu lang. Höchstens {0} Zeichen sind erlaubt.",
+    "en": "The value is too long. Maximum {0} characters."
+  },
+  "Ожидалось число": {
+    "de": "Bitte geben Sie eine Zahl ein.",
+    "en": "Please enter a number."
+  },
+  "Ожидалось конечное число": {
+    "de": "Bitte geben Sie eine endliche Zahl ein.",
+    "en": "Please enter a finite number."
+  },
+  "Значение должно быть не меньше {0}": {
+    "de": "Der Wert muss mindestens {0} betragen.",
+    "en": "The value must be at least {0}."
+  },
+  "Значение должно быть не больше {0}": {
+    "de": "Der Wert darf höchstens {0} betragen.",
+    "en": "The value must be at most {0}."
+  },
+  "Дата обязательна": {
+    "de": "Ein Datum ist erforderlich.",
+    "en": "A date is required."
+  },
+  "Неверная дата": {
+    "de": "Ungültiges Datum.",
+    "en": "Invalid date."
+  },
+  "Неверное время": {
+    "de": "Ungültige Uhrzeit.",
+    "en": "Invalid time."
+  },
+  "Неизвестный статус книги": {
+    "de": "Unbekannter Buchstatus.",
+    "en": "Unknown book status."
+  },
+  "Книга не найдена": {
+    "de": "Buch nicht gefunden.",
+    "en": "Book not found."
+  },
+  "Неизвестный тип элемента": {
+    "de": "Unbekannter Elementtyp.",
+    "en": "Unknown item type."
+  },
+  "Неизвестный статус": {
+    "de": "Unbekannter Status.",
+    "en": "Unknown status."
+  },
+  "Неизвестная частота": {
+    "de": "Unbekannte Wiederholung.",
+    "en": "Unknown frequency."
+  },
+  "Интервал должен быть целым числом": {
+    "de": "Das Intervall muss eine ganze Zahl sein.",
+    "en": "The interval must be a whole number."
+  },
+  "Неизвестное время дня": {
+    "de": "Unbekannte Tageszeit.",
+    "en": "Unknown time of day."
+  },
+  "Неверные дополнительные данные": {
+    "de": "Ungültige Zusatzdaten.",
+    "en": "Invalid additional data."
+  },
+  "Количество страниц книги должно быть целым числом": {
+    "de": "Die Seitenzahl des Buches muss eine ganze Zahl sein.",
+    "en": "The book’s page count must be a whole number."
+  },
+  "Неверная связанная цель": {
+    "de": "Ungültige Zielverknüpfung.",
+    "en": "Invalid linked goal."
+  },
+  "Неизвестный способ расчёта питания": {
+    "de": "Unbekannte Nährwertberechnung.",
+    "en": "Unknown nutrition calculation method."
+  },
+  "Неверный переключатель цели": {
+    "de": "Ungültige Zieloption.",
+    "en": "Invalid goal option."
+  },
+  "Связанная цель не найдена": {
+    "de": "Verknüpftes Ziel nicht gefunden.",
+    "en": "Linked goal not found."
+  },
+  "Нет изменений": {
+    "de": "Keine Änderungen.",
+    "en": "No changes."
+  },
+  "Элемент не найден": {
+    "de": "Element nicht gefunden.",
+    "en": "Item not found."
+  },
+  "Тип созданного элемента нельзя изменить": {
+    "de": "Der Typ eines bestehenden Elements kann nicht geändert werden.",
+    "en": "The type of an existing item cannot be changed."
+  },
+  "Неизвестный тип записи": {
+    "de": "Unbekannter Eintragstyp.",
+    "en": "Unknown entry type."
+  },
+  "Повторы и номер подхода должны быть целыми числами": {
+    "de": "Wiederholungen und Satznummer müssen ganze Zahlen sein.",
+    "en": "Repetitions and set number must be whole numbers."
+  },
+  "Оценки состояния должны быть целыми числами": {
+    "de": "Bewertungen müssen ganze Zahlen sein.",
+    "en": "Check-in ratings must be whole numbers."
+  },
+  "Укажите вес больше нуля": {
+    "de": "Geben Sie ein Gewicht größer als null ein.",
+    "en": "Enter a weight greater than zero."
+  },
+  "Заметка не может быть пустой": {
+    "de": "Die Notiz darf nicht leer sein.",
+    "en": "The note cannot be empty."
+  },
+  "Количество страниц не может быть отрицательным": {
+    "de": "Die Seitenzahl darf nicht negativ sein.",
+    "en": "The page count cannot be negative."
+  },
+  "Количество страниц должно быть целым числом": {
+    "de": "Die Seitenzahl muss eine ganze Zahl sein.",
+    "en": "The page count must be a whole number."
+  },
+  "Укажите страницы или заметку о чтении": {
+    "de": "Geben Sie gelesene Seiten oder eine Lesenotiz an.",
+    "en": "Enter pages read or a reading note."
+  },
+  "Состояние не связывается с элементом": {
+    "de": "Ein Check-in kann nicht mit einem Element verknüpft werden.",
+    "en": "A check-in cannot be linked to an item."
+  },
+  "Отметьте хотя бы один показатель состояния": {
+    "de": "Geben Sie mindestens einen Wert zum Befinden an.",
+    "en": "Enter at least one check-in value."
+  },
+  "Укажите количество повторов": {
+    "de": "Geben Sie die Anzahl der Wiederholungen an.",
+    "en": "Enter the number of repetitions."
+  },
+  "Связанный элемент не найден": {
+    "de": "Verknüpftes Element nicht gefunden.",
+    "en": "Linked item not found."
+  },
+  "Выбран элемент неподходящего типа": {
+    "de": "Das gewählte Element hat einen ungeeigneten Typ.",
+    "en": "The selected item has an incompatible type."
+  },
+  "Состояние за этот день уже записано": {
+    "de": "Für diesen Tag gibt es bereits einen Check-in.",
+    "en": "A check-in already exists for this day."
+  },
+  "Неверные данные блюда": {
+    "de": "Ungültige Gerichtsdaten.",
+    "en": "Invalid meal data."
+  },
+  "Можно сохранить только блюдо": {
+    "de": "Es kann nur ein Gericht gespeichert werden.",
+    "en": "Only a meal can be saved."
+  },
+  "Блюдо должно быть рассчитано на порцию": {
+    "de": "Das Gericht muss pro Portion berechnet sein.",
+    "en": "The meal must be calculated per serving."
+  },
+  "Неверные данные книги": {
+    "de": "Ungültige Buchdaten.",
+    "en": "Invalid book data."
+  },
+  "Можно сохранить только книгу": {
+    "de": "Es kann nur ein Buch gespeichert werden.",
+    "en": "Only a book can be saved."
+  },
+  "Запись не найдена": {
+    "de": "Eintrag nicht gefunden.",
+    "en": "Entry not found."
+  },
+  "Тип созданной записи нельзя изменить": {
+    "de": "Der Typ eines bestehenden Eintrags kann nicht geändert werden.",
+    "en": "The type of an existing entry cannot be changed."
+  },
+  "Неверное состояние действия": {
+    "de": "Ungültiger Aufgabenstatus.",
+    "en": "Invalid task state."
+  },
+  "Этот элемент нельзя отмечать": {
+    "de": "Dieses Element kann nicht abgehakt werden.",
+    "en": "This item cannot be checked off."
+  },
+  "Неверный тип отметки": {
+    "de": "Ungültige Markierung.",
+    "en": "Invalid check type."
+  },
+  "Это не файл Life OS": {
+    "de": "Dies ist keine Life-OS-Datei.",
+    "en": "This is not a Life OS file."
+  },
+  "Версия файла не поддерживается": {
+    "de": "Diese Dateiversion wird nicht unterstützt.",
+    "en": "This file version is not supported."
+  },
+  "В файле повреждена структура данных": {
+    "de": "Die Datenstruktur der Datei ist beschädigt.",
+    "en": "The file’s data structure is damaged."
+  },
+  "В файле слишком много записей": {
+    "de": "Die Datei enthält zu viele Einträge.",
+    "en": "The file contains too many records."
+  },
+  "Повреждена запись элемента": {
+    "de": "Ein Elementdatensatz ist beschädigt.",
+    "en": "An item record is damaged."
+  },
+  "У элемента неверный идентификатор": {
+    "de": "Ein Element hat eine ungültige Kennung.",
+    "en": "An item has an invalid identifier."
+  },
+  "В файле повторяется идентификатор элемента": {
+    "de": "Die Datei enthält eine doppelte Elementkennung.",
+    "en": "The file contains a duplicate item identifier."
+  },
+  "Элемент ссылается на отсутствующую цель": {
+    "de": "Ein Element verweist auf ein fehlendes Ziel.",
+    "en": "An item refers to a missing goal."
+  },
+  "Повреждена запись журнала": {
+    "de": "Ein Journaleintrag ist beschädigt.",
+    "en": "A journal record is damaged."
+  },
+  "У записи неверный идентификатор": {
+    "de": "Ein Eintrag hat eine ungültige Kennung.",
+    "en": "A record has an invalid identifier."
+  },
+  "В файле повторяется идентификатор записи": {
+    "de": "Die Datei enthält eine doppelte Eintragskennung.",
+    "en": "The file contains a duplicate record identifier."
+  },
+  "Запись ссылается на отсутствующий элемент": {
+    "de": "Ein Eintrag verweist auf ein fehlendes Element.",
+    "en": "A record refers to a missing item."
+  },
+  "Запись связана с элементом неподходящего типа": {
+    "de": "Ein Eintrag ist mit einem ungeeigneten Elementtyp verknüpft.",
+    "en": "A record is linked to an incompatible item type."
+  },
+  "В файле повторяется состояние за день": {
+    "de": "Die Datei enthält doppelte Check-ins für einen Tag.",
+    "en": "The file contains duplicate daily check-ins."
+  },
+  "В файле повторяется состояние разового действия": {
+    "de": "Die Datei enthält doppelte Statusangaben für eine einmalige Aufgabe.",
+    "en": "The file contains duplicate states for a one-time task."
+  },
+  "В файле повторяется дневная отметка": {
+    "de": "Die Datei enthält eine doppelte Tagesmarkierung.",
+    "en": "The file contains a duplicate daily check."
+  },
+  "Повреждена настройка": {
+    "de": "Eine Einstellung ist beschädigt.",
+    "en": "A setting is damaged."
+  },
+  "В файле повторяется настройка": {
+    "de": "Die Datei enthält eine doppelte Einstellung.",
+    "en": "The file contains a duplicate setting."
+  },
+  "В файле повреждена настройка": {
+    "de": "Eine Einstellung in der Datei ist beschädigt.",
+    "en": "A setting in the file is damaged."
+  },
+  "Неизвестный тип резервной копии": {
+    "de": "Unbekannter Sicherungstyp.",
+    "en": "Unknown backup type."
+  },
+  "Неверное имя резервной копии": {
+    "de": "Ungültiger Sicherungsname.",
+    "en": "Invalid backup name."
+  },
+  "Резервная копия не найдена": {
+    "de": "Sicherung nicht gefunden.",
+    "en": "Backup not found."
+  },
+  "Резервная копия повреждена": {
+    "de": "Die Sicherung ist beschädigt.",
+    "en": "The backup is damaged."
+  },
+  "Копия создана более новой версией Life OS": {
+    "de": "Die Sicherung wurde mit einer neueren Version von Life OS erstellt.",
+    "en": "The backup was created by a newer version of Life OS."
+  },
+  "Файл слишком большой": {
+    "de": "Die Datei ist zu groß.",
+    "en": "The file is too large."
+  },
+  "Неверный JSON": {
+    "de": "Ungültiges JSON.",
+    "en": "Invalid JSON."
+  },
+  "Ожидался объект": {
+    "de": "Ein JSON-Objekt wurde erwartet.",
+    "en": "A JSON object was expected."
+  },
+  "Импорт не подтверждён": {
+    "de": "Der Import wurde nicht bestätigt.",
+    "en": "Import was not confirmed."
+  },
+  "Восстановление не подтверждено": {
+    "de": "Die Wiederherstellung wurde nicht bestätigt.",
+    "en": "Restore was not confirmed."
+  },
+  "Неверное ограничение поиска": {
+    "de": "Ungültige Begrenzung der Suchergebnisse.",
+    "en": "Invalid search limit."
+  },
+  "Такая запись уже существует": {
+    "de": "Dieser Eintrag existiert bereits.",
+    "en": "This entry already exists."
+  },
+  " в {0}": {
+    "de": " um {0}",
+    "en": " at {0}"
+  },
+  "Добавить {0}": {
+    "de": "{0} hinzufügen",
+    "en": "Add {0}"
+  },
+  "Darstellung": {
+    "de": "Darstellung",
+    "en": "Appearance"
+  },
+  "Sprache": {
+    "de": "Sprache",
+    "en": "Language"
+  },
+  "Design": {
+    "de": "Design",
+    "en": "Theme"
+  },
+  "System": {
+    "de": "System",
+    "en": "System"
+  },
+  "Hell": {
+    "de": "Hell",
+    "en": "Light"
+  },
+  "Dunkel": {
+    "de": "Dunkel",
+    "en": "Dark"
+  },
+  "Dunkles Design aktivieren": {
+    "de": "Dunkles Design aktivieren",
+    "en": "Enable dark mode"
+  },
+  "Helles Design aktivieren": {
+    "de": "Helles Design aktivieren",
+    "en": "Enable light mode"
+  },
+  "Systemeinstellung verwenden": {
+    "de": "Systemeinstellung verwenden",
+    "en": "Use system setting"
+  },
+  "Выполнение за 7 дней": {
+    "de": "Erledigung in 7 Tagen",
+    "en": "Completion over 7 days"
+  },
+  "Записать питание": {
+    "de": "Ernährung erfassen",
+    "en": "Log nutrition"
+  },
+  "Питание за день": {
+    "de": "Tägliche Ernährung",
+    "en": "Daily nutrition"
+  },
+  "Пищевая ценность": {
+    "de": "Nährwerte",
+    "en": "Nutrition values"
+  },
+  "Последний вес": {
+    "de": "Letztes Gewicht",
+    "en": "Latest weight"
+  },
+  "01 / Направление": {
+    "de": "01 / Richtung",
+    "en": "01 / Direction"
+  },
+  "01 / Учиться на практике": {
+    "de": "01 / Durch Praxis lernen",
+    "en": "01 / Learn by doing"
+  },
+  "02 / Кайдзен": {
+    "de": "02 / Kaizen",
+    "en": "02 / Kaizen"
+  },
+  "02 / Система": {
+    "de": "02 / System",
+    "en": "02 / System"
+  },
+  "03 / Подтверждения за 90 дней": {
+    "de": "03 / Ergebnisse aus 90 Tagen",
+    "en": "03 / Evidence from 90 days"
+  },
+  "В обзоре можно добавить критерий: как поймёшь, что изменение помогло.": {
+    "de": "Ergänze im Rückblick, woran du eine Verbesserung erkennst.",
+    "en": "Add a success criterion in your review: how will you know the change helped?"
+  },
+  "Выбери направление, сделай следующий шаг простым и собирай реальные подтверждения роста.": {
+    "de": "Wähle eine Richtung, mache den nächsten Schritt einfach und sammle echte Ergebnisse.",
+    "en": "Choose a direction, make the next step easy and collect real evidence of growth."
+  },
+  "Выбрать направление": {
+    "de": "Richtung wählen",
+    "en": "Choose a direction"
+  },
+  "Добавь личный смысл: почему это направление важно?": {
+    "de": "Warum ist dir diese Richtung persönlich wichtig?",
+    "en": "Add your personal reason: why does this direction matter?"
+  },
+  "Ещё не задано": {
+    "de": "Noch offen",
+    "en": "Not set yet"
+  },
+  "Записать результат": {
+    "de": "Ergebnis festhalten",
+    "en": "Record evidence"
+  },
+  "Здесь появятся твои решения, открытия и работающие результаты.": {
+    "de": "Hier finden deine Lösungen, Erkenntnisse und Ergebnisse ihren Platz.",
+    "en": "Your solutions, discoveries and working results will appear here."
+  },
+  "К недельному обзору": {
+    "de": "Zum Wochenrückblick",
+    "en": "Open weekly review"
+  },
+  "Кайдзен / Недельный цикл": {
+    "de": "Kaizen / Wochenzyklus",
+    "en": "Kaizen / Weekly cycle"
+  },
+  "Как пойму, что стало лучше?": {
+    "de": "Woran erkenne ich eine Verbesserung?",
+    "en": "How will I know it improved?"
+  },
+  "Кем ты хочешь становиться?": {
+    "de": "Wer möchtest du werden?",
+    "en": "Who do you want to become?"
+  },
+  "Кем я становлюсь": {
+    "de": "Wer ich werde",
+    "en": "Who I am becoming"
+  },
+  "Кем я хочу становиться?": {
+    "de": "Wer möchte ich werden?",
+    "en": "Who do I want to become?"
+  },
+  "Критерий проверки": {
+    "de": "Erfolgskriterium",
+    "en": "Success criterion"
+  },
+  "Личная система развития": {
+    "de": "Dein Entwicklungssystem",
+    "en": "Your growth system"
+  },
+  "Личное направление": {
+    "de": "Persönliche Richtung",
+    "en": "Personal direction"
+  },
+  "Любимый чай и видимый результат": {
+    "de": "Lieblingstee und ein sichtbares Ergebnis",
+    "en": "A favourite tea and a visible result"
+  },
+  "Маленькие действия имеют значение": {
+    "de": "Kleine Schritte zählen",
+    "en": "Small actions count"
+  },
+  "Минимальная версия на трудный день": {
+    "de": "Kleinste Version für schwere Tage",
+    "en": "Smallest version for a difficult day"
+  },
+  "Минимум": {
+    "de": "Minimum",
+    "en": "Minimum"
+  },
+  "Минимум выполнен — ритм сохранён": {
+    "de": "Minimum geschafft · Rhythmus bewahrt",
+    "en": "Minimum done · Rhythm maintained"
+  },
+  "Минимум:": {
+    "de": "Minimum:",
+    "en": "Minimum:"
+  },
+  "Мой путь": {
+    "de": "Mein Weg",
+    "en": "My path"
+  },
+  "Название практики": {
+    "de": "Name der Praxis",
+    "en": "Practice name"
+  },
+  "Написал функцию без подсказки": {
+    "de": "Eine Funktion ohne Vorlage geschrieben",
+    "en": "Wrote a function without hints"
+  },
+  "Направление": {
+    "de": "Richtung",
+    "en": "Direction"
+  },
+  "Направление важнее скорости": {
+    "de": "Richtung vor Geschwindigkeit",
+    "en": "Direction before speed"
+  },
+  "Например: начать без отвлечений в три вечера": {
+    "de": "Zum Beispiel: an drei Abenden ohne Ablenkung anfangen",
+    "en": "For example: start without distractions on three evenings"
+  },
+  "Настроить направление": {
+    "de": "Richtung gestalten",
+    "en": "Shape direction"
+  },
+  "Настроить практику": {
+    "de": "Praxis gestalten",
+    "en": "Shape practice"
+  },
+  "Начни с одного направления и одной небольшой практики. Остальное вырастет из опыта.": {
+    "de": "Beginne mit einer Richtung und einer kleinen Praxis. Der Rest wächst aus Erfahrung.",
+    "en": "Start with one direction and one small practice. Let experience guide the rest."
+  },
+  "Начни с того, каким человеком хочешь становиться.": {
+    "de": "Beginne damit, wer du werden möchtest.",
+    "en": "Start with the person you want to become."
+  },
+  "Не выбран": {
+    "de": "Noch offen",
+    "en": "Not chosen"
+  },
+  "Недельный эксперимент": {
+    "de": "Wochenexperiment",
+    "en": "Weekly experiment"
+  },
+  "Одна простая практика — хорошее начало. Привяжи её к знакомому действию.": {
+    "de": "Eine einfache Praxis reicht zum Anfang. Verknüpfe sie mit etwas Vertrautem.",
+    "en": "One simple practice is a good start. Link it to something you already do."
+  },
+  "Одно изменение за раз": {
+    "de": "Eine Änderung nach der anderen",
+    "en": "One change at a time"
+  },
+  "Одно небольшое улучшение": {
+    "de": "Eine kleine Verbesserung",
+    "en": "One small improvement"
+  },
+  "Опиши результат и его подтверждение": {
+    "de": "Beschreibe das Ergebnis und seinen Beleg.",
+    "en": "Describe the result and its evidence."
+  },
+  "Открыть задачу и записать первый шаг": {
+    "de": "Eine Aufgabe öffnen und den ersten Schritt notieren",
+    "en": "Open a problem and write down the first step"
+  },
+  "Повторяемые практики": {
+    "de": "Wiederkehrende Praxis",
+    "en": "Repeatable practices"
+  },
+  "Подтверждение развития": {
+    "de": "Beleg deiner Entwicklung",
+    "en": "Evidence of growth"
+  },
+  "Пока нет записей за этот день. Один конкретный результат полезнее списка часов.": {
+    "de": "Noch keine Ergebnisse für diesen Tag. Ein konkretes Ergebnis sagt mehr als gezählte Stunden.",
+    "en": "No evidence for this day yet. One concrete result says more than a list of hours."
+  },
+  "Положить блокнот на стол, убрать телефон": {
+    "de": "Notizbuch bereitlegen, Handy weglegen",
+    "en": "Put out a notebook and put the phone away"
+  },
+  "Пора проверить": {
+    "de": "Zeit zum Prüfen",
+    "en": "Time to review"
+  },
+  "После утреннего кофе, за рабочим столом": {
+    "de": "Nach dem Morgenkaffee, am Schreibtisch",
+    "en": "After morning coffee, at my desk"
+  },
+  "Посмотри на факты. Проверь прошлое изменение. Выбери один эксперимент на следующую неделю.": {
+    "de": "Sieh dir die Fakten an. Prüfe die letzte Änderung. Wähle ein Experiment für die nächste Woche.",
+    "en": "Look at the evidence. Review the last change. Choose one experiment for next week."
+  },
+  "Почему это важно для меня?": {
+    "de": "Warum ist mir das wichtig?",
+    "en": "Why does this matter to me?"
+  },
+  "Практика": {
+    "de": "Praxis",
+    "en": "Practice"
+  },
+  "Практика становиться собой": {
+    "de": "Jeden Tag wachsen",
+    "en": "A practice of becoming"
+  },
+  "Практики сегодня": {
+    "de": "Praxis heute",
+    "en": "Today's practices"
+  },
+  "Проверить:": {
+    "de": "Prüfen am:",
+    "en": "Review on:"
+  },
+  "Прошлый эксперимент": {
+    "de": "Letztes Experiment",
+    "en": "Previous experiment"
+  },
+  "Результат сохранён": {
+    "de": "Ergebnis gespeichert",
+    "en": "Evidence saved"
+  },
+  "Результат, объяснение своими словами или ссылка на работу": {
+    "de": "Ergebnis, eigene Erklärung oder Link zur Arbeit",
+    "en": "A result, explanation in your own words or link to your work"
+  },
+  "Результаты дня": {
+    "de": "Ergebnisse des Tages",
+    "en": "Today's evidence"
+  },
+  "Решённая задача, объяснение своими словами или маленький работающий результат.": {
+    "de": "Eine gelöste Aufgabe, eine eigene Erklärung oder ein kleines Ergebnis.",
+    "en": "A solved problem, an explanation in your own words or something small that works."
+  },
+  "Самочувствие и измерения": {
+    "de": "Befinden und Messwerte",
+    "en": "Wellbeing and measurements"
+  },
+  "Сделай повторение простым": {
+    "de": "Mache Wiederholung einfach",
+    "en": "Make repetition easy"
+  },
+  "Следующий маленький шаг": {
+    "de": "Nächster kleiner Schritt",
+    "en": "Next small step"
+  },
+  "Следующий шаг:": {
+    "de": "Nächster Schritt:",
+    "en": "Next step:"
+  },
+  "Следы развития": {
+    "de": "Spuren der Entwicklung",
+    "en": "Evidence of progress"
+  },
+  "Создать практику": {
+    "de": "Praxis anlegen",
+    "en": "Create a practice"
+  },
+  "Среда": {
+    "de": "Umgebung",
+    "en": "Environment"
+  },
+  "Среда: что подготовлю заранее?": {
+    "de": "Umgebung: Was bereite ich vor?",
+    "en": "Environment: what will I prepare?"
+  },
+  "Стать. Практиковать. Замечать.": {
+    "de": "Werden. Üben. Erkennen.",
+    "en": "Become. Practise. Notice."
+  },
+  "Текущий ориентир:": {
+    "de": "Aktueller Fokus:",
+    "en": "Current focus:"
+  },
+  "То, что уже получается": {
+    "de": "Was dir bereits gelingt",
+    "en": "What you can already do"
+  },
+  "Триггер": {
+    "de": "Auslöser",
+    "en": "Cue"
+  },
+  "Триггер: после чего начну?": {
+    "de": "Auslöser: Wann fange ich an?",
+    "en": "Cue: after what will I start?"
+  },
+  "Удовольствие": {
+    "de": "Freude",
+    "en": "Enjoyment"
+  },
+  "Улучшай способ, а не требуй больше сил.": {
+    "de": "Verbessere den Weg, nicht den Druck.",
+    "en": "Improve the process. Ease the effort."
+  },
+  "Человеком, который понимает и создаёт": {
+    "de": "Ein Mensch, der Dinge versteht und erschafft",
+    "en": "A person who understands and creates"
+  },
+  "Чем это подтверждается?": {
+    "de": "Woran lässt sich das erkennen?",
+    "en": "What is the evidence?"
+  },
+  "Что показало прошлое изменение?": {
+    "de": "Was hat die letzte Änderung bewirkt?",
+    "en": "What did the last change reveal?"
+  },
+  "Что получилось? Сохранить, изменить или отказаться?": {
+    "de": "Was ist passiert? Beibehalten, anpassen oder verwerfen?",
+    "en": "What happened? Keep, adapt or drop the change?"
+  },
+  "Что сделает практику приятной?": {
+    "de": "Was macht die Praxis angenehm?",
+    "en": "What will make the practice enjoyable?"
+  },
+  "Что сделает следующую неделю немного легче? Выбери одно изменение и способ проверить его пользу.": {
+    "de": "Was macht die nächste Woche etwas leichter? Wähle eine Änderung und prüfe ihren Nutzen.",
+    "en": "What would make next week a little easier? Choose one change and a way to check whether it helps."
+  },
+  "Что теперь получается?": {
+    "de": "Was gelingt dir jetzt?",
+    "en": "What can you do now?"
+  },
+  "Что я сделал или понял?": {
+    "de": "Was habe ich geschafft oder verstanden?",
+    "en": "What did I do or understand?"
+  },
+  "Шаги на сегодня": {
+    "de": "Schritte für heute",
+    "en": "Steps for today"
+  },
+  "практику": {
+    "de": "Praxis",
+    "en": "practice"
+  },
+  "Сначала задайте минимальную версию практики": {
+    "de": "Lege zuerst die kleinste Version der Praxis fest.",
+    "en": "Set the minimum version of the practice first."
+  },
+  "из них минимум:": {
+    "de": "davon Minimum:",
+    "en": "of these, minimum:"
+  },
+  "Результаты": {
+    "de": "Ergebnisse",
+    "en": "Evidence"
+  },
+  "Шаги за 7 дней": {
+    "de": "Schritte in 7 Tagen",
+    "en": "Steps in 7 days"
+  },
+  "Выполненные действия": {
+    "de": "Erledigte Schritte",
+    "en": "Completed steps"
+  },
+  "Из них минимум": {
+    "de": "Davon Minimum",
+    "en": "Of these, minimum"
+  },
+  "Ритм в трудные дни": {
+    "de": "Rhythmus an schweren Tagen",
+    "en": "Rhythm on difficult days"
+  },
+  "Подтверждения за 7 дней": {
+    "de": "Ergebnisse aus 7 Tagen",
+    "en": "Evidence from 7 days"
+  },
+  "Практики": {
+    "de": "Praxis",
+    "en": "Practices"
+  },
+  "Активные системы": {
+    "de": "Aktive Systeme",
+    "en": "Active systems"
+  },
+  "Что хочешь сделать?": {
+    "de": "Was möchtest du erledigen?",
+    "en": "What would you like to do?"
+  },
+  "Например: решить одну задачу": {
+    "de": "Zum Beispiel: eine Aufgabe lösen",
+    "en": "For example: solve one problem"
+  },
+  "Введите действие": {
+    "de": "Gib eine Aufgabe ein.",
+    "en": "Enter an action."
+  },
+  "Действие добавлено на {0}": {
+    "de": "Aufgabe für {0} hinzugefügt",
+    "en": "Action added for {0}"
+  },
+  "Привычки": {
+    "de": "Gewohnheiten",
+    "en": "Habits"
+  },
+  "Привычка": {
+    "de": "Gewohnheit",
+    "en": "Habit"
+  },
+  "Добавить привычку": {
+    "de": "Gewohnheit hinzufügen",
+    "en": "Add habit"
+  },
+  "Название привычки": {
+    "de": "Name der Gewohnheit",
+    "en": "Habit name"
+  },
+  "привычку": {
+    "de": "Gewohnheit",
+    "en": "habit"
+  },
+  "Условия выполнения": {
+    "de": "Ausführung",
+    "en": "Conditions"
+  },
+  "Когда начинать": {
+    "de": "Wann beginnen",
+    "en": "When to start"
+  },
+  "Когда": {
+    "de": "Wann",
+    "en": "When"
+  },
+  "После завтрака": {
+    "de": "Nach dem Frühstück",
+    "en": "After breakfast"
+  },
+  "Следующий шаг": {
+    "de": "Nächster Schritt",
+    "en": "Next step"
+  },
+  "Открыть задачу 3": {
+    "de": "Aufgabe 3 öffnen",
+    "en": "Open problem 3"
+  },
+  "Дополнительные условия": {
+    "de": "Weitere Optionen",
+    "en": "More options"
+  },
+  "Минимальный объём": {
+    "de": "Mindestumfang",
+    "en": "Minimum version"
+  },
+  "Записать первый шаг решения": {
+    "de": "Den ersten Lösungsschritt notieren",
+    "en": "Write down the first step"
+  },
+  "Что подготовить": {
+    "de": "Vorbereitung",
+    "en": "What to prepare"
+  },
+  "Подготовка": {
+    "de": "Vorbereitung",
+    "en": "Preparation"
+  },
+  "После выполнения": {
+    "de": "Nach der Ausführung",
+    "en": "After completing"
+  },
+  "После": {
+    "de": "Danach",
+    "en": "After"
+  },
+  "После:": {
+    "de": "Danach:",
+    "en": "After:"
+  },
+  "Материал или задание": {
+    "de": "Material oder Aufgabe",
+    "en": "Material or assignment"
+  },
+  "После другой привычки": {
+    "de": "Nach einer anderen Gewohnheit",
+    "en": "After another habit"
+  },
+  "Выполнен минимум": {
+    "de": "Minimum erledigt",
+    "en": "Minimum completed"
+  },
+  "Причина пропуска": {
+    "de": "Grund fürs Auslassen",
+    "en": "Reason for skipping"
+  },
+  "Не хватило времени": {
+    "de": "Zu wenig Zeit",
+    "en": "Not enough time"
+  },
+  "Забыл": {
+    "de": "Vergessen",
+    "en": "Forgot"
+  },
+  "Слишком сложно": {
+    "de": "Zu schwierig",
+    "en": "Too difficult"
+  },
+  "Не было условий": {
+    "de": "Bedingungen fehlten",
+    "en": "Conditions were not available"
+  },
+  "Отдых / восстановление": {
+    "de": "Ruhe / Erholung",
+    "en": "Rest / recovery"
+  },
+  "Другое": {
+    "de": "Anderes",
+    "en": "Other"
+  },
+  "Изменить условия": {
+    "de": "Bedingungen ändern",
+    "en": "Change conditions"
+  },
+  "Привычек пока нет": {
+    "de": "Noch keine Gewohnheiten",
+    "en": "No habits yet"
+  },
+  "Целей пока нет": {
+    "de": "Noch keine Ziele",
+    "en": "No goals yet"
+  },
+  "Разовых действий пока нет": {
+    "de": "Noch keine einmaligen Aufgaben",
+    "en": "No one-off actions yet"
+  },
+  "Занятие": {
+    "de": "Lerneinheit",
+    "en": "Session"
+  },
+  "Что сделано": {
+    "de": "Was wurde erledigt",
+    "en": "What was done"
+  },
+  "Результат или заметка": {
+    "de": "Ergebnis oder Notiz",
+    "en": "Result or note"
+  },
+  "Связь": {
+    "de": "Verknüpfung",
+    "en": "Link"
+  },
+  "Сохранить следующий шаг у привычки": {
+    "de": "Nächsten Schritt für die Gewohnheit speichern",
+    "en": "Save the next step to the habit"
+  },
+  "Результаты занятий за 90 дней": {
+    "de": "Lernergebnisse aus 90 Tagen",
+    "en": "Session results from 90 days"
+  },
+  "Открыть материал": {
+    "de": "Material öffnen",
+    "en": "Open material"
+  },
+  "Записать занятие": {
+    "de": "Lerneinheit erfassen",
+    "en": "Record session"
+  },
+  "Изменение на неделю": {
+    "de": "Änderung für diese Woche",
+    "en": "This week's change"
+  },
+  "Проверка:": {
+    "de": "Prüfung:",
+    "en": "Check:"
+  },
+  "Привычки и добавки": {
+    "de": "Gewohnheiten und Supplements",
+    "en": "Habits and supplements"
+  },
+  "Сокращённый объём": {
+    "de": "Reduzierter Umfang",
+    "en": "Reduced amount"
+  },
+  "Результат прошлого изменения": {
+    "de": "Ergebnis der letzten Änderung",
+    "en": "Result of the previous change"
+  },
+  "Изменения привычек": {
+    "de": "Gewohnheiten anpassen",
+    "en": "Habit changes"
+  },
+  "Попробовать изменение": {
+    "de": "Änderung testen",
+    "en": "Try a change"
+  },
+  "Что изменить": {
+    "de": "Was ändern",
+    "en": "What to change"
+  },
+  "Новый вариант": {
+    "de": "Neue Einstellung",
+    "en": "New version"
+  },
+  "Что мешает сейчас": {
+    "de": "Was steht im Weg",
+    "en": "What is getting in the way"
+  },
+  "Как проверить результат": {
+    "de": "Wie prüfen",
+    "en": "How to check the result"
+  },
+  "Дата проверки": {
+    "de": "Prüfdatum",
+    "en": "Review date"
+  },
+  "Применить и проверить": {
+    "de": "Anwenden und prüfen",
+    "en": "Apply and test"
+  },
+  "Результат изменения": {
+    "de": "Ergebnis der Änderung",
+    "en": "Change result"
+  },
+  "Оставить": {
+    "de": "Beibehalten",
+    "en": "Keep"
+  },
+  "Вернуть прежний вариант": {
+    "de": "Vorherige Einstellung wiederherstellen",
+    "en": "Restore previous version"
+  },
+  "Изменить ещё раз": {
+    "de": "Erneut anpassen",
+    "en": "Adjust again"
+  },
+  "Изменение привычки": {
+    "de": "Änderung einer Gewohnheit",
+    "en": "Habit change"
+  },
+  "Проверяется": {
+    "de": "Wird getestet",
+    "en": "Testing"
+  },
+  "Оставлено": {
+    "de": "Beibehalten",
+    "en": "Kept"
+  },
+  "Возвращён прежний вариант": {
+    "de": "Vorherige Einstellung wiederhergestellt",
+    "en": "Previous version restored"
+  },
+  "Пересмотрено": {
+    "de": "Erneut angepasst",
+    "en": "Revised"
+  },
+  "7 дней до изменения": {
+    "de": "7 Tage vor der Änderung",
+    "en": "7 days before the change"
+  },
+  "За время проверки": {
+    "de": "Während des Tests",
+    "en": "During the test"
+  },
+  "Оценить изменение": {
+    "de": "Änderung auswerten",
+    "en": "Review change"
+  },
+  "Изменений на проверке нет. Можно выбрать одну привычку и попробовать другой способ выполнения.": {
+    "de": "Aktuell keine Änderungen im Test. Wähle eine Gewohnheit und teste eine andere Ausführung.",
+    "en": "No changes are being tested. Choose a habit and try a different approach."
+  },
+  "Сначала добавьте привычку": {
+    "de": "Lege zuerst eine Gewohnheit an.",
+    "en": "Add a habit first."
+  },
+  "Изменение применено": {
+    "de": "Änderung angewendet",
+    "en": "Change applied"
+  },
+  "Выберите активную привычку": {
+    "de": "Wähle eine aktive Gewohnheit.",
+    "en": "Choose an active habit."
+  },
+  "Укажите ссылку http или https": {
+    "de": "Gib einen HTTP- oder HTTPS-Link an.",
+    "en": "Enter an HTTP or HTTPS link."
+  },
+  "Неверная связанная привычка": {
+    "de": "Ungültige verknüpfte Gewohnheit",
+    "en": "Invalid linked habit"
+  },
+  "Привычки не могут образовывать замкнутую цепочку": {
+    "de": "Gewohnheiten dürfen keine geschlossene Kette bilden.",
+    "en": "Habits cannot form a circular chain."
+  },
+  "Дата проверки не может быть в прошлом": {
+    "de": "Das Prüfdatum darf nicht in der Vergangenheit liegen.",
+    "en": "The review date cannot be in the past."
+  },
+  "Сначала завершите текущую проверку этой привычки": {
+    "de": "Schließe zuerst den aktuellen Test dieser Gewohnheit ab.",
+    "en": "Finish the current test for this habit first."
+  },
+  "Новый вариант совпадает с текущим": {
+    "de": "Die neue Einstellung entspricht der aktuellen.",
+    "en": "The new version matches the current one."
+  },
+  "Настройка уже изменена. Пересмотрите её вручную": {
+    "de": "Die Einstellung wurde bereits geändert. Prüfe sie manuell.",
+    "en": "The setting has already changed. Review it manually."
+  },
+  "Можно уменьшить объём или выбрать другое время.": {
+    "de": "Du kannst den Umfang reduzieren oder eine andere Zeit wählen.",
+    "en": "You can reduce the amount or choose a different time."
+  },
+  "Можно привязать начало к регулярному действию или задать точное время.": {
+    "de": "Du kannst den Beginn an eine bestehende Routine knüpfen oder eine Uhrzeit festlegen.",
+    "en": "You can link the start to a regular action or set a time."
+  },
+  "Можно уменьшить минимальный объём.": {
+    "de": "Du kannst den Mindestumfang reduzieren.",
+    "en": "You can reduce the minimum version."
+  },
+  "Можно заранее подготовить необходимые условия.": {
+    "de": "Du kannst die Bedingungen im Voraus vorbereiten.",
+    "en": "You can prepare the conditions beforehand."
+  },
+  "Можно пересмотреть расписание.": {
+    "de": "Du kannst den Zeitplan überprüfen.",
+    "en": "You can review the schedule."
+  },
+  "Можно пересмотреть условия выполнения.": {
+    "de": "Du kannst die Ausführung überprüfen.",
+    "en": "You can review the conditions."
+  },
+  "За 30 дней: {0} — {1}. {2}": {
+    "de": "In 30 Tagen: {0} — {1}. {2}",
+    "en": "In 30 days: {0} — {1}. {2}"
+  },
+  "Изменение привычки редактируется через обзор": {
+    "de": "Änderungen an Gewohnheiten werden in der Übersicht verwaltet.",
+    "en": "Habit changes are managed in the review."
+  },
+  "Сначала завершите проверку изменения": {
+    "de": "Schließe zuerst den Test der Änderung ab.",
+    "en": "Finish reviewing the change first."
+  },
+  "К содержимому": {
+    "de": "Zum Inhalt",
+    "en": "Skip to content"
+  },
+  "Локальное хранение": {
+    "de": "Lokale Speicherung",
+    "en": "Local storage"
+  },
+  "Загрузка": {
+    "de": "Wird geladen",
+    "en": "Loading"
+  },
+  "После привычки": {
+    "de": "Nach Gewohnheit",
+    "en": "After habit"
+  },
+  "Удалить привычку «{0}»": {
+    "de": "Gewohnheit „{0}“ entfernen",
+    "en": "Remove habit “{0}”"
+  },
+  "Удалить привычку из плана?": {
+    "de": "Gewohnheit aus dem Plan entfernen?",
+    "en": "Remove habit from the plan?"
+  },
+  "«{0}» исчезнет из плана. История сохранится. Восстановить привычку можно в разделе «Настройка → Архив».": {
+    "de": "„{0}“ wird aus dem Plan entfernt. Der Verlauf bleibt erhalten. Unter „Einstellungen → Archiv“ kannst du die Gewohnheit wiederherstellen.",
+    "en": "“{0}” will be removed from the plan. History will be kept. You can restore the habit under Settings → Archive."
+  },
+  "Удалить из плана": {
+    "de": "Aus Plan entfernen",
+    "en": "Remove from plan"
+  },
+  "Привычка удалена из плана": {
+    "de": "Gewohnheit aus dem Plan entfernt",
+    "en": "Habit removed from the plan"
+  },
+  "Удаление не подтверждено": {
+    "de": "Löschen wurde nicht bestätigt",
+    "en": "Deletion was not confirmed"
+  },
+  "Навсегда удалить можно только шаг": {
+    "de": "Nur Aufgaben können dauerhaft gelöscht werden",
+    "en": "Only tasks can be permanently deleted"
+  },
+  "Удалить навсегда": {
+    "de": "Endgültig löschen",
+    "en": "Delete permanently"
+  },
+  "Удалить шаг «{0}» навсегда": {
+    "de": "Aufgabe „{0}“ endgültig löschen",
+    "en": "Permanently delete task “{0}”"
+  },
+  "Удалить шаг навсегда?": {
+    "de": "Aufgabe endgültig löschen?",
+    "en": "Permanently delete this task?"
+  },
+  "Удалить повторяющийся шаг навсегда?": {
+    "de": "Wiederkehrende Aufgabe endgültig löschen?",
+    "en": "Permanently delete this recurring task?"
+  },
+  "«{0}» исчезнет из всех дней и из плана вместе с отметками выполнения и пропуска. Заметки в журнале сохранятся. Восстановить из архива нельзя.": {
+    "de": "„{0}“ wird aus allen Tagen und dem Plan samt Erledigt- und Ausgelassen-Markierungen gelöscht. Journalnotizen bleiben erhalten. Eine Wiederherstellung aus dem Archiv ist nicht möglich.",
+    "en": "“{0}” will be deleted from every day and the plan, including completion and skip marks. Journal notes will be kept. It cannot be restored from the archive."
+  },
+  "Шаг удалён навсегда": {
+    "de": "Aufgabe endgültig gelöscht",
+    "en": "Task permanently deleted"
+  },
+  "Неверный порядок шагов": {
+    "de": "Ungültige Aufgabenreihenfolge",
+    "en": "Invalid task order"
+  },
+  "Список шагов изменился. Обновите экран и повторите.": {
+    "de": "Die Aufgabenliste hat sich geändert. Aktualisiere die Ansicht und versuche es erneut.",
+    "en": "The task list has changed. Refresh the view and try again."
+  },
+  "Переместить шаг «{0}»": {
+    "de": "Aufgabe „{0}“ verschieben",
+    "en": "Move task “{0}”"
+  },
+  "Перетащите или используйте стрелки ↑ и ↓": {
+    "de": "Ziehen oder mit ↑ und ↓ verschieben",
+    "en": "Drag or use the ↑ and ↓ arrow keys"
+  },
+  "Порядок на день сохранён": {
+    "de": "Reihenfolge für diesen Tag gespeichert",
+    "en": "Order saved for this day"
+  },
+  "Неверный идентификатор": {
+    "de": "Ungültige Kennung.",
+    "en": "Invalid identifier."
+  },
+  "Неверная история условий": {
+    "de": "Ungültiger Verlauf der Bedingungen.",
+    "en": "Invalid condition history."
+  },
+  "В файле повторяется роль цели": {
+    "de": "Eine Zielrolle ist in der Datei mehrfach vergeben.",
+    "en": "The file assigns a goal role more than once."
+  },
+  "Наблюдение начнётся {0}": {
+    "de": "Die Beobachtung beginnt am {0}",
+    "en": "Observation starts on {0}"
+  }
+}

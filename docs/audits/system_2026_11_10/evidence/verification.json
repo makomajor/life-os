@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-10",
+  "life_os_python": {
+    "command": "python3 -m unittest discover -s tests -q",
+    "passed": 70,
+    "exit": 0,
+    "temporary_localhost_allowed": true
+  },
+  "life_os_node": {
+    "command": "node --test tests/test_frontend.cjs tests/test_i18n.cjs",
+    "passed": 39,
+    "exit": 0
+  },
+  "rhythm": {
+    "command": "sh Tests/run.sh",
+    "exit": 0,
+    "suites": [
+      "RhythmCoreTests",
+      "RhythmReliabilityTests",
+      "RhythmProgressionTests",
+      "RhythmIntervalTests",
+      "RhythmCycleTests",
+      "RhythmEditingTests"
+    ],
+    "reliability_checks": 68
+  },
+  "fuel": {
+    "new_execution": false,
+    "scope": "static model/storage review; prior reports retained, no fresh simulator/device result"
+  },
+  "sites_mark": {
+    "source_head": "681804f60cf7ab040abc344ddb7a99202eba4fb8",
+    "runtime_tests": false
+  },
+  "new_ui": {
+    "runtime": "previous DOM smoke exists; browser/device layout not tested in this audit"
+  },
+  "working_databases": {
+    "read": false,
+    "modified": false
+  },
+  "github_connector": "404; verified via authenticated local gh instead",
+  "zip_vs_unpacked_source_differences": [],
+  "github_ci": {
+    "head": "8758a3424becf7f62dd71fb715ab006d495f34b4",
+    "runs": [
+      42760816195,
+      42760789804
+    ],
+    "conclusion": "success"
+  }
+}

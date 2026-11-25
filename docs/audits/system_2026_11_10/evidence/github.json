@@ -1,0 +1,43 @@
+{
+  "life-os": [
+    {
+      "name": "docs/integration-plan",
+      "sha": "8758a3424becf7f62dd71fb715ab006d495f34b4"
+    },
+    {
+      "name": "main",
+      "sha": "675fcb426eaa97e558437d381362163f6b971835"
+    }
+  ],
+  "rhythm": [
+    {
+      "name": "main",
+      "sha": "b533e5285df3cc772b62bba09d1a7f55e502bae6"
+    }
+  ],
+  "fuel": [
+    {
+      "name": "main",
+      "sha": "e39caff13023416b42aed58a897ef46cfc59a495"
+    }
+  ],
+  "MVP": [
+    {
+      "name": "main",
+      "sha": "8c6308da1893e9693d58292c6c690fc1d64be999"
+    },
+    {
+      "name": "new_structure",
+      "sha": "83b9779b9d65f98f5aba2408efe3f3474fcc9561"
+    }
+  ],
+  "integration_pr": {
+    "html_url": "https://github.com/makomajor/life-os/pull/1",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "title": "Define shared architecture and staged app integration",
+    "head": "8758a3424becf7f62dd71fb715ab006d495f34b4",
+    "base": "675fcb426eaa97e558437d381362163f6b971835"
+  }
+}

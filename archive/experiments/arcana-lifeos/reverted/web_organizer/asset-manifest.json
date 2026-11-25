@@ -1,0 +1,16 @@
+{
+  "source": "Projects/Organizer/code",
+  "mode": "lifeos-authenticated",
+  "sha256": {
+    "index.html": "0c44786fb0b35dc5adf4e6722543dbff9faf986f5456250dfef11e398e7ce27c",
+    "style.css": "41a40cfb2ac69d1e418c4c3cf86fd0766bef235ee799b03b376e763efa41c7d7",
+    "app.js": "d717f75e0cf5f0d97613f30d2d351433704e79c9db45ff6f9f633ecceeb48212",
+    "sw.js": "5d36c8eefeba54ebd30132dca59cb0a62c5eb536a1095d45a4bca7f991a27159",
+    "manifest.json": "2b98b6a4d22fb19e959e63c7ae8a8d2dd8741c3d48632f732c68865d93bc7a7b",
+    "icon.svg": "2a23fb3a2f9c370503583164646d686d46936795c452fc66569628b8b5e07d53",
+    "welcome.html": "785e45735cad3827c8a0c166b65caf4d2616a8da3a1be9e9fdb6ff044ab12b1e",
+    "guide.html": "7b084875b4e87e04748f9e8e763812032626011858f770bda53287b2f2cedc1b",
+    "ARCANA.html": "a661cdc1b5211f5fda8f8a01d93b077ede90179754824fdc1104e4b03d35bd93",
+    "ARCANA_v0.3.zip": "c1d6fcca685b9f2c5235fa7200225ee657a72baa3ea89f751e23c3c0ea6d0ad5"
+  }
+}

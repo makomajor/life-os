@@ -1,0 +1,6 @@
+interface:
+  display_name: "Life OS Commander"
+  short_description: "Задачи, входящие и рутины в локальном Life OS"
+  default_prompt: "Используй $life-os, чтобы выполнить моё поручение в локальном Life OS и проверить сохранение."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,2847 @@
+{
+  "date": "2026-11-25",
+  "repository": "makomajor/life-os",
+  "files": [
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/01_AUDIT.md",
+      "status": "deduplicated",
+      "bytes": 17315,
+      "source_sha256": "c71c549bdff0804ba5f1fe401c870def17f234506c9e10da9494c153fab91219",
+      "repository_path": "docs/audits/system_2026_11_10/01_AUDIT.md",
+      "repository_sha256": "c71c549bdff0804ba5f1fe401c870def17f234506c9e10da9494c153fab91219",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/02_PRODUCT.md",
+      "status": "deduplicated",
+      "bytes": 10025,
+      "source_sha256": "d6a8b9ac82ea21452da2fc755240dc94e0dc5b932e73e94b1cb1550208f84f06",
+      "repository_path": "docs/audits/system_2026_11_10/02_PRODUCT.md",
+      "repository_sha256": "d6a8b9ac82ea21452da2fc755240dc94e0dc5b932e73e94b1cb1550208f84f06",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/03_ARCHITECTURE.md",
+      "status": "deduplicated",
+      "bytes": 11495,
+      "source_sha256": "4c0de7951fc6aab2e342876ed9b92351647ad995fa2a78adf349b07c2415a3f0",
+      "repository_path": "docs/audits/system_2026_11_10/03_ARCHITECTURE.md",
+      "repository_sha256": "4c0de7951fc6aab2e342876ed9b92351647ad995fa2a78adf349b07c2415a3f0",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/04_DATA_MODEL.md",
+      "status": "deduplicated",
+      "bytes": 12759,
+      "source_sha256": "0a022b1e816e5aa036bdef789f70e84bb4273a95b7bac991f977ad8d8e7946e8",
+      "repository_path": "docs/audits/system_2026_11_10/04_DATA_MODEL.md",
+      "repository_sha256": "0a022b1e816e5aa036bdef789f70e84bb4273a95b7bac991f977ad8d8e7946e8",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/05_RUNTIME_AND_SYNC.md",
+      "status": "deduplicated",
+      "bytes": 10171,
+      "source_sha256": "44f081c85432f8ae9200c64228ef965a90b36bab48b833d521fab1b67ceffa21",
+      "repository_path": "docs/audits/system_2026_11_10/05_RUNTIME_AND_SYNC.md",
+      "repository_sha256": "44f081c85432f8ae9200c64228ef965a90b36bab48b833d521fab1b67ceffa21",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/06_DELIVERY_PLAN.md",
+      "status": "deduplicated",
+      "bytes": 12858,
+      "source_sha256": "85f2eaa2e3ca24298e64ebe9cd2debd3aec7e289ae5f1b4f43b1a2647fac85d4",
+      "repository_path": "docs/audits/system_2026_11_10/06_DELIVERY_PLAN.md",
+      "repository_sha256": "85f2eaa2e3ca24298e64ebe9cd2debd3aec7e289ae5f1b4f43b1a2647fac85d4",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/07_ADR.md",
+      "status": "deduplicated",
+      "bytes": 9214,
+      "source_sha256": "bbe4503d447c2a0d7951fac9148779a4a8a2264523c9383b809f973f343fddae",
+      "repository_path": "docs/audits/system_2026_11_10/07_ADR.md",
+      "repository_sha256": "bbe4503d447c2a0d7951fac9148779a4a8a2264523c9383b809f973f343fddae",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/08_SOURCE_REGISTRY.md",
+      "status": "deduplicated",
+      "bytes": 12370,
+      "source_sha256": "dfdc41e28c464fadcc59ea80e940fbc3171aaf9fa283586ddce3f8b34090cccb",
+      "repository_path": "docs/audits/system_2026_11_10/08_SOURCE_REGISTRY.md",
+      "repository_sha256": "dfdc41e28c464fadcc59ea80e940fbc3171aaf9fa283586ddce3f8b34090cccb",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/09_REQUIREMENTS_AND_RISKS.md",
+      "status": "deduplicated",
+      "bytes": 9408,
+      "source_sha256": "59ebc1e6a044ea3fcd474133bc467c758ce593cfbffd89600ee2a63c020eebc8",
+      "repository_path": "docs/audits/system_2026_11_10/09_REQUIREMENTS_AND_RISKS.md",
+      "repository_sha256": "59ebc1e6a044ea3fcd474133bc467c758ce593cfbffd89600ee2a63c020eebc8",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/README.md",
+      "status": "deduplicated",
+      "bytes": 5802,
+      "source_sha256": "91d972883b8e57d9a8d139614109acd0c5d3d7683fe6bc723a9cc28fd133a73a",
+      "repository_path": "docs/audits/system_2026_11_10/README.md",
+      "repository_sha256": "91d972883b8e57d9a8d139614109acd0c5d3d7683fe6bc723a9cc28fd133a73a",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/document-index.md",
+      "status": "deduplicated",
+      "bytes": 34826,
+      "source_sha256": "f5b3ae5f590e0ff649e14bee90ab36fed858305d9d9873d06d19e89f2e150e15",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/document-index.md",
+      "repository_sha256": "f5b3ae5f590e0ff649e14bee90ab36fed858305d9d9873d06d19e89f2e150e15",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/github.json",
+      "status": "deduplicated",
+      "bytes": 974,
+      "source_sha256": "58e355d02fb2aa6737854740bdea40d311ba53f512cb23c98e2eb1b91e8e93df",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/github.json",
+      "repository_sha256": "58e355d02fb2aa6737854740bdea40d311ba53f512cb23c98e2eb1b91e8e93df",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/inventory.json",
+      "status": "deduplicated",
+      "bytes": 284343,
+      "source_sha256": "9b478c1b71ccccf01460ec0f2397b18ef2f2121fed9a54783114f6967d54d2b4",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/inventory.json",
+      "repository_sha256": "9b478c1b71ccccf01460ec0f2397b18ef2f2121fed9a54783114f6967d54d2b4",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/local-fastapi-recheck.json",
+      "status": "deduplicated",
+      "bytes": 1362,
+      "source_sha256": "753a865ff8b94867dffcdc722a15fee1e5982b515dad3e55629622cd4857ded8",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/local-fastapi-recheck.json",
+      "repository_sha256": "753a865ff8b94867dffcdc722a15fee1e5982b515dad3e55629622cd4857ded8",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/mvp-recheck.json",
+      "status": "deduplicated",
+      "bytes": 1746,
+      "source_sha256": "a68d78e08e56be6b3eb712118a6c2098e38d327c4932730abb3206488f726ed5",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/mvp-recheck.json",
+      "repository_sha256": "a68d78e08e56be6b3eb712118a6c2098e38d327c4932730abb3206488f726ed5",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/evidence/verification.json",
+      "status": "deduplicated",
+      "bytes": 1329,
+      "source_sha256": "c87f08e578169488278bce8d6617b653efbc80daa14cd406283f8a47d05a2c1c",
+      "repository_path": "docs/audits/system_2026_11_10/evidence/verification.json",
+      "repository_sha256": "c87f08e578169488278bce8d6617b653efbc80daa14cd406283f8a47d05a2c1c",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Architecture/2026-11-10/manifest.json",
+      "status": "deduplicated",
+      "bytes": 1766,
+      "source_sha256": "8c9ba8fd320f65806269faca31da418374e3072a5cdb8b32d1e3d81f52c7ee74",
+      "repository_path": "docs/audits/system_2026_11_10/manifest.json",
+      "repository_sha256": "8c9ba8fd320f65806269faca31da418374e3072a5cdb8b32d1e3d81f52c7ee74",
+      "reason": "Identical dated architecture snapshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/PROJECT_PURPOSE_2026-11-12_RU.md",
+      "status": "copied-with-portable-links",
+      "bytes": 45266,
+      "source_sha256": "502d03d039dce11cd0c33cd6deef81414b11f52667bbdc7cf3e7688e5d308d0e",
+      "repository_path": "docs/PROJECT_PURPOSE_2026-11-12_RU.md",
+      "repository_sha256": "90750f7e5da01d51f079ed30401491af223986f1b51cda102db28039895b6695"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Research/GITHUB_LIFEOS_SHORTLIST_2026-11-12.md",
+      "status": "copied",
+      "bytes": 18995,
+      "source_sha256": "5415c1cadddb0c53f152b6bab934024eb211615ba4e13e320bd72dbcd6e8c20a",
+      "repository_path": "docs/research/GITHUB_LIFEOS_SHORTLIST_2026-11-12.md",
+      "repository_sha256": "5415c1cadddb0c53f152b6bab934024eb211615ba4e13e320bd72dbcd6e8c20a"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Главный экран.png",
+      "status": "excluded",
+      "bytes": 523363,
+      "source_sha256": "537ac21f90516bf0403a71dbc43e0ba9d487a019b6b5a26d0bad496c18a3f6c0",
+      "reason": "Desktop background contains private chat context and a credential-related terminal preview; design is preserved as standalone HTML"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Bildschirmfoto 2026-11-10 um 16.24.48.png",
+      "status": "excluded",
+      "bytes": 484166,
+      "source_sha256": "53bd6486dac57e6d665c5e6f478ae16d6976cbf320487ea9dfd721bdfe19bc47",
+      "reason": "Desktop background contains private chat navigation; project-board design is preserved as standalone HTML"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Bildschirmfoto 2026-11-14 um 06.09.25.png",
+      "status": "excluded",
+      "bytes": 1011,
+      "source_sha256": "f43b538a8dd037a685642d7166aa2ca9cf4471e04f5c13314a489366563fa75f",
+      "reason": "Tiny image fragment without usable project content"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Bildschirmfoto 2026-11-14 um 06.09.31.png",
+      "status": "excluded",
+      "bytes": 329602,
+      "source_sha256": "e8f958da6157d4071c8cfa2216a02325aa86870745d45e90dbb64a4b6efa88e4",
+      "reason": "Unrelated application settings screenshot"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Bildschirmfoto 2026-11-20 um 20.57.17.png",
+      "status": "copied",
+      "bytes": 59664,
+      "source_sha256": "1b39a7d1cf24fbec75c3094f8148685f582685878dc665a8449ac7f80a48a2fa",
+      "repository_path": "design/references/alpha-character-reference-2026-11-20.png",
+      "repository_sha256": "1b39a7d1cf24fbec75c3094f8148685f582685878dc665a8449ac7f80a48a2fa"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/LifeOS/Design Mockups/Bildschirmfoto 2026-11-20 um 21.24.26.png",
+      "status": "copied",
+      "bytes": 1270568,
+      "source_sha256": "2492eee7a9e93a2319963f216e4582b83403b8689502a2fc64d21950aa3c91bf",
+      "repository_path": "design/references/alpha-interface-reference-2026-11-20.png",
+      "repository_sha256": "2492eee7a9e93a2319963f216e4582b83403b8689502a2fc64d21950aa3c91bf"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/life-os-design-directions.html",
+      "status": "copied",
+      "bytes": 40770,
+      "source_sha256": "f97c883b7f3f5cc2cb0913b70c657417fbc9f90809513db293cbca59e637c9c2",
+      "repository_path": "design/prototypes/2026-11-10/life-os-design-directions.html",
+      "repository_sha256": "f97c883b7f3f5cc2cb0913b70c657417fbc9f90809513db293cbca59e637c9c2"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/life-os-focus-and-routine.html",
+      "status": "copied",
+      "bytes": 24433,
+      "source_sha256": "890cfb209d3b0bb59ff568039b3b108ec44d8ba87fa577d1d9849cbd28f9607f",
+      "repository_path": "design/prototypes/2026-11-10/life-os-focus-and-routine.html",
+      "repository_sha256": "890cfb209d3b0bb59ff568039b3b108ec44d8ba87fa577d1d9849cbd28f9607f"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/life-os-other-screens.html",
+      "status": "copied",
+      "bytes": 43587,
+      "source_sha256": "c573d66fb260e7233c0c7e44dfec2db672615895467ee76ace47ac4a6499c078",
+      "repository_path": "design/prototypes/2026-11-10/life-os-other-screens.html",
+      "repository_sha256": "c573d66fb260e7233c0c7e44dfec2db672615895467ee76ace47ac4a6499c078"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/life-os-today.html",
+      "status": "copied",
+      "bytes": 14992,
+      "source_sha256": "83a0b3d8f5e2032733a8418e9b13beb85334b683290bd339f0e15d4dc95b3bff",
+      "repository_path": "design/prototypes/2026-11-10/life-os-today.html",
+      "repository_sha256": "83a0b3d8f5e2032733a8418e9b13beb85334b683290bd339f0e15d4dc95b3bff"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/life-os-day-stack.html",
+      "status": "copied",
+      "bytes": 18091,
+      "source_sha256": "d3b3bce16385d9680a2bcd2a44dbaf074a5dd7b82d0666f1c85fcd63aa5dc16f",
+      "repository_path": "design/prototypes/2026-11-10/life-os-day-stack.html",
+      "repository_sha256": "d3b3bce16385d9680a2bcd2a44dbaf074a5dd7b82d0666f1c85fcd63aa5dc16f"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screen-review/dist/concepts.html",
+      "status": "copied",
+      "bytes": 131102,
+      "source_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "repository_path": "design/prototypes/screen-review/concepts.html",
+      "repository_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screen-review/dist/index.html",
+      "status": "copied",
+      "bytes": 131102,
+      "source_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "repository_path": "design/prototypes/screen-review/index.html",
+      "repository_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screen-review/dist/prototype.html",
+      "status": "copied",
+      "bytes": 619,
+      "source_sha256": "aad436300fc16f7092f57c12e20694e9157aaa698a2381f43db50e3f5c41acd8",
+      "repository_path": "design/prototypes/screen-review/prototype.html",
+      "repository_sha256": "aad436300fc16f7092f57c12e20694e9157aaa698a2381f43db50e3f5c41acd8"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screen-review/dist/workspace.css",
+      "status": "copied",
+      "bytes": 10274,
+      "source_sha256": "2a18e1e3ebaacb5ead0953ac72dcb67c83b571bdaa92f396fd7a1f58b4e344bc",
+      "repository_path": "design/prototypes/screen-review/workspace.css",
+      "repository_sha256": "2a18e1e3ebaacb5ead0953ac72dcb67c83b571bdaa92f396fd7a1f58b4e344bc"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screen-review/dist/workspace.js",
+      "status": "copied",
+      "bytes": 30108,
+      "source_sha256": "ba70dcd73e460d65e94879c37c668bfb853f5a5405fe10315084999c2e022220",
+      "repository_path": "design/prototypes/screen-review/workspace.js",
+      "repository_sha256": "ba70dcd73e460d65e94879c37c668bfb853f5a5405fe10315084999c2e022220"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/.venv",
+      "status": "excluded",
+      "reason": "Local data, environment, repository metadata or generated service state"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/data",
+      "status": "excluded",
+      "reason": "Local data, environment, repository metadata or generated service state"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/.gitignore",
+      "status": "copied",
+      "bytes": 65,
+      "source_sha256": "5fd24de428796b0e27b7e03cf7f04d7215325f062f28643f3364470f8c7e9011",
+      "repository_path": "archive/mac-local-2026-11-10/.gitignore",
+      "repository_sha256": "5fd24de428796b0e27b7e03cf7f04d7215325f062f28643f3364470f8c7e9011"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/README_RU.md",
+      "status": "copied",
+      "bytes": 7229,
+      "source_sha256": "0a3dd3a9b1d19f5f51add590f5108ad0bb5880854aba4796f341ba4dd997a6ca",
+      "repository_path": "archive/mac-local-2026-11-10/README_RU.md",
+      "repository_sha256": "0a3dd3a9b1d19f5f51add590f5108ad0bb5880854aba4796f341ba4dd997a6ca"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/package.json",
+      "status": "copied",
+      "bytes": 304,
+      "source_sha256": "854df6fc6e1bd97b18877941de2671d3dd2463dd6038c8396bdb6e0d46c6173b",
+      "repository_path": "archive/mac-local-2026-11-10/package.json",
+      "repository_sha256": "854df6fc6e1bd97b18877941de2671d3dd2463dd6038c8396bdb6e0d46c6173b"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/requirements.txt",
+      "status": "copied",
+      "bytes": 69,
+      "source_sha256": "aca9154a14677af2b4aa76b7fd337a1f098a70ee9ef5709107725bbf663df7ff",
+      "repository_path": "archive/mac-local-2026-11-10/requirements.txt",
+      "repository_sha256": "aca9154a14677af2b4aa76b7fd337a1f098a70ee9ef5709107725bbf663df7ff"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/seed.json",
+      "status": "copied",
+      "bytes": 3669,
+      "source_sha256": "4cc8e057b959e98f2e0374ceea83c6f7220aefb9e0924dd9c498f56dd67b6e70",
+      "repository_path": "archive/mac-local-2026-11-10/seed.json",
+      "repository_sha256": "4cc8e057b959e98f2e0374ceea83c6f7220aefb9e0924dd9c498f56dd67b6e70"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/start.command",
+      "status": "copied",
+      "bytes": 1208,
+      "source_sha256": "57ade35608bd2f5189b257d983a88b1c58fc24ad940147314f75cf0577878204",
+      "repository_path": "archive/mac-local-2026-11-10/start.command",
+      "repository_sha256": "57ade35608bd2f5189b257d983a88b1c58fc24ad940147314f75cf0577878204"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/frontend/App.tsx",
+      "status": "copied",
+      "bytes": 20771,
+      "source_sha256": "cf6f92b6aa7a6cc50d119bf281d4b1b40e5ec7f29c3e636e0508ab4216d151ee",
+      "repository_path": "archive/mac-local-2026-11-10/frontend/App.tsx",
+      "repository_sha256": "cf6f92b6aa7a6cc50d119bf281d4b1b40e5ec7f29c3e636e0508ab4216d151ee"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/frontend/life-data.ts",
+      "status": "copied",
+      "bytes": 3168,
+      "source_sha256": "1e81f82a105ae28aa152578813bad1ff27a20339a68582501bc40af7316e938a",
+      "repository_path": "archive/mac-local-2026-11-10/frontend/life-data.ts",
+      "repository_sha256": "1e81f82a105ae28aa152578813bad1ff27a20339a68582501bc40af7316e938a"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/frontend/main.tsx",
+      "status": "copied",
+      "bytes": 1557,
+      "source_sha256": "fda471ec230cecd95f07f4d21104d1779c896d7aa421630123ff3538fad54e3d",
+      "repository_path": "archive/mac-local-2026-11-10/frontend/main.tsx",
+      "repository_sha256": "fda471ec230cecd95f07f4d21104d1779c896d7aa421630123ff3538fad54e3d"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/frontend/style.css",
+      "status": "copied",
+      "bytes": 15374,
+      "source_sha256": "6fb8335b5bc0eccf779eb51b1f61ecc11f6592adf188d26781003060422bfe8d",
+      "repository_path": "archive/mac-local-2026-11-10/frontend/style.css",
+      "repository_sha256": "6fb8335b5bc0eccf779eb51b1f61ecc11f6592adf188d26781003060422bfe8d"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/tests/test_local.py",
+      "status": "copied",
+      "bytes": 4415,
+      "source_sha256": "2fdbd2d573ef14e9bf3693b4fa4b2d2367b88c2e70bafe2e97f1671c5619153f",
+      "repository_path": "archive/mac-local-2026-11-10/tests/test_local.py",
+      "repository_sha256": "2fdbd2d573ef14e9bf3693b4fa4b2d2367b88c2e70bafe2e97f1671c5619153f"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/__pycache__",
+      "status": "excluded",
+      "reason": "Local data, environment, repository metadata or generated service state"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/__init__.py",
+      "status": "copied",
+      "bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "repository_path": "archive/mac-local-2026-11-10/backend/__init__.py",
+      "repository_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/auth.py",
+      "status": "copied",
+      "bytes": 1679,
+      "source_sha256": "40d07556182c415c4c01e48450f98258b309772a0c2134d2fbef27694641951d",
+      "repository_path": "archive/mac-local-2026-11-10/backend/auth.py",
+      "repository_sha256": "40d07556182c415c4c01e48450f98258b309772a0c2134d2fbef27694641951d"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/main.py",
+      "status": "copied",
+      "bytes": 3371,
+      "source_sha256": "3e8c56c9fc7ae516ae9a504c3febaee8952a2281266320cb7102c6acadcce875",
+      "repository_path": "archive/mac-local-2026-11-10/backend/main.py",
+      "repository_sha256": "3e8c56c9fc7ae516ae9a504c3febaee8952a2281266320cb7102c6acadcce875"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/mcp.py",
+      "status": "copied",
+      "bytes": 4086,
+      "source_sha256": "e1c595bd36b4bc34dd2fb582f6143c0bf23cfe71f3eee66f3435e8eaba51aecb",
+      "repository_path": "archive/mac-local-2026-11-10/backend/mcp.py",
+      "repository_sha256": "e1c595bd36b4bc34dd2fb582f6143c0bf23cfe71f3eee66f3435e8eaba51aecb"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/models.py",
+      "status": "copied",
+      "bytes": 1345,
+      "source_sha256": "ad01584019945a5d5ec872c1d3dca50c32358475ba14c1e2c60fc8290b4a5f2c",
+      "repository_path": "archive/mac-local-2026-11-10/backend/models.py",
+      "repository_sha256": "ad01584019945a5d5ec872c1d3dca50c32358475ba14c1e2c60fc8290b4a5f2c"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/setup.py",
+      "status": "copied",
+      "bytes": 645,
+      "source_sha256": "365c546092cadb11ecd5018e8bdc958c687093e36b5f3195b518c1e3f30206eb",
+      "repository_path": "archive/mac-local-2026-11-10/backend/setup.py",
+      "repository_sha256": "365c546092cadb11ecd5018e8bdc958c687093e36b5f3195b518c1e3f30206eb"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/store.py",
+      "status": "copied",
+      "bytes": 1811,
+      "source_sha256": "61129b0725824ab474ae5d50eb085500f8f0b958ad9bd70d901b31ff801e371a",
+      "repository_path": "archive/mac-local-2026-11-10/backend/store.py",
+      "repository_sha256": "61129b0725824ab474ae5d50eb085500f8f0b958ad9bd70d901b31ff801e371a"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/backend/tools.json",
+      "status": "copied",
+      "bytes": 7153,
+      "source_sha256": "eb273162a537213aa15983d8d13eb23e4df40f94c1d54a17576516593e8da3b9",
+      "repository_path": "archive/mac-local-2026-11-10/backend/tools.json",
+      "repository_sha256": "eb273162a537213aa15983d8d13eb23e4df40f94c1d54a17576516593e8da3b9"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/static/index.html",
+      "status": "copied",
+      "bytes": 305,
+      "source_sha256": "8f12496d5a197088fd5435cbeac963ef6f1a018fa4c2dc43e0a607e7b3558a65",
+      "repository_path": "archive/mac-local-2026-11-10/static/index.html",
+      "repository_sha256": "8f12496d5a197088fd5435cbeac963ef6f1a018fa4c2dc43e0a607e7b3558a65"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/static/assets/app.css",
+      "status": "copied",
+      "bytes": 15384,
+      "source_sha256": "877f4ac02ce92a4fa5b8c9d37085cbb4a3df6f050180143ca610d16c7af258b6",
+      "repository_path": "archive/mac-local-2026-11-10/static/assets/app.css",
+      "repository_sha256": "877f4ac02ce92a4fa5b8c9d37085cbb4a3df6f050180143ca610d16c7af258b6"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/static/assets/app.js",
+      "status": "copied",
+      "bytes": 228189,
+      "source_sha256": "57541035edbd08ed7530babbac90c356a127a5ee55214aebfefdafd9a829f375",
+      "repository_path": "archive/mac-local-2026-11-10/static/assets/app.js",
+      "repository_sha256": "57541035edbd08ed7530babbac90c356a127a5ee55214aebfefdafd9a829f375"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-local/scripts/build.mjs",
+      "status": "copied",
+      "bytes": 234,
+      "source_sha256": "9f545bf66aa1972816dda54b59d0b4afc49256fcf8e921f77ba88761435a8cd7",
+      "repository_path": "archive/mac-local-2026-11-10/scripts/build.mjs",
+      "repository_sha256": "9f545bf66aa1972816dda54b59d0b4afc49256fcf8e921f77ba88761435a8cd7"
+    },
+    {
+      "source": "/Users/mako/Downloads/Life_OS_Mac_Local.zip",
+      "status": "represented-by-filtered-source",
+      "bytes": 104973,
+      "source_sha256": "c7ba0487a730b8441b26f9bb9ba5125a54035184bd5acecedb06d25fca9a3bbb",
+      "reason": "Unpacked source and bundled UI are archived; raw archive is not a second application root"
+    },
+    {
+      "source": "/Users/mako/Downloads/life-os-pending.json",
+      "status": "excluded",
+      "bytes": 772,
+      "source_sha256": "1cda12ca9c01220ae1321abf529887ea8ce2f659c497166d5895668a07a95332",
+      "reason": "User operation draft; local personal state"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/INSTALLATION.md",
+      "status": "copied",
+      "bytes": 3375,
+      "source_sha256": "325afadc4e2274ff443cdc9df00a027ba3daed70f34de0a40c6654df15fb9888",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/INSTALLATION.md",
+      "repository_sha256": "325afadc4e2274ff443cdc9df00a027ba3daed70f34de0a40c6654df15fb9888"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/install-manifest.json",
+      "status": "copied",
+      "bytes": 308,
+      "source_sha256": "43157a65e8ef7c23e8718aa4efb95c467525ce8476e71baabdbcd2d8454fde78",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/install-manifest.json",
+      "repository_sha256": "43157a65e8ef7c23e8718aa4efb95c467525ce8476e71baabdbcd2d8454fde78"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/install.py",
+      "status": "copied",
+      "bytes": 1212,
+      "source_sha256": "782baf7fa3da4ec13cd4380a4f6d12266385b0072ffb624d3bbd903b29bf7370",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/install.py",
+      "repository_sha256": "782baf7fa3da4ec13cd4380a4f6d12266385b0072ffb624d3bbd903b29bf7370"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/webmcp.js",
+      "status": "copied",
+      "bytes": 15245,
+      "source_sha256": "4fd410dfd927a2c9d732841746d956718584f8b32f9d4ecb99299f914db3fa24",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/webmcp.js",
+      "repository_sha256": "4fd410dfd927a2c9d732841746d956718584f8b32f9d4ecb99299f914db3fa24"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/workspace.updated.js",
+      "status": "copied",
+      "bytes": 52150,
+      "source_sha256": "e91c0c88d0b9e57c9d159beeaa66e20b63aab9f12af3e2b817e5000560adfed7",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/workspace.updated.js",
+      "repository_sha256": "e91c0c88d0b9e57c9d159beeaa66e20b63aab9f12af3e2b817e5000560adfed7"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/tests/webmcp.test.cjs",
+      "status": "copied",
+      "bytes": 11635,
+      "source_sha256": "44dce57ee41af94753a9e183c26d3e30bbd7a1e4548706c8bb5e8384da42c08b",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/tests/webmcp.test.cjs",
+      "repository_sha256": "44dce57ee41af94753a9e183c26d3e30bbd7a1e4548706c8bb5e8384da42c08b"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/before/server-client.js",
+      "status": "copied",
+      "bytes": 3326,
+      "source_sha256": "fd63a42ca1ac92b00581926e885737285d5c9f1e6aca9e15ed72638533990ef2",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/before/server-client.js",
+      "repository_sha256": "fd63a42ca1ac92b00581926e885737285d5c9f1e6aca9e15ed72638533990ef2"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/lifeos/before/workspace.js",
+      "status": "copied",
+      "bytes": 51668,
+      "source_sha256": "6176e5eddb9df8fe157b0bd1242ebb756543d66c3d59652a6e708a20f4762bcd",
+      "repository_path": "archive/experiments/webmcp-install-2026-11-21/before/workspace.js",
+      "repository_sha256": "6176e5eddb9df8fe157b0bd1242ebb756543d66c3d59652a6e708a20f4762bcd"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/baseline.json",
+      "status": "copied",
+      "bytes": 3852,
+      "source_sha256": "1d25aa6e3324c00b57a14ae4caa1bea38814800a3d3a1601227149a3fbe5d3d6",
+      "repository_path": "archive/experiments/project-map/baseline.json",
+      "repository_sha256": "1d25aa6e3324c00b57a14ae4caa1bea38814800a3d3a1601227149a3fbe5d3d6"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/fixture_server.py",
+      "status": "copied",
+      "bytes": 2208,
+      "source_sha256": "f01b171f05b1338d9d2a9300adaedcc758b52b281718a93cbecb5ce2cdcc802f",
+      "repository_path": "archive/experiments/project-map/fixture_server.py",
+      "repository_sha256": "f01b171f05b1338d9d2a9300adaedcc758b52b281718a93cbecb5ce2cdcc802f"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/__pycache__",
+      "status": "excluded",
+      "reason": "Local data, environment, repository metadata or generated service state"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/__init__.py",
+      "status": "copied",
+      "bytes": 41,
+      "source_sha256": "067da13b7297d03517c918ecb30e46bcb83eaf843eeacbdea4675ec39f8745e3",
+      "repository_path": "archive/experiments/project-map/staged/app/__init__.py",
+      "repository_sha256": "067da13b7297d03517c918ecb30e46bcb83eaf843eeacbdea4675ec39f8745e3"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/alpha-response.schema.json",
+      "status": "copied",
+      "bytes": 312,
+      "source_sha256": "8455c1cd1a949d2b60b02f1281ebefbd2e48454f9516d0fe2791fcb7f4419bae",
+      "repository_path": "archive/experiments/project-map/staged/app/alpha-response.schema.json",
+      "repository_sha256": "8455c1cd1a949d2b60b02f1281ebefbd2e48454f9516d0fe2791fcb7f4419bae"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/alpha.py",
+      "status": "copied",
+      "bytes": 20965,
+      "source_sha256": "c1be4aa4843eb982567dbb008b11f35778f53e5ded1979a3d78f86132bc71892",
+      "repository_path": "archive/experiments/project-map/staged/app/alpha.py",
+      "repository_sha256": "c1be4aa4843eb982567dbb008b11f35778f53e5ded1979a3d78f86132bc71892"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/codex_history.py",
+      "status": "copied",
+      "bytes": 7773,
+      "source_sha256": "2987598d0e5d64380bce021dd9632d2e44d32103ea48c70d06384ccb5321616c",
+      "repository_path": "archive/experiments/project-map/staged/app/codex_history.py",
+      "repository_sha256": "2987598d0e5d64380bce021dd9632d2e44d32103ea48c70d06384ccb5321616c"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/i18n.py",
+      "status": "copied",
+      "bytes": 1207,
+      "source_sha256": "db690a2745595bcc41a98283356ab6473e451f7e4a32fc7ba8878347edb965b7",
+      "repository_path": "archive/experiments/project-map/staged/app/i18n.py",
+      "repository_sha256": "db690a2745595bcc41a98283356ab6473e451f7e4a32fc7ba8878347edb965b7"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/launch.py",
+      "status": "copied",
+      "bytes": 2600,
+      "source_sha256": "aeb38034a46e327cf32ba22e4dd04df4dd0d2495b0f9ea6df7c2e6adf7b498d5",
+      "repository_path": "archive/experiments/project-map/staged/app/launch.py",
+      "repository_sha256": "aeb38034a46e327cf32ba22e4dd04df4dd0d2495b0f9ea6df7c2e6adf7b498d5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/lifeos.py",
+      "status": "copied",
+      "bytes": 127006,
+      "source_sha256": "f70ab2e17e77454457984b106df909db77f58d4bdd051a2111aed91276679c9a",
+      "repository_path": "archive/experiments/project-map/staged/app/lifeos.py",
+      "repository_sha256": "f70ab2e17e77454457984b106df909db77f58d4bdd051a2111aed91276679c9a"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/ownership.py",
+      "status": "copied",
+      "bytes": 951,
+      "source_sha256": "002483dc6c88d4017386fc49709a12e56f64ea851f7639dc3d481aa4bf0e58e9",
+      "repository_path": "archive/experiments/project-map/staged/app/ownership.py",
+      "repository_sha256": "002483dc6c88d4017386fc49709a12e56f64ea851f7639dc3d481aa4bf0e58e9"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/schema.sql",
+      "status": "copied",
+      "bytes": 2004,
+      "source_sha256": "c53bfb1c3e405884dc7c8166255173ce4e88f2af3de507c2513a5ea2d76884e1",
+      "repository_path": "archive/experiments/project-map/staged/app/schema.sql",
+      "repository_sha256": "c53bfb1c3e405884dc7c8166255173ce4e88f2af3de507c2513a5ea2d76884e1"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/server.py",
+      "status": "copied",
+      "bytes": 14119,
+      "source_sha256": "757aa723c9fe35630a6572b1c136aca1c980c282070d25923f6547ac8f605587",
+      "repository_path": "archive/experiments/project-map/staged/app/server.py",
+      "repository_sha256": "757aa723c9fe35630a6572b1c136aca1c980c282070d25923f6547ac8f605587"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/server_auth.py",
+      "status": "copied",
+      "bytes": 2753,
+      "source_sha256": "ca7055ccca7b34ae745527d9eb6571327efb2b4468631a2286fe9501285031c5",
+      "repository_path": "archive/experiments/project-map/staged/app/server_auth.py",
+      "repository_sha256": "ca7055ccca7b34ae745527d9eb6571327efb2b4468631a2286fe9501285031c5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/server_commands.py",
+      "status": "copied",
+      "bytes": 15089,
+      "source_sha256": "cf9256cd57ee9d496fbac0fcc2d248609a980b07f2482576633536f4742fc2dd",
+      "repository_path": "archive/experiments/project-map/staged/app/server_commands.py",
+      "repository_sha256": "cf9256cd57ee9d496fbac0fcc2d248609a980b07f2482576633536f4742fc2dd"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/server_launch.py",
+      "status": "copied",
+      "bytes": 2198,
+      "source_sha256": "d9c5b74bac1b50a877d17147f9886bad7a1884429d9f1bd9c34171d313102045",
+      "repository_path": "archive/experiments/project-map/staged/app/server_launch.py",
+      "repository_sha256": "d9c5b74bac1b50a877d17147f9886bad7a1884429d9f1bd9c34171d313102045"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/app/server_storage.py",
+      "status": "copied",
+      "bytes": 11157,
+      "source_sha256": "8fb8de181b2bf6dae3c04b7789840d37f3700f98dd87e2ccfa0ca73107bd4fd0",
+      "repository_path": "archive/experiments/project-map/staged/app/server_storage.py",
+      "repository_sha256": "8fb8de181b2bf6dae3c04b7789840d37f3700f98dd87e2ccfa0ca73107bd4fd0"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/alpha-avatar.png",
+      "status": "copied",
+      "bytes": 1453822,
+      "source_sha256": "e2082d6d95929987e69b9eefe6eb6e4f7bb50b961460ca972ff8984efaa46071",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/alpha-avatar.png",
+      "repository_sha256": "e2082d6d95929987e69b9eefe6eb6e4f7bb50b961460ca972ff8984efaa46071"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/alpha.css",
+      "status": "copied",
+      "bytes": 11696,
+      "source_sha256": "a2331beda5bc2d3442d3ad56b3054f6df67f34e8f3057ad97bb02e6e562488e2",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/alpha.css",
+      "repository_sha256": "a2331beda5bc2d3442d3ad56b3054f6df67f34e8f3057ad97bb02e6e562488e2"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/alpha.html",
+      "status": "copied",
+      "bytes": 5213,
+      "source_sha256": "5d45ad9fd4e56d3eb333c9788e543035c9a289ad5b3cfa603311741acdbd4adc",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/alpha.html",
+      "repository_sha256": "5d45ad9fd4e56d3eb333c9788e543035c9a289ad5b3cfa603311741acdbd4adc"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/alpha.js",
+      "status": "copied",
+      "bytes": 24998,
+      "source_sha256": "52ea7e4fa76dbdad5c04da85c6c7523ede1647e9a7f9d9bf64b7603cb92ba1d4",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/alpha.js",
+      "repository_sha256": "52ea7e4fa76dbdad5c04da85c6c7523ede1647e9a7f9d9bf64b7603cb92ba1d4"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/index.html",
+      "status": "copied",
+      "bytes": 609,
+      "source_sha256": "118546c5f579f8ff08fc2db9fcf041f9c21201b98acf01f50bb485ee6bea0d7d",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/index.html",
+      "repository_sha256": "118546c5f579f8ff08fc2db9fcf041f9c21201b98acf01f50bb485ee6bea0d7d"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/legacy-auth.js",
+      "status": "copied",
+      "bytes": 1340,
+      "source_sha256": "a853352686bdf300a89af47528405a3d7d517ea71b834def743991464714d869",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/legacy-auth.js",
+      "repository_sha256": "a853352686bdf300a89af47528405a3d7d517ea71b834def743991464714d869"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/project-map.css",
+      "status": "copied",
+      "bytes": 4000,
+      "source_sha256": "21926938e6a770670448c545a61011d340ebea04648dbcaadcea5e120a4735ec",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/project-map.css",
+      "repository_sha256": "21926938e6a770670448c545a61011d340ebea04648dbcaadcea5e120a4735ec"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/project-map.js",
+      "status": "copied",
+      "bytes": 28167,
+      "source_sha256": "4678e35a8937901bf7e690a5887dede3fc7eb24aaae3d4229af8f967744450cd",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/project-map.js",
+      "repository_sha256": "4678e35a8937901bf7e690a5887dede3fc7eb24aaae3d4229af8f967744450cd"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/server-client.js",
+      "status": "copied",
+      "bytes": 21153,
+      "source_sha256": "e358e0ce4e7eeae395d1114f5a6166c9a2739072b8ed3462cc346ac11f7865a5",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/server-client.js",
+      "repository_sha256": "e358e0ce4e7eeae395d1114f5a6166c9a2739072b8ed3462cc346ac11f7865a5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/workspace.css",
+      "status": "copied",
+      "bytes": 14104,
+      "source_sha256": "bca6bc40ee2c4e23aa129bb68ddf6466e6874bc1b5db88c46f8d0a5d89a175e5",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/workspace.css",
+      "repository_sha256": "bca6bc40ee2c4e23aa129bb68ddf6466e6874bc1b5db88c46f8d0a5d89a175e5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web_workspace/workspace.js",
+      "status": "copied",
+      "bytes": 53204,
+      "source_sha256": "ae6b515e2e0dce9e4604b0dd10d18bf28ba2769eb30b202b920b4863c1a95629",
+      "repository_path": "archive/experiments/project-map/staged/web_workspace/workspace.js",
+      "repository_sha256": "ae6b515e2e0dce9e4604b0dd10d18bf28ba2769eb30b202b920b4863c1a95629"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web/app.js",
+      "status": "copied",
+      "bytes": 150140,
+      "source_sha256": "c85e7c56be16dceb7a472fdb455267912aa4f147faa9e71b9334c62fb2127689",
+      "repository_path": "archive/experiments/project-map/staged/web/app.js",
+      "repository_sha256": "c85e7c56be16dceb7a472fdb455267912aa4f147faa9e71b9334c62fb2127689"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web/i18n.js",
+      "status": "copied",
+      "bytes": 4327,
+      "source_sha256": "f1dd51f07776d70fa989c23001bb11b5365743220fe0cf935e836c6d1ad8c2f9",
+      "repository_path": "archive/experiments/project-map/staged/web/i18n.js",
+      "repository_sha256": "f1dd51f07776d70fa989c23001bb11b5365743220fe0cf935e836c6d1ad8c2f9"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web/index.html",
+      "status": "copied",
+      "bytes": 56559,
+      "source_sha256": "236b62d7391d80567167ada288ac144d8097ddd75681319c71db84d332de1375",
+      "repository_path": "archive/experiments/project-map/staged/web/index.html",
+      "repository_sha256": "236b62d7391d80567167ada288ac144d8097ddd75681319c71db84d332de1375"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web/locales.json",
+      "status": "copied",
+      "bytes": 86754,
+      "source_sha256": "835a7157e4cc8fc415929bc12224da5ece455d147375c8c4104ce6e1a8c081ce",
+      "repository_path": "archive/experiments/project-map/staged/web/locales.json",
+      "repository_sha256": "835a7157e4cc8fc415929bc12224da5ece455d147375c8c4104ce6e1a8c081ce"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/web/styles.css",
+      "status": "copied",
+      "bytes": 81678,
+      "source_sha256": "e2b3be9f29da28cdf03de63d2f66d93685e0a71643aa19560dd977c48b55c6b7",
+      "repository_path": "archive/experiments/project-map/staged/web/styles.css",
+      "repository_sha256": "e2b3be9f29da28cdf03de63d2f66d93685e0a71643aa19560dd977c48b55c6b7"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/__pycache__",
+      "status": "excluded",
+      "reason": "Local data, environment, repository metadata or generated service state"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_alpha.py",
+      "status": "copied",
+      "bytes": 7799,
+      "source_sha256": "c604fceda22f1130e347bcc32874abcd9ec8c6dc9fbb714db025dd6a04e38b43",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_alpha.py",
+      "repository_sha256": "c604fceda22f1130e347bcc32874abcd9ec8c6dc9fbb714db025dd6a04e38b43"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_alpha_link.cjs",
+      "status": "copied",
+      "bytes": 4515,
+      "source_sha256": "02c89fda16edb3411c5e1568415db38e83b48b4a550a84dcd1240a10292f6530",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_alpha_link.cjs",
+      "repository_sha256": "02c89fda16edb3411c5e1568415db38e83b48b4a550a84dcd1240a10292f6530"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_audit.py",
+      "status": "copied",
+      "bytes": 10987,
+      "source_sha256": "97c21efc053143b97703240501a14bef12debbb43e5670d93fa0d648efe6680e",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_audit.py",
+      "repository_sha256": "97c21efc053143b97703240501a14bef12debbb43e5670d93fa0d648efe6680e"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_codex_history.py",
+      "status": "copied",
+      "bytes": 5915,
+      "source_sha256": "957c4a0aedbd63557ecdab5800f7e82281ff984896cc9abfbda593d7fbe252b2",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_codex_history.py",
+      "repository_sha256": "957c4a0aedbd63557ecdab5800f7e82281ff984896cc9abfbda593d7fbe252b2"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_frontend.cjs",
+      "status": "copied",
+      "bytes": 23766,
+      "source_sha256": "e6e5424fb3886324bf46ef8727fd9d3b0c5185c2d93b6954fb33b5413edc0649",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_frontend.cjs",
+      "repository_sha256": "e6e5424fb3886324bf46ef8727fd9d3b0c5185c2d93b6954fb33b5413edc0649"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_growth.py",
+      "status": "copied",
+      "bytes": 16610,
+      "source_sha256": "0790acc989c570e3ae62fd9fe6c7fac923c952c588c814ab4df77e087f06c3c0",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_growth.py",
+      "repository_sha256": "0790acc989c570e3ae62fd9fe6c7fac923c952c588c814ab4df77e087f06c3c0"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_i18n.cjs",
+      "status": "copied",
+      "bytes": 3845,
+      "source_sha256": "207561a70a58e01b8d09b241cd05d2f6c86693fdc2c5b12271c45572ba719152",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_i18n.cjs",
+      "repository_sha256": "207561a70a58e01b8d09b241cd05d2f6c86693fdc2c5b12271c45572ba719152"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_i18n.py",
+      "status": "copied",
+      "bytes": 3847,
+      "source_sha256": "8bd18a0fa57ccc6e73c80b3c8ed5633deb12923484a8a2079783ec6e7e6157d3",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_i18n.py",
+      "repository_sha256": "8bd18a0fa57ccc6e73c80b3c8ed5633deb12923484a8a2079783ec6e7e6157d3"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_lifeos.py",
+      "status": "copied",
+      "bytes": 54273,
+      "source_sha256": "80ddc2db35f6e69376e48ec5cabea6166e68caca163d9439b0d55aa96e9b0108",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_lifeos.py",
+      "repository_sha256": "80ddc2db35f6e69376e48ec5cabea6166e68caca163d9439b0d55aa96e9b0108"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_map_adapter.cjs",
+      "status": "copied",
+      "bytes": 2126,
+      "source_sha256": "c459151df2e024ce8a74b53db03fab12d3ef335d6d6d116d8e5014eacb225dbc",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_map_adapter.cjs",
+      "repository_sha256": "c459151df2e024ce8a74b53db03fab12d3ef335d6d6d116d8e5014eacb225dbc"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_map_http.py",
+      "status": "copied",
+      "bytes": 3456,
+      "source_sha256": "0d322dbf4a5a7820123a4c90f770d8661a3dbfc404fc85514dd02058fc2fe744",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_map_http.py",
+      "repository_sha256": "0d322dbf4a5a7820123a4c90f770d8661a3dbfc404fc85514dd02058fc2fe744"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_project_map.cjs",
+      "status": "copied",
+      "bytes": 3831,
+      "source_sha256": "d5e724800f4bb072f4187c63ee56308be6024e1a583694369e82b39ef6668903",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_project_map.cjs",
+      "repository_sha256": "d5e724800f4bb072f4187c63ee56308be6024e1a583694369e82b39ef6668903"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_project_map.py",
+      "status": "copied",
+      "bytes": 9392,
+      "source_sha256": "d91f30013061aa3d90c1022a7d480a03f5776da193c346fbe5551570a604b27a",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_project_map.py",
+      "repository_sha256": "d91f30013061aa3d90c1022a7d480a03f5776da193c346fbe5551570a604b27a"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_server.py",
+      "status": "copied",
+      "bytes": 11893,
+      "source_sha256": "f69cfd131138ac627acf5fa5ff1cbf6170168617ad68b0e45f449727e7003b75",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_server.py",
+      "repository_sha256": "f69cfd131138ac627acf5fa5ff1cbf6170168617ad68b0e45f449727e7003b75"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_webmcp.cjs",
+      "status": "copied",
+      "bytes": 11656,
+      "source_sha256": "a52c90dc6056328f755b07b3965d42d815e05b05cbc4065bfd5d667ce654577d",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_webmcp.cjs",
+      "repository_sha256": "a52c90dc6056328f755b07b3965d42d815e05b05cbc4065bfd5d667ce654577d"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/tests/test_workspace.cjs",
+      "status": "copied",
+      "bytes": 2927,
+      "source_sha256": "e4c969e26b935627f520470acb044f8bca2ac055a81494e831af8abdf300a5ec",
+      "repository_path": "archive/experiments/project-map/staged/tests/test_workspace.cjs",
+      "repository_sha256": "e4c969e26b935627f520470acb044f8bca2ac055a81494e831af8abdf300a5ec"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/integrations/project-map/staged/docs/ALPHA_WORKSPACE.md",
+      "status": "copied",
+      "bytes": 10573,
+      "source_sha256": "bdd6bb7c459628e97852482c04160a72c3013d023ff6144958b403ba8431b3b2",
+      "repository_path": "archive/experiments/project-map/staged/docs/ALPHA_WORKSPACE.md",
+      "repository_sha256": "bdd6bb7c459628e97852482c04160a72c3013d023ff6144958b403ba8431b3b2"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/lifeos/base-hashes.json",
+      "status": "copied",
+      "bytes": 277,
+      "source_sha256": "f1056deaf57f42ed47b6a6b8e38e7c02ef17a3315b59eb29cc294e39d44087e5",
+      "repository_path": "archive/experiments/arcana-lifeos/native-snapshots/base-hashes.json",
+      "repository_sha256": "f1056deaf57f42ed47b6a6b8e38e7c02ef17a3315b59eb29cc294e39d44087e5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/lifeos/workspace.css",
+      "status": "copied",
+      "bytes": 15330,
+      "source_sha256": "2795b9ef5aeecf2574507b3cbe9f1fdf769949930c082dc3f09ff434579a0d47",
+      "repository_path": "archive/experiments/arcana-lifeos/native-snapshots/workspace.css",
+      "repository_sha256": "2795b9ef5aeecf2574507b3cbe9f1fdf769949930c082dc3f09ff434579a0d47"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/lifeos/workspace.js",
+      "status": "copied",
+      "bytes": 56083,
+      "source_sha256": "960a8ba5f85a38874b0c06e9c0effba78c00a7154702f61a97c00aab65997a06",
+      "repository_path": "archive/experiments/arcana-lifeos/native-snapshots/workspace.js",
+      "repository_sha256": "960a8ba5f85a38874b0c06e9c0effba78c00a7154702f61a97c00aab65997a06"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/lifeos/before-native/workspace.css",
+      "status": "copied",
+      "bytes": 14104,
+      "source_sha256": "bca6bc40ee2c4e23aa129bb68ddf6466e6874bc1b5db88c46f8d0a5d89a175e5",
+      "repository_path": "archive/experiments/arcana-lifeos/native-snapshots/before-native/workspace.css",
+      "repository_sha256": "bca6bc40ee2c4e23aa129bb68ddf6466e6874bc1b5db88c46f8d0a5d89a175e5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/lifeos/before-native/workspace.js",
+      "status": "copied",
+      "bytes": 51853,
+      "source_sha256": "48e75f558a7c75ee080b3bf51355f3651e60978ea72949911475e2fa0471caa5",
+      "repository_path": "archive/experiments/arcana-lifeos/native-snapshots/before-native/workspace.js",
+      "repository_sha256": "48e75f558a7c75ee080b3bf51355f3651e60978ea72949911475e2fa0471caa5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/README-before-rollback.md",
+      "status": "copied-with-portable-links",
+      "bytes": 10308,
+      "source_sha256": "e656643e9c2d4ca7f8cead02c6c9403e0e2ca5ba06483d4e029f148c2c3fccf1",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/README-before-rollback.md",
+      "repository_sha256": "9d2a9a8a594d82e76a4feeff98fd4fa63ffc798b5042c974c25a1b39fa3dd1ea"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/server.py",
+      "status": "copied",
+      "bytes": 14060,
+      "source_sha256": "28fc8bf131be9f9b407a4819957b65056feb73c42cc6f09621469741ef4fb772",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/server.py",
+      "repository_sha256": "28fc8bf131be9f9b407a4819957b65056feb73c42cc6f09621469741ef4fb772"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/workspace.css",
+      "status": "copied",
+      "bytes": 15330,
+      "source_sha256": "2795b9ef5aeecf2574507b3cbe9f1fdf769949930c082dc3f09ff434579a0d47",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/workspace.css",
+      "repository_sha256": "2795b9ef5aeecf2574507b3cbe9f1fdf769949930c082dc3f09ff434579a0d47"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/workspace.js",
+      "status": "copied",
+      "bytes": 56083,
+      "source_sha256": "960a8ba5f85a38874b0c06e9c0effba78c00a7154702f61a97c00aab65997a06",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/workspace.js",
+      "repository_sha256": "960a8ba5f85a38874b0c06e9c0effba78c00a7154702f61a97c00aab65997a06"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/app/organizer.py",
+      "status": "copied",
+      "bytes": 1178,
+      "source_sha256": "ee6b7611b449825691ef38c6b9fc4c5583e6d7115db3d8a3e4386c3efef4bd49",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/app/organizer.py",
+      "repository_sha256": "ee6b7611b449825691ef38c6b9fc4c5583e6d7115db3d8a3e4386c3efef4bd49"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/ARCANA.html",
+      "status": "copied",
+      "bytes": 26922,
+      "source_sha256": "a661cdc1b5211f5fda8f8a01d93b077ede90179754824fdc1104e4b03d35bd93",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/ARCANA.html",
+      "repository_sha256": "a661cdc1b5211f5fda8f8a01d93b077ede90179754824fdc1104e4b03d35bd93"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/ARCANA_v0.3.zip",
+      "status": "excluded",
+      "bytes": 25765,
+      "source_sha256": "c1d6fcca685b9f2c5235fa7200225ee657a72baa3ea89f751e23c3c0ea6d0ad5",
+      "reason": "Generated file, deployment package or redundant generated preview"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/app.js",
+      "status": "copied",
+      "bytes": 13415,
+      "source_sha256": "d717f75e0cf5f0d97613f30d2d351433704e79c9db45ff6f9f633ecceeb48212",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/app.js",
+      "repository_sha256": "d717f75e0cf5f0d97613f30d2d351433704e79c9db45ff6f9f633ecceeb48212"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/asset-manifest.json",
+      "status": "copied",
+      "bytes": 953,
+      "source_sha256": "5a0b27417d7644aa974ca6f5b227952d89038e083560637bb23dbbd7b1725a85",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/asset-manifest.json",
+      "repository_sha256": "5a0b27417d7644aa974ca6f5b227952d89038e083560637bb23dbbd7b1725a85"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/guide.html",
+      "status": "copied",
+      "bytes": 3720,
+      "source_sha256": "7b084875b4e87e04748f9e8e763812032626011858f770bda53287b2f2cedc1b",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/guide.html",
+      "repository_sha256": "7b084875b4e87e04748f9e8e763812032626011858f770bda53287b2f2cedc1b"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/icon.svg",
+      "status": "copied",
+      "bytes": 269,
+      "source_sha256": "2a23fb3a2f9c370503583164646d686d46936795c452fc66569628b8b5e07d53",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/icon.svg",
+      "repository_sha256": "2a23fb3a2f9c370503583164646d686d46936795c452fc66569628b8b5e07d53"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/index.html",
+      "status": "copied",
+      "bytes": 5964,
+      "source_sha256": "0c44786fb0b35dc5adf4e6722543dbff9faf986f5456250dfef11e398e7ce27c",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/index.html",
+      "repository_sha256": "0c44786fb0b35dc5adf4e6722543dbff9faf986f5456250dfef11e398e7ce27c"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/manifest.json",
+      "status": "copied",
+      "bytes": 255,
+      "source_sha256": "2b98b6a4d22fb19e959e63c7ae8a8d2dd8741c3d48632f732c68865d93bc7a7b",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/manifest.json",
+      "repository_sha256": "2b98b6a4d22fb19e959e63c7ae8a8d2dd8741c3d48632f732c68865d93bc7a7b"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/style.css",
+      "status": "copied",
+      "bytes": 7913,
+      "source_sha256": "41a40cfb2ac69d1e418c4c3cf86fd0766bef235ee799b03b376e763efa41c7d7",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/style.css",
+      "repository_sha256": "41a40cfb2ac69d1e418c4c3cf86fd0766bef235ee799b03b376e763efa41c7d7"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/sw.js",
+      "status": "copied",
+      "bytes": 871,
+      "source_sha256": "5d36c8eefeba54ebd30132dca59cb0a62c5eb536a1095d45a4bca7f991a27159",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/sw.js",
+      "repository_sha256": "5d36c8eefeba54ebd30132dca59cb0a62c5eb536a1095d45a4bca7f991a27159"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/web_organizer/welcome.html",
+      "status": "copied",
+      "bytes": 6400,
+      "source_sha256": "785e45735cad3827c8a0c166b65caf4d2616a8da3a1be9e9fdb6ff044ab12b1e",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/web_organizer/welcome.html",
+      "repository_sha256": "785e45735cad3827c8a0c166b65caf4d2616a8da3a1be9e9fdb6ff044ab12b1e"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/tests/test_organizer.py",
+      "status": "copied",
+      "bytes": 2609,
+      "source_sha256": "78faebc286b67532ba95144101b368da00b4d0d0044993c5be50d52b0b4ae2b9",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/tests/test_organizer.py",
+      "repository_sha256": "78faebc286b67532ba95144101b368da00b4d0d0044993c5be50d52b0b4ae2b9"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/reverted-integration-2026-11-21/docs/ORGANIZER.md",
+      "status": "copied",
+      "bytes": 2203,
+      "source_sha256": "43fed0e0f16aac732941558d88b874a096cd843120a5f639aa349e00c844584a",
+      "repository_path": "archive/experiments/arcana-lifeos/reverted/docs/ORGANIZER.md",
+      "repository_sha256": "43fed0e0f16aac732941558d88b874a096cd843120a5f639aa349e00c844584a"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/integration-backup-2026-11-21/app/server.py",
+      "status": "copied",
+      "bytes": 13967,
+      "source_sha256": "eaf9bdc4660e8958f1e65b212ea27c0cbec599ee20713a97cf81b4fea157c1d3",
+      "repository_path": "archive/experiments/arcana-lifeos/before/app/server.py",
+      "repository_sha256": "eaf9bdc4660e8958f1e65b212ea27c0cbec599ee20713a97cf81b4fea157c1d3"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/integration-backup-2026-11-21/web_workspace/workspace.js",
+      "status": "copied",
+      "bytes": 51668,
+      "source_sha256": "6176e5eddb9df8fe157b0bd1242ebb756543d66c3d59652a6e708a20f4762bcd",
+      "repository_path": "archive/experiments/arcana-lifeos/before/web_workspace/workspace.js",
+      "repository_sha256": "6176e5eddb9df8fe157b0bd1242ebb756543d66c3d59652a6e708a20f4762bcd"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/sync_life_os.py",
+      "status": "copied",
+      "bytes": 1878,
+      "source_sha256": "f96ac97f0a9d80a24fef73d2a67bd907f4db76ef5b750332b74ab9f1f2b25f68",
+      "repository_path": "archive/experiments/arcana-lifeos/sync_life_os.py",
+      "repository_sha256": "f96ac97f0a9d80a24fef73d2a67bd907f4db76ef5b750332b74ab9f1f2b25f68"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/Organizer/README.md",
+      "status": "copied-with-portable-links",
+      "bytes": 3035,
+      "source_sha256": "4d63efa1ebac397ccdbfa3fbfea2b1fcf52566fe4f3efe41d9ad41adfbd2ffaf",
+      "repository_path": "archive/experiments/arcana-lifeos/ORIGINAL_STATUS.md",
+      "repository_sha256": "550b4c8962ff1017553ce5ba64825277a0d1157344176dbc3c4ee6aa8b05ec75"
+    },
+    {
+      "source": "/Users/mako/.codex/skills/life-os/SKILL.md",
+      "status": "copied",
+      "bytes": 6863,
+      "source_sha256": "f9d457ef1ae023d250752614374a7738e9abbeee888b9256679e1cba87dc96c7",
+      "repository_path": "integrations/codex/life-os/SKILL.md",
+      "repository_sha256": "f9d457ef1ae023d250752614374a7738e9abbeee888b9256679e1cba87dc96c7"
+    },
+    {
+      "source": "/Users/mako/.codex/skills/life-os/references/commands.md",
+      "status": "copied",
+      "bytes": 3974,
+      "source_sha256": "6f0e29ea68a8e09d1ce2f9faaf5354b0e2e7263ebcbc69ba4ae8f2f5d0dd4a37",
+      "repository_path": "integrations/codex/life-os/references/commands.md",
+      "repository_sha256": "6f0e29ea68a8e09d1ce2f9faaf5354b0e2e7263ebcbc69ba4ae8f2f5d0dd4a37"
+    },
+    {
+      "source": "/Users/mako/.codex/skills/life-os/agents/openai.yaml",
+      "status": "copied",
+      "bytes": 368,
+      "source_sha256": "1545d3ab804a60e2ca43b9819effc6eb53c14a7864f0e2d7cf4d434aee834bf0",
+      "repository_path": "integrations/codex/life-os/agents/openai.yaml",
+      "repository_sha256": "1545d3ab804a60e2ca43b9819effc6eb53c14a7864f0e2d7cf4d434aee834bf0"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/skill/life-os/.DS_Store",
+      "status": "excluded",
+      "bytes": 6148,
+      "source_sha256": "70188c766f8c24a39f6661a3d00fc00ab3c6eb72b17a3131290a6c0704304ed6",
+      "reason": "Finder metadata"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/skill/life-os/SKILL.md",
+      "status": "deduplicated",
+      "bytes": 6863,
+      "source_sha256": "f9d457ef1ae023d250752614374a7738e9abbeee888b9256679e1cba87dc96c7",
+      "repository_path": "integrations/codex/life-os/SKILL.md",
+      "repository_sha256": "f9d457ef1ae023d250752614374a7738e9abbeee888b9256679e1cba87dc96c7",
+      "reason": "Installed skill is identical"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/skill/life-os/references/commands.md",
+      "status": "deduplicated",
+      "bytes": 3974,
+      "source_sha256": "6f0e29ea68a8e09d1ce2f9faaf5354b0e2e7263ebcbc69ba4ae8f2f5d0dd4a37",
+      "repository_path": "integrations/codex/life-os/references/commands.md",
+      "repository_sha256": "6f0e29ea68a8e09d1ce2f9faaf5354b0e2e7263ebcbc69ba4ae8f2f5d0dd4a37",
+      "reason": "Installed skill is identical"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/skill/life-os/agents/openai.yaml",
+      "status": "deduplicated",
+      "bytes": 368,
+      "source_sha256": "1545d3ab804a60e2ca43b9819effc6eb53c14a7864f0e2d7cf4d434aee834bf0",
+      "repository_path": "integrations/codex/life-os/agents/openai.yaml",
+      "repository_sha256": "1545d3ab804a60e2ca43b9819effc6eb53c14a7864f0e2d7cf4d434aee834bf0",
+      "reason": "Installed skill is identical"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/alpha-avatar.glb",
+      "status": "copied",
+      "bytes": 319000,
+      "source_sha256": "0299bcf9062134387dc1f9ba95f0bfb3d129e9fab480afdee31180b08ba4ed04",
+      "repository_path": "assets/alpha3d/alpha-avatar.glb",
+      "repository_sha256": "0299bcf9062134387dc1f9ba95f0bfb3d129e9fab480afdee31180b08ba4ed04"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/alpha-avatar3d.js",
+      "status": "copied",
+      "bytes": 12667,
+      "source_sha256": "5d36dab24477d267b694bb6e411bf05d34acb81f4de94b537cf29f43b24402dc",
+      "repository_path": "assets/alpha3d/alpha-avatar3d.js",
+      "repository_sha256": "5d36dab24477d267b694bb6e411bf05d34acb81f4de94b537cf29f43b24402dc"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/asset-metadata.json",
+      "status": "copied",
+      "bytes": 950,
+      "source_sha256": "e5f389333875bdd1cea39d13d57622870b3fb54d13249c4877705405640eedd1",
+      "repository_path": "assets/alpha3d/asset-metadata.json",
+      "repository_sha256": "e5f389333875bdd1cea39d13d57622870b3fb54d13249c4877705405640eedd1"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/build_avatar.py",
+      "status": "copied",
+      "bytes": 18419,
+      "source_sha256": "5c450077af095b682413cb3b0381e41b41e494c7a3ab5cf967d57d6d7eca5a92",
+      "repository_path": "assets/alpha3d/build_avatar.py",
+      "repository_sha256": "5c450077af095b682413cb3b0381e41b41e494c7a3ab5cf967d57d6d7eca5a92"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/handoff.md",
+      "status": "copied",
+      "bytes": 8661,
+      "source_sha256": "9774ffa6f815c650e64ae7f3950b9e3f5cef0806728fe1355c700aa6884de2de",
+      "repository_path": "assets/alpha3d/handoff.md",
+      "repository_sha256": "9774ffa6f815c650e64ae7f3950b9e3f5cef0806728fe1355c700aa6884de2de"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/make_preview.py",
+      "status": "copied",
+      "bytes": 3150,
+      "source_sha256": "1ee8cdc61e1b031fca8d9b4343ba3c94c736c809a781350a390e54e4e6adb9fa",
+      "repository_path": "assets/alpha3d/make_preview.py",
+      "repository_sha256": "1ee8cdc61e1b031fca8d9b4343ba3c94c736c809a781350a390e54e4e6adb9fa"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/preview-back.png",
+      "status": "copied",
+      "bytes": 18321,
+      "source_sha256": "ef4dedc24904ac0e3199bf35f82e86959648c8e8ebc7461f7fb68fe9d3fedfc5",
+      "repository_path": "assets/alpha3d/preview-back.png",
+      "repository_sha256": "ef4dedc24904ac0e3199bf35f82e86959648c8e8ebc7461f7fb68fe9d3fedfc5"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/preview-front.png",
+      "status": "copied",
+      "bytes": 26744,
+      "source_sha256": "ecf05a22b3d5ca4e1c34b9b0cfecaf5b23db18ec249de06cf21a2fce77cb14c8",
+      "repository_path": "assets/alpha3d/preview-front.png",
+      "repository_sha256": "ecf05a22b3d5ca4e1c34b9b0cfecaf5b23db18ec249de06cf21a2fce77cb14c8"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/preview-side.png",
+      "status": "copied",
+      "bytes": 19596,
+      "source_sha256": "cda014b6396ec4d33938c12d9aaa09736f7a75b9dfc4030fe9364d81640f41ea",
+      "repository_path": "assets/alpha3d/preview-side.png",
+      "repository_sha256": "cda014b6396ec4d33938c12d9aaa09736f7a75b9dfc4030fe9364d81640f41ea"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/preview-turnaround.png",
+      "status": "copied",
+      "bytes": 63129,
+      "source_sha256": "3309d139445039ffb298931b2662ceb75512491d0b0b1fd6cb40d5f25315d3bb",
+      "repository_path": "assets/alpha3d/preview-turnaround.png",
+      "repository_sha256": "3309d139445039ffb298931b2662ceb75512491d0b0b1fd6cb40d5f25315d3bb"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/preview.html",
+      "status": "excluded",
+      "bytes": 440755,
+      "source_sha256": "44af0b2b0d778fe0e1823ad34d67f1b6f896edb1a8333cc977078604af4922f4",
+      "reason": "Generated file, deployment package or redundant generated preview"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/release-manifest.json",
+      "status": "copied",
+      "bytes": 2068,
+      "source_sha256": "ac95e7665bbd16b0f10e89a2b33361ce9067d235565c4ffd250ea9e55041e853",
+      "repository_path": "assets/alpha3d/release-manifest.json",
+      "repository_sha256": "ac95e7665bbd16b0f10e89a2b33361ce9067d235565c4ffd250ea9e55041e853"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/test_viewer.cjs",
+      "status": "copied",
+      "bytes": 3444,
+      "source_sha256": "ef47444a224147cfa2254e28670e517089b4ddb684d528a946ad584e2a98c9b1",
+      "repository_path": "assets/alpha3d/test_viewer.cjs",
+      "repository_sha256": "ef47444a224147cfa2254e28670e517089b4ddb684d528a946ad584e2a98c9b1"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/validate_asset.py",
+      "status": "copied",
+      "bytes": 8334,
+      "source_sha256": "07b1b7191eb86bc2a017a143eee7d254a38bfeed379c8cf2f338909ae6b02852",
+      "repository_path": "assets/alpha3d/validate_asset.py",
+      "repository_sha256": "07b1b7191eb86bc2a017a143eee7d254a38bfeed379c8cf2f338909ae6b02852"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/avatar3d/validation.json",
+      "status": "copied",
+      "bytes": 20314,
+      "source_sha256": "ca7f77df5352d8b3d515e2f7c992594b0dcc7df7a12dd072fe24ca4dd1aec907",
+      "repository_path": "assets/alpha3d/validation.json",
+      "repository_sha256": "ca7f77df5352d8b3d515e2f7c992594b0dcc7df7a12dd072fe24ca4dd1aec907"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-20-alpha-lifeos-foundation.md",
+      "status": "copied-with-portable-links",
+      "bytes": 7124,
+      "source_sha256": "59b89262236340377a10f79c178b837372996142b96d01c4393ddffbf115e542",
+      "repository_path": "docs/reports/alpha/2026-11-20-alpha-lifeos-foundation.md",
+      "repository_sha256": "04b3b350085c3ad69266761b835a398c4af664da3ece710cd5f92e3e85e3ff29"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-20-lifeos-codex-conversation-link.md",
+      "status": "copied-with-portable-links",
+      "bytes": 6464,
+      "source_sha256": "a29bd5dd9b06742d053e4b1ae5265b54e47982371bf827c22bbbd681fc8531b7",
+      "repository_path": "docs/reports/alpha/2026-11-20-lifeos-codex-conversation-link.md",
+      "repository_sha256": "2da92c59ef099f5ee0667431ea5ceefe560291fdbf3203fb37a1125b127401e6"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-21-lifeos-commands.md",
+      "status": "copied-with-portable-links",
+      "bytes": 8050,
+      "source_sha256": "99fa971cc8e3f896453ab2d31f684e2e256d9a8a4d44e576a76bc17fb9f0ca02",
+      "repository_path": "docs/reports/alpha/2026-11-21-lifeos-commands.md",
+      "repository_sha256": "24cfebd3e3fe398ef08dccd41a009cdacec7a6917406d12dfbddf6858f24a78c"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-21-lifeos-chat-diagnosis.md",
+      "status": "copied",
+      "bytes": 2589,
+      "source_sha256": "02090d6ffa38361a636ca026b9e69a9b8b970c10a56f7379aef958d3570c8dad",
+      "repository_path": "docs/reports/alpha/2026-11-21-lifeos-chat-diagnosis.md",
+      "repository_sha256": "02090d6ffa38361a636ca026b9e69a9b8b970c10a56f7379aef958d3570c8dad"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-21-alpha-interactive-window.md",
+      "status": "copied-with-portable-links",
+      "bytes": 9877,
+      "source_sha256": "ac4116d3882402c2e73cf06b862b352a8ca9d3cbbf10122dc940a28224a166b5",
+      "repository_path": "docs/reports/alpha/2026-11-21-alpha-interactive-window.md",
+      "repository_sha256": "d6cb85bbdb15a7db7de7cc870d4b5dfb1b8cd3139382f2653c9d0c4e0046ef94"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Reports/2026-11-21-lifeos-chat-smoke.json",
+      "status": "copied",
+      "bytes": 215,
+      "source_sha256": "ee5bdc013f22977eaf7fe391157e52ea09196a13f4297aaa9170bb24ab33cfd6",
+      "repository_path": "docs/reports/alpha/2026-11-21-lifeos-chat-smoke.json",
+      "repository_sha256": "ee5bdc013f22977eaf7fe391157e52ea09196a13f4297aaa9170bb24ab33cfd6"
+    },
+    {
+      "source": "/Users/mako/Workspace/Code/apps/life-os/data",
+      "status": "excluded",
+      "reason": "Personal databases, authentication, chat history, backups and service logs"
+    },
+    {
+      "source": "/Users/mako/Workspace/Code/apps/life-os/exports",
+      "status": "excluded",
+      "reason": "Personal exports"
+    },
+    {
+      "source": "/Users/mako/Workspace/Obsidian/MakoOS/03 Projects/LifeOS - Mac iPhone und Raspberry Pi.md",
+      "status": "excluded",
+      "bytes": 10494,
+      "source_sha256": "5dccf99ab4bd413150a083e127513547392b82e61d29cedacd08bb3a169cf17b",
+      "reason": "Private Obsidian content stays outside Git"
+    },
+    {
+      "source": "/Users/mako/Workspace/Code/apps/rhythm",
+      "status": "excluded",
+      "reason": "Independent product and repository makomajor/rhythm"
+    },
+    {
+      "source": "/Users/mako/Workspace/Code/apps/fuel",
+      "status": "excluded",
+      "reason": "Independent product and repository makomajor/fuel"
+    },
+    {
+      "source": "/Users/mako/Code/python/MVP",
+      "status": "excluded",
+      "reason": "Independent repository and unfinished working changes; referenced by existing audit"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew",
+      "status": "excluded",
+      "reason": "Private assistant context and other StarNet materials remain in their own workspace"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Projects/ALPHA/live",
+      "status": "excluded",
+      "reason": "Runtime events and service state; technical code remains in its owning project"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-avatar-v1.png",
+      "status": "copied",
+      "bytes": 1328635,
+      "source_sha256": "58e82b94db3700dfe21be67753ec9283ea46f6094506a26c718a737298b0e58f",
+      "repository_path": "assets/alpha-references/alpha-avatar-v1.png",
+      "repository_sha256": "58e82b94db3700dfe21be67753ec9283ea46f6094506a26c718a737298b0e58f"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-starnet-reference.png",
+      "status": "copied",
+      "bytes": 1273426,
+      "source_sha256": "55a082c87008d886d77eacab167e15f1630cc35f51800cd445d2f1d4b2519b25",
+      "repository_path": "assets/alpha-references/alpha-starnet-reference.png",
+      "repository_sha256": "55a082c87008d886d77eacab167e15f1630cc35f51800cd445d2f1d4b2519b25"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-avatar-tyler-pixel-v4.png",
+      "status": "copied",
+      "bytes": 1453822,
+      "source_sha256": "e2082d6d95929987e69b9eefe6eb6e4f7bb50b961460ca972ff8984efaa46071",
+      "repository_path": "assets/alpha-references/alpha-avatar-tyler-pixel-v4.png",
+      "repository_sha256": "e2082d6d95929987e69b9eefe6eb6e4f7bb50b961460ca972ff8984efaa46071"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-avatar-tyler-pixel-v4.prompt.txt",
+      "status": "copied",
+      "bytes": 2480,
+      "source_sha256": "2b38bbb533429ec8ddf272bae8d3d010ee87f8a5bbab4537fc8ea6a52a5027ce",
+      "repository_path": "assets/alpha-references/alpha-avatar-tyler-pixel-v4.prompt.txt",
+      "repository_sha256": "2b38bbb533429ec8ddf272bae8d3d010ee87f8a5bbab4537fc8ea6a52a5027ce"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-avatar-retro-3d-v3.prompt.txt",
+      "status": "copied",
+      "bytes": 2684,
+      "source_sha256": "40f4769252ca8634376c58c7182e975cccffee1b6c96dd26241c499cf6ae4236",
+      "repository_path": "assets/alpha-references/alpha-avatar-retro-3d-v3.prompt.txt",
+      "repository_sha256": "40f4769252ca8634376c58c7182e975cccffee1b6c96dd26241c499cf6ae4236"
+    },
+    {
+      "source": "/Users/mako/Workspace/Projekte/Alpha StarNet v1.0/Crew/assets/alpha-avatar-retro-3d-v3.png",
+      "status": "deduplicated",
+      "bytes": 1671608,
+      "source_sha256": "da5aafe588fd1d31ee80c82e170b34f764058bc04c1bf2007b534e15aba475c5",
+      "repository_path": "web_workspace/assets/alpha-avatar-retro-3d-v3.png",
+      "repository_sha256": "da5aafe588fd1d31ee80c82e170b34f764058bc04c1bf2007b534e15aba475c5"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-screens-deploy.tar.gz",
+      "status": "represented-by-filtered-source",
+      "bytes": 32283,
+      "source_sha256": "56787c718eface39d4664f5356778c8f267e18af8a704788978295c03ca4b04b",
+      "reason": "Deployment package duplicates the preserved HTML/CSS/JS prototype"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-sidebar-deploy.tar.gz",
+      "status": "represented-by-filtered-source",
+      "bytes": 77861,
+      "source_sha256": "39ca25fc1bbd87e04dafc1bc85f231001f5eda1bd11b60239d8a6236936636bb",
+      "reason": "Deployment package duplicates the preserved HTML/CSS/JS prototype"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/11/10/01a1c38b-017c-7940-84c1-98a7d59e8761/sites/life-os-workspace-deploy.tar.gz",
+      "status": "represented-by-filtered-source",
+      "bytes": 76830,
+      "source_sha256": "532ebcaf0743ddbc5bcbd14744ca342a767b830a9f0c3926d136d7597fd6b0c6",
+      "reason": "Deployment package duplicates the preserved HTML/CSS/JS prototype"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-blue-plan.jpg",
+      "status": "excluded",
+      "bytes": 41845,
+      "source_sha256": "62fbb05c89ef39692f5b1544fe13bf984573ec71ca065be8d801033b2f8d2a02",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-growth.jpg",
+      "status": "excluded",
+      "bytes": 94537,
+      "source_sha256": "bbaefab74d6d6e98d0140cae34d12c2620bf9b1066f5ff3b9e6aad6f394c9295",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-interface.jpg",
+      "status": "excluded",
+      "bytes": 51635,
+      "source_sha256": "ada100cdfe5ef88b92719600c6cbc0e1f38a9ca7bbc389973f1a0576c4c82734",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-permanent-step-delete.jpg",
+      "status": "excluded",
+      "bytes": 82746,
+      "source_sha256": "1cf76938bdd1c6c4d6de86ee4398250242a1de3467e3b509dd4e0d1ab57ec317",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-task-reorder.jpg",
+      "status": "excluded",
+      "bytes": 70206,
+      "source_sha256": "2d695172a4c92ed2bbe5924ba79af5904c9bdd3d60c82fd4aaaf0e317d045585",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/Users/mako/.codex/visualizations/2026/10/27/01a17f2c-f7bb-72e2-8111-27afa76a6250/lifeos-workflow.jpg",
+      "status": "excluded",
+      "bytes": 58249,
+      "source_sha256": "f5bff2489b46224da35e857edafc0a48e341d595bc633a0837a4602d5cbdb382",
+      "reason": "Historical working-UI screenshot may contain personal records; application sources and workflow documentation are preserved"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/.gitignore",
+      "status": "copied",
+      "bytes": 614,
+      "source_sha256": "5ca3c39bdc1288c108a1931b3f6bc5795464b6253e9457390617774259deed0c",
+      "repository_path": "archive/sites-mark/.gitignore",
+      "repository_sha256": "5ca3c39bdc1288c108a1931b3f6bc5795464b6253e9457390617774259deed0c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/.npmrc",
+      "status": "copied",
+      "bytes": 45,
+      "source_sha256": "a3909ac0447c469fda12c57374993be70f47ce73e49fd3124678c7c047f2214d",
+      "repository_path": "archive/sites-mark/.npmrc",
+      "repository_sha256": "a3909ac0447c469fda12c57374993be70f47ce73e49fd3124678c7c047f2214d",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/.openai/hosting.json",
+      "status": "excluded",
+      "reason": "Sites hosting identity; repository provenance recorded separately without credentials",
+      "source_sha256": "38b815cefec184086bc852144d260dbb5f6ed0fead5f977b08c5f2e1cb421cd5"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/README.md",
+      "status": "copied",
+      "bytes": 10934,
+      "source_sha256": "6a8169063d2b024fcbe791837621e0f2bd9863968b5d654d2a0975e76e2ad7f8",
+      "repository_path": "archive/sites-mark/README.md",
+      "repository_sha256": "6a8169063d2b024fcbe791837621e0f2bd9863968b5d654d2a0975e76e2ad7f8",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/api/state/route.ts",
+      "status": "copied",
+      "bytes": 686,
+      "source_sha256": "2dabf13d204dc9efe149598f9710a5f056c53d11c00dbb75e186bb482857bc8a",
+      "repository_path": "archive/sites-mark/app/api/state/route.ts",
+      "repository_sha256": "2dabf13d204dc9efe149598f9710a5f056c53d11c00dbb75e186bb482857bc8a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/chatgpt-auth.ts",
+      "status": "copied",
+      "bytes": 2550,
+      "source_sha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+      "repository_path": "archive/sites-mark/app/chatgpt-auth.ts",
+      "repository_sha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/globals.css",
+      "status": "copied",
+      "bytes": 14830,
+      "source_sha256": "ce7de75cc0bf68b872d4fcfd65051254a2dc88ae162590044b7bb8780564dd4b",
+      "repository_path": "archive/sites-mark/app/globals.css",
+      "repository_sha256": "ce7de75cc0bf68b872d4fcfd65051254a2dc88ae162590044b7bb8780564dd4b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/layout.tsx",
+      "status": "copied",
+      "bytes": 470,
+      "source_sha256": "3dedc34addc9fe35ac57b6dd9896146daff3b5c6fcd243c3035cb1c0e119c6b0",
+      "repository_path": "archive/sites-mark/app/layout.tsx",
+      "repository_sha256": "3dedc34addc9fe35ac57b6dd9896146daff3b5c6fcd243c3035cb1c0e119c6b0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/mcp/route.ts",
+      "status": "copied",
+      "bytes": 6926,
+      "source_sha256": "6a6dcabd7de7fa17541c6445da641880d3bc26672a15fe4b5ceb40826fef5b29",
+      "repository_path": "archive/sites-mark/app/mcp/route.ts",
+      "repository_sha256": "6a6dcabd7de7fa17541c6445da641880d3bc26672a15fe4b5ceb40826fef5b29",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/app/page.tsx",
+      "status": "copied",
+      "bytes": 19739,
+      "source_sha256": "2e906baa5e345eb51775073bc4b52af56541a6bff2102c42143e82dbbfd824ef",
+      "repository_path": "archive/sites-mark/app/page.tsx",
+      "repository_sha256": "2e906baa5e345eb51775073bc4b52af56541a6bff2102c42143e82dbbfd824ef",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/cloudflare-env.d.ts",
+      "status": "copied",
+      "bytes": 99,
+      "source_sha256": "8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
+      "repository_path": "archive/sites-mark/cloudflare-env.d.ts",
+      "repository_sha256": "8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components.json",
+      "status": "copied",
+      "bytes": 420,
+      "source_sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "repository_path": "archive/sites-mark/components.json",
+      "repository_sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/connector-error.tsx",
+      "status": "copied",
+      "bytes": 1082,
+      "source_sha256": "2d0d04559952ce9c9a327cca499f4b99f35d885cccfce375230e116695d3f155",
+      "repository_path": "archive/sites-mark/components/connector-error.tsx",
+      "repository_sha256": "2d0d04559952ce9c9a327cca499f4b99f35d885cccfce375230e116695d3f155",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/accordion.tsx",
+      "status": "copied",
+      "bytes": 2048,
+      "source_sha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "repository_path": "archive/sites-mark/components/ui/accordion.tsx",
+      "repository_sha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/alert-dialog.tsx",
+      "status": "copied",
+      "bytes": 5439,
+      "source_sha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "repository_path": "archive/sites-mark/components/ui/alert-dialog.tsx",
+      "repository_sha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/alert.tsx",
+      "status": "copied",
+      "bytes": 1614,
+      "source_sha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "repository_path": "archive/sites-mark/components/ui/alert.tsx",
+      "repository_sha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/aspect-ratio.tsx",
+      "status": "copied",
+      "bytes": 274,
+      "source_sha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "repository_path": "archive/sites-mark/components/ui/aspect-ratio.tsx",
+      "repository_sha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/attachment.tsx",
+      "status": "copied",
+      "bytes": 6002,
+      "source_sha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "repository_path": "archive/sites-mark/components/ui/attachment.tsx",
+      "repository_sha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/avatar.tsx",
+      "status": "copied",
+      "bytes": 2916,
+      "source_sha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "repository_path": "archive/sites-mark/components/ui/avatar.tsx",
+      "repository_sha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/badge.tsx",
+      "status": "copied",
+      "bytes": 1776,
+      "source_sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "repository_path": "archive/sites-mark/components/ui/badge.tsx",
+      "repository_sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/breadcrumb.tsx",
+      "status": "copied",
+      "bytes": 2350,
+      "source_sha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "repository_path": "archive/sites-mark/components/ui/breadcrumb.tsx",
+      "repository_sha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/bubble.tsx",
+      "status": "copied",
+      "bytes": 4699,
+      "source_sha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "repository_path": "archive/sites-mark/components/ui/bubble.tsx",
+      "repository_sha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/button-group.tsx",
+      "status": "copied",
+      "bytes": 2202,
+      "source_sha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "repository_path": "archive/sites-mark/components/ui/button-group.tsx",
+      "repository_sha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/button.tsx",
+      "status": "copied",
+      "bytes": 2392,
+      "source_sha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "repository_path": "archive/sites-mark/components/ui/button.tsx",
+      "repository_sha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/calendar.tsx",
+      "status": "copied",
+      "bytes": 7832,
+      "source_sha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "repository_path": "archive/sites-mark/components/ui/calendar.tsx",
+      "repository_sha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/card.tsx",
+      "status": "copied",
+      "bytes": 1987,
+      "source_sha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "repository_path": "archive/sites-mark/components/ui/card.tsx",
+      "repository_sha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/carousel.tsx",
+      "status": "copied",
+      "bytes": 5556,
+      "source_sha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "repository_path": "archive/sites-mark/components/ui/carousel.tsx",
+      "repository_sha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/chart.tsx",
+      "status": "copied",
+      "bytes": 10614,
+      "source_sha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "repository_path": "archive/sites-mark/components/ui/chart.tsx",
+      "repository_sha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/checkbox.tsx",
+      "status": "copied",
+      "bytes": 1214,
+      "source_sha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "repository_path": "archive/sites-mark/components/ui/checkbox.tsx",
+      "repository_sha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/collapsible.tsx",
+      "status": "copied",
+      "bytes": 795,
+      "source_sha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "repository_path": "archive/sites-mark/components/ui/collapsible.tsx",
+      "repository_sha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/combobox.tsx",
+      "status": "copied",
+      "bytes": 9158,
+      "source_sha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "repository_path": "archive/sites-mark/components/ui/combobox.tsx",
+      "repository_sha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/command.tsx",
+      "status": "copied",
+      "bytes": 4818,
+      "source_sha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "repository_path": "archive/sites-mark/components/ui/command.tsx",
+      "repository_sha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/context-menu.tsx",
+      "status": "copied",
+      "bytes": 8268,
+      "source_sha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "repository_path": "archive/sites-mark/components/ui/context-menu.tsx",
+      "repository_sha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/dialog.tsx",
+      "status": "copied",
+      "bytes": 4303,
+      "source_sha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "repository_path": "archive/sites-mark/components/ui/dialog.tsx",
+      "repository_sha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/direction.tsx",
+      "status": "copied",
+      "bytes": 506,
+      "source_sha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "repository_path": "archive/sites-mark/components/ui/direction.tsx",
+      "repository_sha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/drawer.tsx",
+      "status": "copied",
+      "bytes": 4255,
+      "source_sha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "repository_path": "archive/sites-mark/components/ui/drawer.tsx",
+      "repository_sha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/dropdown-menu.tsx",
+      "status": "copied",
+      "bytes": 8418,
+      "source_sha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "repository_path": "archive/sites-mark/components/ui/dropdown-menu.tsx",
+      "repository_sha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/empty.tsx",
+      "status": "copied",
+      "bytes": 2396,
+      "source_sha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "repository_path": "archive/sites-mark/components/ui/empty.tsx",
+      "repository_sha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/field.tsx",
+      "status": "copied",
+      "bytes": 6159,
+      "source_sha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "repository_path": "archive/sites-mark/components/ui/field.tsx",
+      "repository_sha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/form.tsx",
+      "status": "copied",
+      "bytes": 3757,
+      "source_sha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "repository_path": "archive/sites-mark/components/ui/form.tsx",
+      "repository_sha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/hover-card.tsx",
+      "status": "copied",
+      "bytes": 1526,
+      "source_sha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "repository_path": "archive/sites-mark/components/ui/hover-card.tsx",
+      "repository_sha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/input-group.tsx",
+      "status": "copied",
+      "bytes": 5065,
+      "source_sha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "repository_path": "archive/sites-mark/components/ui/input-group.tsx",
+      "repository_sha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/input-otp.tsx",
+      "status": "copied",
+      "bytes": 2254,
+      "source_sha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "repository_path": "archive/sites-mark/components/ui/input-otp.tsx",
+      "repository_sha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/input.tsx",
+      "status": "copied",
+      "bytes": 962,
+      "source_sha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "repository_path": "archive/sites-mark/components/ui/input.tsx",
+      "repository_sha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/item.tsx",
+      "status": "copied",
+      "bytes": 4486,
+      "source_sha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "repository_path": "archive/sites-mark/components/ui/item.tsx",
+      "repository_sha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/kbd.tsx",
+      "status": "copied",
+      "bytes": 862,
+      "source_sha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "repository_path": "archive/sites-mark/components/ui/kbd.tsx",
+      "repository_sha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/label.tsx",
+      "status": "copied",
+      "bytes": 606,
+      "source_sha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "repository_path": "archive/sites-mark/components/ui/label.tsx",
+      "repository_sha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/marker.tsx",
+      "status": "copied",
+      "bytes": 1864,
+      "source_sha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "repository_path": "archive/sites-mark/components/ui/marker.tsx",
+      "repository_sha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/menubar.tsx",
+      "status": "copied",
+      "bytes": 8389,
+      "source_sha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "repository_path": "archive/sites-mark/components/ui/menubar.tsx",
+      "repository_sha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/message-scroller.tsx",
+      "status": "copied",
+      "bytes": 3992,
+      "source_sha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "repository_path": "archive/sites-mark/components/ui/message-scroller.tsx",
+      "repository_sha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/message.tsx",
+      "status": "copied",
+      "bytes": 2232,
+      "source_sha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "repository_path": "archive/sites-mark/components/ui/message.tsx",
+      "repository_sha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/native-select.tsx",
+      "status": "copied",
+      "bytes": 1995,
+      "source_sha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "repository_path": "archive/sites-mark/components/ui/native-select.tsx",
+      "repository_sha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/navigation-menu.tsx",
+      "status": "copied",
+      "bytes": 6658,
+      "source_sha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "repository_path": "archive/sites-mark/components/ui/navigation-menu.tsx",
+      "repository_sha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/pagination.tsx",
+      "status": "copied",
+      "bytes": 2717,
+      "source_sha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "repository_path": "archive/sites-mark/components/ui/pagination.tsx",
+      "repository_sha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/popover.tsx",
+      "status": "copied",
+      "bytes": 2357,
+      "source_sha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "repository_path": "archive/sites-mark/components/ui/popover.tsx",
+      "repository_sha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/progress.tsx",
+      "status": "copied",
+      "bytes": 755,
+      "source_sha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "repository_path": "archive/sites-mark/components/ui/progress.tsx",
+      "repository_sha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/radio-group.tsx",
+      "status": "copied",
+      "bytes": 1460,
+      "source_sha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "repository_path": "archive/sites-mark/components/ui/radio-group.tsx",
+      "repository_sha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/resizable.tsx",
+      "status": "copied",
+      "bytes": 1815,
+      "source_sha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "repository_path": "archive/sites-mark/components/ui/resizable.tsx",
+      "repository_sha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/scroll-area.tsx",
+      "status": "copied",
+      "bytes": 1639,
+      "source_sha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "repository_path": "archive/sites-mark/components/ui/scroll-area.tsx",
+      "repository_sha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/select.tsx",
+      "status": "copied",
+      "bytes": 6353,
+      "source_sha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "repository_path": "archive/sites-mark/components/ui/select.tsx",
+      "repository_sha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/separator.tsx",
+      "status": "copied",
+      "bytes": 694,
+      "source_sha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "repository_path": "archive/sites-mark/components/ui/separator.tsx",
+      "repository_sha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/sheet.tsx",
+      "status": "copied",
+      "bytes": 4188,
+      "source_sha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "repository_path": "archive/sites-mark/components/ui/sheet.tsx",
+      "repository_sha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/sidebar.tsx",
+      "status": "copied",
+      "bytes": 21526,
+      "source_sha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "repository_path": "archive/sites-mark/components/ui/sidebar.tsx",
+      "repository_sha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/skeleton.tsx",
+      "status": "copied",
+      "bytes": 276,
+      "source_sha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "repository_path": "archive/sites-mark/components/ui/skeleton.tsx",
+      "repository_sha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/slider.tsx",
+      "status": "copied",
+      "bytes": 1991,
+      "source_sha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "repository_path": "archive/sites-mark/components/ui/slider.tsx",
+      "repository_sha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/sonner.tsx",
+      "status": "copied",
+      "bytes": 1034,
+      "source_sha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "repository_path": "archive/sites-mark/components/ui/sonner.tsx",
+      "repository_sha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/spinner.tsx",
+      "status": "copied",
+      "bytes": 331,
+      "source_sha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "repository_path": "archive/sites-mark/components/ui/spinner.tsx",
+      "repository_sha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/switch.tsx",
+      "status": "copied",
+      "bytes": 1408,
+      "source_sha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "repository_path": "archive/sites-mark/components/ui/switch.tsx",
+      "repository_sha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/table.tsx",
+      "status": "copied",
+      "bytes": 2478,
+      "source_sha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "repository_path": "archive/sites-mark/components/ui/table.tsx",
+      "repository_sha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/tabs.tsx",
+      "status": "copied",
+      "bytes": 3782,
+      "source_sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "repository_path": "archive/sites-mark/components/ui/tabs.tsx",
+      "repository_sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/textarea.tsx",
+      "status": "copied",
+      "bytes": 759,
+      "source_sha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "repository_path": "archive/sites-mark/components/ui/textarea.tsx",
+      "repository_sha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/toggle-group.tsx",
+      "status": "copied",
+      "bytes": 2308,
+      "source_sha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "repository_path": "archive/sites-mark/components/ui/toggle-group.tsx",
+      "repository_sha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/toggle.tsx",
+      "status": "copied",
+      "bytes": 1565,
+      "source_sha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "repository_path": "archive/sites-mark/components/ui/toggle.tsx",
+      "repository_sha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/components/ui/tooltip.tsx",
+      "status": "copied",
+      "bytes": 1830,
+      "source_sha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "repository_path": "archive/sites-mark/components/ui/tooltip.tsx",
+      "repository_sha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/db/index.ts",
+      "status": "copied",
+      "bytes": 423,
+      "source_sha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "repository_path": "archive/sites-mark/db/index.ts",
+      "repository_sha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/db/schema.ts",
+      "status": "copied",
+      "bytes": 171,
+      "source_sha256": "06c7beb0ea5fad4941667d8e2ab8191a2bdf77c916f9d98973b47d842e6b9ece",
+      "repository_path": "archive/sites-mark/db/schema.ts",
+      "repository_sha256": "06c7beb0ea5fad4941667d8e2ab8191a2bdf77c916f9d98973b47d842e6b9ece",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/drizzle.config.ts",
+      "status": "copied",
+      "bytes": 148,
+      "source_sha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "repository_path": "archive/sites-mark/drizzle.config.ts",
+      "repository_sha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/drizzle/0000_smooth_warhawk.sql",
+      "status": "copied",
+      "bytes": 83,
+      "source_sha256": "e37891f583ad0a6b091553b611fc0003c048d453b312732bdec29e885e81e29f",
+      "repository_path": "archive/sites-mark/drizzle/0000_smooth_warhawk.sql",
+      "repository_sha256": "e37891f583ad0a6b091553b611fc0003c048d453b312732bdec29e885e81e29f",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/drizzle/meta/0000_snapshot.json",
+      "status": "copied",
+      "bytes": 858,
+      "source_sha256": "2ea5558efcc5e17c0c003b2e2f4de5799a6161634e72473a11b3a425bf60ad9d",
+      "repository_path": "archive/sites-mark/drizzle/meta/0000_snapshot.json",
+      "repository_sha256": "2ea5558efcc5e17c0c003b2e2f4de5799a6161634e72473a11b3a425bf60ad9d",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/drizzle/meta/_journal.json",
+      "status": "copied",
+      "bytes": 204,
+      "source_sha256": "8636e3c86fb0c8666adf8320b88876da3899aca871cfef92f7fd0abc67488a6d",
+      "repository_path": "archive/sites-mark/drizzle/meta/_journal.json",
+      "repository_sha256": "8636e3c86fb0c8666adf8320b88876da3899aca871cfef92f7fd0abc67488a6d",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/eslint.config.mjs",
+      "status": "copied",
+      "bytes": 791,
+      "source_sha256": "eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
+      "repository_path": "archive/sites-mark/eslint.config.mjs",
+      "repository_sha256": "eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/examples/d1/app/api/notes/route.ts",
+      "status": "copied",
+      "bytes": 1700,
+      "source_sha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "repository_path": "archive/sites-mark/examples/d1/app/api/notes/route.ts",
+      "repository_sha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/examples/d1/db/schema.ts",
+      "status": "copied",
+      "bytes": 370,
+      "source_sha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "repository_path": "archive/sites-mark/examples/d1/db/schema.ts",
+      "repository_sha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/hooks/use-mobile.ts",
+      "status": "copied",
+      "bytes": 565,
+      "source_sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "repository_path": "archive/sites-mark/hooks/use-mobile.ts",
+      "repository_sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/connector-context.ts",
+      "status": "copied",
+      "bytes": 612,
+      "source_sha256": "bbddff68689cb0f6926fecd4b8b96f12f2054277c296e97b0df07d4ad5ece24e",
+      "repository_path": "archive/sites-mark/lib/connector-context.ts",
+      "repository_sha256": "bbddff68689cb0f6926fecd4b8b96f12f2054277c296e97b0df07d4ad5ece24e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/connector-contract.mts",
+      "status": "copied",
+      "bytes": 5362,
+      "source_sha256": "e1a7b24a8793af34b595690d9b1300c897c7321c14f215cedf58ad95799d7c3e",
+      "repository_path": "archive/sites-mark/lib/connector-contract.mts",
+      "repository_sha256": "e1a7b24a8793af34b595690d9b1300c897c7321c14f215cedf58ad95799d7c3e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/connector-errors.mts",
+      "status": "copied",
+      "bytes": 2717,
+      "source_sha256": "a22edf13d6873ae832c4a2a0d579fc666c73ec996ef0722d39172649d38f0871",
+      "repository_path": "archive/sites-mark/lib/connector-errors.mts",
+      "repository_sha256": "a22edf13d6873ae832c4a2a0d579fc666c73ec996ef0722d39172649d38f0871",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/connector-preview.d.ts",
+      "status": "copied",
+      "bytes": 433,
+      "source_sha256": "abd69a94f7f61f1359063bb557574faae35e8ff5a028cc4c04b9ee248ef52642",
+      "repository_path": "archive/sites-mark/lib/connector-preview.d.ts",
+      "repository_sha256": "abd69a94f7f61f1359063bb557574faae35e8ff5a028cc4c04b9ee248ef52642",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/connectors.ts",
+      "status": "copied",
+      "bytes": 416,
+      "source_sha256": "1c93d747e384c8e17e3e3dd5361b24412babf5eba2a11d2ae7a75f4e0924112c",
+      "repository_path": "archive/sites-mark/lib/connectors.ts",
+      "repository_sha256": "1c93d747e384c8e17e3e3dd5361b24412babf5eba2a11d2ae7a75f4e0924112c",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/life-data.ts",
+      "status": "copied",
+      "bytes": 3168,
+      "source_sha256": "1e81f82a105ae28aa152578813bad1ff27a20339a68582501bc40af7316e938a",
+      "repository_path": "archive/sites-mark/lib/life-data.ts",
+      "repository_sha256": "1e81f82a105ae28aa152578813bad1ff27a20339a68582501bc40af7316e938a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/life-store.ts",
+      "status": "copied",
+      "bytes": 1986,
+      "source_sha256": "48c1e805f19cb5ccb00391c0e796e40f42e5b1c880bb405712825d74fe33f074",
+      "repository_path": "archive/sites-mark/lib/life-store.ts",
+      "repository_sha256": "48c1e805f19cb5ccb00391c0e796e40f42e5b1c880bb405712825d74fe33f074",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/lib/utils.ts",
+      "status": "copied",
+      "bytes": 177,
+      "source_sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "repository_path": "archive/sites-mark/lib/utils.ts",
+      "repository_sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/next.config.ts",
+      "status": "copied",
+      "bytes": 133,
+      "source_sha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "repository_path": "archive/sites-mark/next.config.ts",
+      "repository_sha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/package-lock.json",
+      "status": "copied",
+      "bytes": 504152,
+      "source_sha256": "eedaeab6870c0f70f9db869fcaa24abae9b0f945cbc9acb8a43b6e7ed6bcbfca",
+      "repository_path": "archive/sites-mark/package-lock.json",
+      "repository_sha256": "eedaeab6870c0f70f9db869fcaa24abae9b0f945cbc9acb8a43b6e7ed6bcbfca",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/package.json",
+      "status": "copied",
+      "bytes": 2102,
+      "source_sha256": "eb7b53ec5bdce1db5a8576b2ffc3b63ddd8c5fdee0f97dcb341674abbf69843a",
+      "repository_path": "archive/sites-mark/package.json",
+      "repository_sha256": "eb7b53ec5bdce1db5a8576b2ffc3b63ddd8c5fdee0f97dcb341674abbf69843a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/postcss.config.mjs",
+      "status": "copied",
+      "bytes": 94,
+      "source_sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "repository_path": "archive/sites-mark/postcss.config.mjs",
+      "repository_sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/public/favicon.svg",
+      "status": "copied",
+      "bytes": 712,
+      "source_sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "repository_path": "archive/sites-mark/public/favicon.svg",
+      "repository_sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/build-verified.sh",
+      "status": "copied",
+      "bytes": 661,
+      "source_sha256": "2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
+      "repository_path": "archive/sites-mark/scripts/build-verified.sh",
+      "repository_sha256": "2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/connector-preview/connector-preview-session.mjs",
+      "status": "copied",
+      "bytes": 6855,
+      "source_sha256": "57224ad185a25115a14fccc68d3217e55b199260c3dd98a2c807beffec1a0a9b",
+      "repository_path": "archive/sites-mark/scripts/connector-preview/connector-preview-session.mjs",
+      "repository_sha256": "57224ad185a25115a14fccc68d3217e55b199260c3dd98a2c807beffec1a0a9b",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/connector-preview/host-binding.mjs",
+      "status": "copied",
+      "bytes": 7793,
+      "source_sha256": "9e44ab6864133a5c82f834a5904ebb7d6104cb783c24efba3c0fe1a161182cea",
+      "repository_path": "archive/sites-mark/scripts/connector-preview/host-binding.mjs",
+      "repository_sha256": "9e44ab6864133a5c82f834a5904ebb7d6104cb783c24efba3c0fe1a161182cea",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/connector-preview/protocol.mjs",
+      "status": "copied",
+      "bytes": 1781,
+      "source_sha256": "111e062ebf08d3f180130f5bc3dcb3c1414c1d7be3c032c9d675a61c0c7513a8",
+      "repository_path": "archive/sites-mark/scripts/connector-preview/protocol.mjs",
+      "repository_sha256": "111e062ebf08d3f180130f5bc3dcb3c1414c1d7be3c032c9d675a61c0c7513a8",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/connector-preview/worker.mjs",
+      "status": "copied",
+      "bytes": 618,
+      "source_sha256": "bd9c98fc68f29d975fe10508dfc9029bb681dc5789a62861d5c938bdea2064bb",
+      "repository_path": "archive/sites-mark/scripts/connector-preview/worker.mjs",
+      "repository_sha256": "bd9c98fc68f29d975fe10508dfc9029bb681dc5789a62861d5c938bdea2064bb",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/execution-profile.mjs",
+      "status": "copied",
+      "bytes": 624,
+      "source_sha256": "2e71116f4d2b70cff8bb70436f8dd5c709ec7ff62893424530f404e0193d3630",
+      "repository_path": "archive/sites-mark/scripts/execution-profile.mjs",
+      "repository_sha256": "2e71116f4d2b70cff8bb70436f8dd5c709ec7ff62893424530f404e0193d3630",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/install-ci.mjs",
+      "status": "copied",
+      "bytes": 1685,
+      "source_sha256": "4a5a92d60a08d0ba54effd8373da2da06284312c55b767287c68a0bec7200da7",
+      "repository_path": "archive/sites-mark/scripts/install-ci.mjs",
+      "repository_sha256": "4a5a92d60a08d0ba54effd8373da2da06284312c55b767287c68a0bec7200da7",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/install-ci.sh",
+      "status": "copied",
+      "bytes": 6783,
+      "source_sha256": "10d8764a61be50351dc3496e13588270de7956f0aa5f1189c49cabb2d89fe5c0",
+      "repository_path": "archive/sites-mark/scripts/install-ci.sh",
+      "repository_sha256": "10d8764a61be50351dc3496e13588270de7956f0aa5f1189c49cabb2d89fe5c0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/install-pnpm.sh",
+      "status": "copied",
+      "bytes": 9015,
+      "source_sha256": "a684c02c2b493dfbf262a66252a5cd36f81ca995a4024761728662ae63aa40c0",
+      "repository_path": "archive/sites-mark/scripts/install-pnpm.sh",
+      "repository_sha256": "a684c02c2b493dfbf262a66252a5cd36f81ca995a4024761728662ae63aa40c0",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/npm-install.mjs",
+      "status": "copied",
+      "bytes": 7025,
+      "source_sha256": "9715c6a32d1d4a0289ef6376a0e819c3b6a6416b8a9877733d9fb4339ce626b6",
+      "repository_path": "archive/sites-mark/scripts/npm-install.mjs",
+      "repository_sha256": "9715c6a32d1d4a0289ef6376a0e819c3b6a6416b8a9877733d9fb4339ce626b6",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/pnpm-install.mjs",
+      "status": "copied",
+      "bytes": 10633,
+      "source_sha256": "a83164e344c1947053def83b546be8115deaa827314bbaead7afe6b6451c5cdf",
+      "repository_path": "archive/sites-mark/scripts/pnpm-install.mjs",
+      "repository_sha256": "a83164e344c1947053def83b546be8115deaa827314bbaead7afe6b6451c5cdf",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/run-framework.mjs",
+      "status": "copied",
+      "bytes": 993,
+      "source_sha256": "9bf9f41a29314cabe0238b8e9c540ec3f7b5a6adafc7c8fb6c3940722d061dca",
+      "repository_path": "archive/sites-mark/scripts/run-framework.mjs",
+      "repository_sha256": "9bf9f41a29314cabe0238b8e9c540ec3f7b5a6adafc7c8fb6c3940722d061dca",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/sites-env.mjs",
+      "status": "copied",
+      "bytes": 522,
+      "source_sha256": "21d7bde6acb9f716287e652c1b0e43ae4803d79be367ca2192fcba14740b5338",
+      "repository_path": "archive/sites-mark/scripts/sites-env.mjs",
+      "repository_sha256": "21d7bde6acb9f716287e652c1b0e43ae4803d79be367ca2192fcba14740b5338",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/sites-env.sh",
+      "status": "copied",
+      "bytes": 1600,
+      "source_sha256": "d18af7b222db748c9de257d5955b9d7f77ec350dab6321f114f0bc44c20388ac",
+      "repository_path": "archive/sites-mark/scripts/sites-env.sh",
+      "repository_sha256": "d18af7b222db748c9de257d5955b9d7f77ec350dab6321f114f0bc44c20388ac",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/test-life-os.cjs",
+      "status": "copied",
+      "bytes": 2890,
+      "source_sha256": "f399b6fc9adc0adc2b80e94b4787979e2f6caa0665f65f5cc67a0f421a945ce6",
+      "repository_path": "archive/sites-mark/scripts/test-life-os.cjs",
+      "repository_sha256": "f399b6fc9adc0adc2b80e94b4787979e2f6caa0665f65f5cc67a0f421a945ce6",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/tool-environment.mjs",
+      "status": "copied",
+      "bytes": 791,
+      "source_sha256": "6da99286e0eb7905595ca851e68983bedf94a0f93814819d61f2b1f3a0342ba2",
+      "repository_path": "archive/sites-mark/scripts/tool-environment.mjs",
+      "repository_sha256": "6da99286e0eb7905595ca851e68983bedf94a0f93814819d61f2b1f3a0342ba2",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/vite/connector-preview-plugin.mjs",
+      "status": "copied",
+      "bytes": 7211,
+      "source_sha256": "a6a9fe2086e302f94a3f91e3c1a68a45bb3aa07d4a79faf01b14732191eb4e80",
+      "repository_path": "archive/sites-mark/scripts/vite/connector-preview-plugin.mjs",
+      "repository_sha256": "a6a9fe2086e302f94a3f91e3c1a68a45bb3aa07d4a79faf01b14732191eb4e80",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/vite/sites-vite-plugin.LICENSE",
+      "status": "copied",
+      "bytes": 1063,
+      "source_sha256": "7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+      "repository_path": "archive/sites-mark/scripts/vite/sites-vite-plugin.LICENSE",
+      "repository_sha256": "7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/scripts/vite/sites-vite-plugin.ts",
+      "status": "copied",
+      "bytes": 7185,
+      "source_sha256": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+      "repository_path": "archive/sites-mark/scripts/vite/sites-vite-plugin.ts",
+      "repository_sha256": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/tsconfig.json",
+      "status": "copied",
+      "bytes": 893,
+      "source_sha256": "a4c1cc83b63ef9d39641d3babaefffa063dccbbc93338e18017b5013d713163e",
+      "repository_path": "archive/sites-mark/tsconfig.json",
+      "repository_sha256": "a4c1cc83b63ef9d39641d3babaefffa063dccbbc93338e18017b5013d713163e",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "status": "copied",
+      "bytes": 1063,
+      "source_sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "repository_path": "archive/sites-mark/vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "repository_sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/vendor/shadcn-tailwind-4.13.0.css",
+      "status": "copied",
+      "bytes": 16041,
+      "source_sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "repository_path": "archive/sites-mark/vendor/shadcn-tailwind-4.13.0.css",
+      "repository_sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/vite.config.ts",
+      "status": "copied",
+      "bytes": 2673,
+      "source_sha256": "22ff558b1636d251e076f74c1697c7166079861667af10922d6bc505cb8f8290",
+      "repository_path": "archive/sites-mark/vite.config.ts",
+      "repository_sha256": "22ff558b1636d251e076f74c1697c7166079861667af10922d6bc505cb8f8290",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-mark/.sites-checkout/worker/index.ts",
+      "status": "copied",
+      "bytes": 1303,
+      "source_sha256": "a0a10229cdda6f5fdb32234e3539007412233bb4938a671866c9295a44a3bdb6",
+      "repository_path": "archive/sites-mark/worker/index.ts",
+      "repository_sha256": "a0a10229cdda6f5fdb32234e3539007412233bb4938a671866c9295a44a3bdb6",
+      "source_site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "source_commit": "681804f60cf7ab040abc344ddb7a99202eba4fb8"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/.openai/hosting.json",
+      "status": "excluded",
+      "reason": "Sites hosting identity; repository provenance recorded separately without credentials",
+      "source_sha256": "0b2410e8f3c0a7ca33c7f58a6127f44dd16e6a79b04be9b124115f4fa25ad9d0"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/dist/concepts.html",
+      "status": "deduplicated",
+      "bytes": 131102,
+      "source_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "repository_path": "design/prototypes/screen-review/concepts.html",
+      "repository_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "source_site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "source_commit": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/dist/index.html",
+      "status": "deduplicated",
+      "bytes": 131102,
+      "source_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "repository_path": "design/prototypes/screen-review/index.html",
+      "repository_sha256": "ba3c02f7814e30b0b593e8a5548d72cad1e67cc35ca81841564425ba004fcf2a",
+      "source_site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "source_commit": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/dist/prototype.html",
+      "status": "deduplicated",
+      "bytes": 619,
+      "source_sha256": "aad436300fc16f7092f57c12e20694e9157aaa698a2381f43db50e3f5c41acd8",
+      "repository_path": "design/prototypes/screen-review/prototype.html",
+      "repository_sha256": "aad436300fc16f7092f57c12e20694e9157aaa698a2381f43db50e3f5c41acd8",
+      "source_site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "source_commit": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/dist/workspace.css",
+      "status": "deduplicated",
+      "bytes": 10274,
+      "source_sha256": "2a18e1e3ebaacb5ead0953ac72dcb67c83b571bdaa92f396fd7a1f58b4e344bc",
+      "repository_path": "design/prototypes/screen-review/workspace.css",
+      "repository_sha256": "2a18e1e3ebaacb5ead0953ac72dcb67c83b571bdaa92f396fd7a1f58b4e344bc",
+      "source_site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "source_commit": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218"
+    },
+    {
+      "source": "/private/tmp/lifeos-consolidation-20261125/cloud-screen/.sites-checkout/dist/workspace.js",
+      "status": "deduplicated",
+      "bytes": 30108,
+      "source_sha256": "ba70dcd73e460d65e94879c37c668bfb853f5a5405fe10315084999c2e022220",
+      "repository_path": "design/prototypes/screen-review/workspace.js",
+      "repository_sha256": "ba70dcd73e460d65e94879c37c668bfb853f5a5405fe10315084999c2e022220",
+      "source_site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "source_commit": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218"
+    }
+  ],
+  "remote_source_snapshots": [
+    {
+      "site_project_id": "appgprj_6af28569c6748191958f80374159b6d6",
+      "commit_sha": "681804f60cf7ab040abc344ddb7a99202eba4fb8",
+      "retrieved_on": "2026-11-25",
+      "mode": "source-only; no deployment or data export"
+    },
+    {
+      "site_project_id": "appgprj_6af334f0bad48191a929aaf6a11918d2",
+      "commit_sha": "bae9f13c9370b0f66c24bb0609cadd4f9ce68218",
+      "retrieved_on": "2026-11-25",
+      "mode": "source-only; no deployment or data export"
+    }
+  ]
+}

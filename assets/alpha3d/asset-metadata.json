@@ -1,0 +1,36 @@
+{
+  "format": "glTF 2.0 binary GLB",
+  "asset": "alpha-avatar.glb",
+  "bytes": 319000,
+  "sha256": "0299bcf9062134387dc1f9ba95f0bfb3d129e9fab480afdee31180b08ba4ed04",
+  "units": "metres",
+  "upAxis": "+Y",
+  "faceAxis": "+Z",
+  "origin": "base of bust, y=0",
+  "bounds": {
+    "min": [
+      -0.40099999999999997,
+      0,
+      -0.167
+    ],
+    "max": [
+      0.40099999999999997,
+      1.3617367194650167,
+      0.179
+    ]
+  },
+  "triangles": 2572,
+  "vertices": 7716,
+  "meshes": 99,
+  "materials": 23,
+  "externalResources": 0,
+  "animations": 0,
+  "skin": false,
+  "reference": "Crew/assets/alpha-avatar-retro-3d-v3.png",
+  "limitations": [
+    "Original stylized geometric interpretation, not a scan or exact likeness reconstruction.",
+    "Bust only: head, shoulders and torso to waist; no hands or legs.",
+    "No rig, phonemes, facial animation or live runtime linkage."
+  ],
+  "build": "python3 Projects/ALPHA/avatar3d/build_avatar.py"
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-25",
+  "runtime": {
+    "python": "3.12.6",
+    "node": "26.12.1",
+    "codex_cli_detected": "0.171.0-alpha.13.2"
+  },
+  "tests": {
+    "python": {
+      "passed": 97,
+      "failed": 0
+    },
+    "node_including_asset_viewer": {
+      "passed": 65,
+      "failed": 0
+    },
+    "isolated_source_copy": {
+      "python_passed": 97,
+      "node_passed": 65
+    },
+    "fresh_locked_environment": {
+      "installation": "passed",
+      "pip_check": "passed",
+      "python_passed": 97
+    }
+  },
+  "launcher_smoke": {
+    "health": "workspace-v1 / legacy schema 5",
+    "anonymous_state": 401,
+    "login": "passed",
+    "project_task_ritual": "passed",
+    "idempotent_replay": "passed",
+    "mark": "passed",
+    "backup": "passed",
+    "export": "passed",
+    "existing_instance": "passed",
+    "restart_persistence": "passed",
+    "tables": [
+      "items",
+      "logs",
+      "schema_meta",
+      "settings",
+      "ws_alpha_codex_link",
+      "ws_alpha_messages",
+      "ws_alpha_runs",
+      "ws_history",
+      "ws_identity",
+      "ws_inbox",
+      "ws_meta",
+      "ws_occurrences",
+      "ws_projects",
+      "ws_receipts",
+      "ws_reviews",
+      "ws_sessions",
+      "ws_tasks"
+    ],
+    "foreign_keys": {
+      "items": [],
+      "logs": [
+        {
+          "from": "item_id",
+          "to_table": "items",
+          "to_column": "id"
+        }
+      ],
+      "schema_meta": [],
+      "settings": [],
+      "ws_alpha_codex_link": [],
+      "ws_alpha_messages": [],
+      "ws_alpha_runs": [],
+      "ws_history": [],
+      "ws_identity": [
+        {
+          "from": "legacy_id",
+          "to_table": "items",
+          "to_column": "id"
+        }
+      ],
+      "ws_inbox": [
+        {
+          "from": "project",
+          "to_table": "ws_projects",
+          "to_column": "id"
+        }
+      ],
+      "ws_meta": [],
+      "ws_occurrences": [],
+      "ws_projects": [],
+      "ws_receipts": [],
+      "ws_reviews": [],
+      "ws_sessions": [],
+      "ws_tasks": [
+        {
+          "from": "project_id",
+          "to_table": "ws_projects",
+          "to_column": "id"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "parser": "mermaid 12.3.0",
+    "results": [
+      {
+        "path": "docs/SERVER_ARCHITECTURE.md",
+        "index": 1,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/SERVER_ARCHITECTURE.md",
+        "index": 2,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/SERVER_ARCHITECTURE.md",
+        "index": 3,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/SERVER_ARCHITECTURE.md",
+        "index": 4,
+        "type": "er",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/WORKSPACE_V1.md",
+        "index": 1,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      }
+    ]
+  },
+  "prepublication_checks": {
+    "files": 376,
+    "forbidden_paths": [],
+    "high_confidence_secret_hits": [],
+    "source_hash_errors": [],
+    "unexpected_baseline_changes": [],
+    "json_errors": [],
+    "navigation_link_errors": []
+  },
+  "documentation_anchor_errors": [],
+  "archived_sites_test": "PASS: MCP discovery, six operations, invalid input, stale revision and unrelated-record preservation; locked TypeScript/Zod in temporary test-only directory",
+  "not_checked": [
+    "New visual browser QA",
+    "Physical iOS or second Mac",
+    "LAN/HTTPS",
+    "Voice playback/dictation",
+    "A new actual model request",
+    "Restore of personal database",
+    "Full builds of all historical experiments"
+  ]
+}

@@ -1,0 +1,219 @@
+<div id="los-screen-lab">
+<style>
+#los-screen-lab { color-scheme:light dark; }
+#los-screen-lab .stage { min-height:1040px; }
+#los-screen-lab .app { --paper:light-dark(#f6f7f3,#202521); --panel:light-dark(#fff,#2b322c); --ink:light-dark(#25372b,#edf2e9); --quiet:light-dark(#647164,#b0bdae); --line:light-dark(#dce3d7,#465045); --green:light-dark(#365e40,#b0d8ab); --ongreen:light-dark(#fff,#22341f); --tint:light-dark(#e7efdf,#354633); --warm:light-dark(#f1eade,#443e30); --round:17px; --gap:24px; color:var(--ink); background:var(--paper); font:14px/1.5 system-ui,sans-serif; border:1px solid var(--line); border-radius:20px; min-height:1000px; overflow:hidden; }
+#los-screen-lab .app * { box-sizing:border-box; }
+#los-screen-lab .app [hidden] { display:none !important; }
+#los-screen-lab .app button,#los-screen-lab .app input,#los-screen-lab .app select,#los-screen-lab .app textarea { font:inherit; }
+#los-screen-lab .app button { cursor:pointer; }
+#los-screen-lab .app button:disabled { opacity:.4; cursor:default; }
+#los-screen-lab .chrome { display:flex; gap:25px; align-items:center; flex-wrap:wrap; padding:20px 28px; border-bottom:1px solid var(--line); background:var(--panel); }
+#los-screen-lab .wordmark { font-size:21px; font-weight:650; letter-spacing:-.7px; margin-right:7px; }
+#los-screen-lab .navigation { display:flex; gap:5px; flex-wrap:wrap; }
+#los-screen-lab .navbutton { display:flex; gap:7px; align-items:center; border:0; padding:10px 12px; min-height:44px; border-radius:8px; background:none; color:var(--quiet); }
+#los-screen-lab .navbutton[aria-current] { background:var(--tint); color:var(--green); }
+#los-screen-lab .navbutton svg { width:16px; height:16px; }
+#los-screen-lab .content { padding:30px; }
+#los-screen-lab h1 { font-size:30px; font-weight:550; letter-spacing:-.8px; line-height:1.2; margin:7px 0 10px; }
+#los-screen-lab h2 { font-size:18px; font-weight:550; margin:0 0 10px; line-height:1.3; }
+#los-screen-lab h3 { font-size:15px; font-weight:550; margin:0 0 5px; }
+#los-screen-lab p { margin:0; }
+#los-screen-lab .muted { color:var(--quiet); }
+#los-screen-lab .small { font-size:12px; }
+#los-screen-lab .eyebrow { text-transform:uppercase; letter-spacing:.1em; font-size:11px; color:var(--quiet); }
+#los-screen-lab .head { margin-bottom:23px; }
+#los-screen-lab .head p:last-child { max-width:62ch; }
+#los-screen-lab .context { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:12px 16px; border-left:3px solid var(--green); background:var(--tint); border-radius:0 9px 9px 0; margin:0 0 24px; font-size:12px; }
+#los-screen-lab .context strong { font-weight:550; }
+#los-screen-lab .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+#los-screen-lab .between { display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+#los-screen-lab .stack { display:grid; gap:15px; align-content:start; min-width:0; }
+#los-screen-lab .twocol { display:grid; grid-template-columns:minmax(200px,.8fr) minmax(0,1.4fr); gap:var(--gap); align-items:start; }
+#los-screen-lab .equal { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+#los-screen-lab .surface { background:var(--panel); border:1px solid var(--line); border-radius:var(--round); padding:21px; min-width:0; }
+#los-screen-lab .soft { background:var(--tint); border-color:transparent; }
+#los-screen-lab .button { min-height:42px; border:1px solid var(--line); border-radius:9px; background:var(--panel); color:var(--ink); padding:9px 13px; display:inline-flex; align-items:center; justify-content:center; gap:6px; }
+#los-screen-lab .button.primary { color:var(--ongreen); background:var(--green); border-color:var(--green); }
+#los-screen-lab .button.ghost { border-color:transparent; background:transparent; color:var(--quiet); }
+#los-screen-lab .button.active { background:var(--tint); color:var(--green); border-color:var(--green); }
+#los-screen-lab .button svg { width:15px; height:15px; }
+#los-screen-lab .iconbutton { width:38px; min-height:38px; padding:0; flex-shrink:0; }
+#los-screen-lab input[type=text],#los-screen-lab select,#los-screen-lab textarea { width:100%; min-width:0; max-width:100%; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px 11px; }
+#los-screen-lab textarea { resize:vertical; min-height:100px; }
+#los-screen-lab input[type=checkbox] { accent-color:var(--green); width:18px; height:18px; flex-shrink:0; margin:3px 0 0; }
+#los-screen-lab .field { display:grid; gap:6px; margin-top:13px; }
+#los-screen-lab .field>span { font-size:12px; color:var(--quiet); }
+#los-screen-lab .tag { display:inline-block; background:var(--tint); color:var(--green); border-radius:6px; padding:3px 7px; font-size:11px; }
+#los-screen-lab .spaced { margin-top:20px; }
+#los-screen-lab .divider { border-top:1px solid var(--line); padding-top:18px; margin-top:18px; }
+#los-screen-lab .message { color:var(--green); min-height:26px; margin-top:12px; font-size:12px; }
+#los-screen-lab .selectrow { display:block; width:100%; text-align:left; background:transparent; color:var(--ink); border:1px solid transparent; border-radius:10px; padding:15px; }
+#los-screen-lab .selectrow[aria-pressed=true] { background:var(--tint); border-color:var(--line); }
+#los-screen-lab .selectrow .muted { display:block; margin-top:5px; }
+#los-screen-lab .taskrow { display:flex; align-items:start; gap:10px; padding:13px 0; border-bottom:1px solid var(--line); }
+#los-screen-lab .taskrow .grow { flex:1; min-width:0; }
+#los-screen-lab .taskrow.done .tasktitle { text-decoration:line-through; color:var(--quiet); }
+#los-screen-lab .taskrow .button { font-size:12px; }
+#los-screen-lab .goal { font-size:23px; line-height:1.3; margin:7px 0 15px; letter-spacing:-.4px; }
+#los-screen-lab .material { display:flex; gap:8px; align-items:center; padding:8px 0; color:var(--quiet); font-size:12px; overflow-wrap:anywhere; }
+#los-screen-lab .material svg { width:15px; height:15px; flex-shrink:0; }
+#los-screen-lab .board { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; align-items:start; }
+#los-screen-lab .lane { min-width:0; padding:14px; background:var(--tint); border-radius:12px; min-height:260px; }
+#los-screen-lab .lane .surface { padding:16px; margin-top:12px; }
+#los-screen-lab .lane .button { width:100%; margin-top:12px; }
+#los-screen-lab .lane .small { margin-top:8px; }
+#los-screen-lab .milestone { padding:10px 0 16px 16px; border-left:2px solid var(--line); }
+#los-screen-lab .milestone.current { border-color:var(--green); }
+#los-screen-lab .branch { margin-left:16px; padding-left:18px; border-left:1px solid var(--line); }
+#los-screen-lab .chain { display:grid; gap:0; }
+#los-screen-lab .chainitem { display:flex; align-items:start; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); }
+#los-screen-lab .chainitem .grow { flex:1; min-width:0; }
+#los-screen-lab .ordinal { width:23px; height:23px; border-radius:50%; background:var(--tint); color:var(--green); display:grid; place-items:center; font-size:11px; flex-shrink:0; }
+#los-screen-lab .builder { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+#los-screen-lab .buildergroup { padding:19px; border:1px solid var(--line); border-radius:var(--round); background:var(--panel); min-width:0; }
+#los-screen-lab summary { cursor:pointer; min-height:40px; padding:7px 0; }
+#los-screen-lab .builderstep { border-left:2px solid var(--line); padding:5px 0 14px 15px; margin-top:16px; }
+#los-screen-lab .daybuttons { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; margin-bottom:23px; }
+#los-screen-lab .daybutton { border:1px solid var(--line); background:var(--panel); color:var(--quiet); padding:10px 2px; border-radius:10px; min-height:60px; }
+#los-screen-lab .daybutton[aria-pressed=true] { background:var(--tint); color:var(--green); border-color:var(--green); }
+#los-screen-lab .daybutton span { display:block; font-size:11px; }
+#los-screen-lab .weekday { border:1px solid var(--line); background:var(--panel); color:var(--quiet); border-radius:7px; min-height:36px; flex:1; padding:4px; min-width:26px; font-size:12px; }
+#los-screen-lab .weekday[aria-pressed=true] { color:var(--green); background:var(--tint); border-color:var(--green); }
+#los-screen-lab .daychecks { display:flex; gap:4px; }
+#los-screen-lab .preview { background:var(--tint); border-radius:12px; padding:18px; margin-top:20px; }
+#los-screen-lab .capture { display:flex; gap:8px; margin-bottom:22px; }
+#los-screen-lab .capture input { flex:1; }
+#los-screen-lab .triagecard { padding:30px; background:var(--panel); border:1px solid var(--line); border-radius:var(--round); min-height:230px; }
+#los-screen-lab .triagecard .thought { font-size:25px; line-height:1.35; margin:20px 0; letter-spacing:-.5px; overflow-wrap:anywhere; }
+#los-screen-lab .categories { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; }
+#los-screen-lab .categories .surface { padding:16px; }
+#los-screen-lab .noterow { padding:13px 0; border-top:1px solid var(--line); overflow-wrap:anywhere; }
+#los-screen-lab .noterow button { margin-top:9px; }
+#los-screen-lab .evidence { margin:0; padding-left:18px; }
+#los-screen-lab .evidence li { padding:7px 0; }
+#los-screen-lab .fact { padding:14px 0; border-bottom:1px solid var(--line); }
+#los-screen-lab .fact strong { display:block; font-weight:550; }
+#los-screen-lab .wizarddots { display:flex; gap:10px; margin-bottom:22px; }
+#los-screen-lab .wizarddots button { flex:1; padding:9px 3px; background:none; border:0; border-bottom:2px solid var(--line); color:var(--quiet); font-size:12px; min-height:44px; }
+#los-screen-lab .wizarddots button[aria-current] { color:var(--green); border-color:var(--green); }
+#los-screen-lab .writing { min-height:220px; }
+#los-screen-lab .footer { margin-top:25px; padding-top:16px; border-top:1px solid var(--line); font-size:11px; color:var(--quiet); }
+@media(max-width:760px) { #los-screen-lab .twocol { grid-template-columns:minmax(0,1fr); } #los-screen-lab .categories { grid-template-columns:minmax(0,1fr); } #los-screen-lab .stage { min-height:1320px; } #los-screen-lab .app { min-height:1280px; } }
+@media(max-width:540px) { #los-screen-lab .chrome { padding:18px; gap:12px; } #los-screen-lab .wordmark { width:100%; } #los-screen-lab .navigation { display:grid; grid-template-columns:1fr 1fr; width:100%; } #los-screen-lab .navbutton { padding:9px; } #los-screen-lab .content { padding:20px 17px; } #los-screen-lab .board,#los-screen-lab .builder { grid-template-columns:minmax(0,1fr); } #los-screen-lab .lane { min-height:0; } #los-screen-lab .surface { padding:17px; } #los-screen-lab .capture { flex-wrap:wrap; } #los-screen-lab .capture input { flex-basis:100%; } #los-screen-lab .taskrow { flex-wrap:wrap; } #los-screen-lab input,#los-screen-lab select,#los-screen-lab textarea { font-size:16px !important; } #los-screen-lab .triagecard { padding:23px; } #los-screen-lab .daybutton { font-size:12px; } #los-screen-lab .stage { min-height:1500px; } #los-screen-lab .app { min-height:1460px; } }
+@media(pointer:coarse) { #los-screen-lab .button,#los-screen-lab .weekday,#los-screen-lab summary { min-height:44px; } }
+</style>
+<div class="viz-carousel" aria-label="Концепции других экранов Life OS" data-previous-label="Предыдущий концепт" data-next-label="Следующий концепт">
+ <section class="stage" data-variant="Список и детали" aria-label="Список и детали"><div class="app" data-mode="details" aria-label="Список и детали — дизайн экранов"><header class="chrome"><span class="wordmark">life os.</span><nav class="navigation" aria-label="Другие разделы"></nav></header><main class="content"></main></div></section>
+ <section class="stage" data-variant="Рабочая мастерская" aria-label="Рабочая мастерская" hidden><div class="app" data-mode="workshop" aria-label="Рабочая мастерская — дизайн экранов"><header class="chrome"><span class="wordmark">life os.</span><nav class="navigation" aria-label="Другие разделы"></nav></header><main class="content"></main></div></section>
+ <section class="stage" data-variant="Путь и неделя" aria-label="Путь и неделя" hidden><div class="app" data-mode="journey" aria-label="Путь и неделя — дизайн экранов"><header class="chrome"><span class="wordmark">life os.</span><nav class="navigation" aria-label="Другие разделы"></nav></header><main class="content"></main></div></section>
+</div>
+<script>
+(() => {
+ const root=document.getElementById('los-screen-lab');
+ const apps=[...root.querySelectorAll('.app')];
+ const days=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];
+ const sections=[['projects','Проекты','flag'],['routines','Мой ритм','layers'],['inbox','Входящие','inbox'],['review','Обзор','notebook-pen']];
+ const phases=['Утро','После тренировки','Начало работы','Вечер'];
+ let model={page:'projects',focus:'career',project:'career',habit:'water',phase:'Утро',day:1,note:'n1',reviewDay:1,wizard:0,review:{result:'',friction:'',change:''},projects:[
+  {id:'career',title:'Подготовиться к Junior Full Stack',area:'Карьера',status:'active',outcome:'Объяснить архитектуру своего проекта и пройти пробное собеседование',materials:['Obsidian · заметки по FastAPI','Конспект объяснения проекта'],tasks:[{id:'t1',title:'Объяснить один API-запрос от интерфейса до базы',today:false,done:false},{id:'t2',title:'Подготовить ответы на три вопроса об архитектуре',today:false,done:false}]},
+  {id:'lifeos',title:'Собрать свой Life OS',area:'Личные проекты',status:'active',outcome:'Пройти день: от выбора фокуса до вечернего итога',materials:['Выбранный главный экран'],tasks:[{id:'t3',title:'Выбрать организацию других экранов',today:false,done:false}]},
+  {id:'reading',title:'Вернуться к регулярному чтению',area:'Развитие',status:'later',outcome:'Найти удобный момент для чтения и проверить его в течение недели',materials:[],tasks:[{id:'t4',title:'Выбрать одну книгу и место для чтения',today:false,done:false}]}
+ ],habits:[
+  {id:'water',phase:'Утро',title:'Выпить стакан воды',cue:'После пробуждения',minimum:'Один стакан, приготовленный с вечера',days:[0,1,2,3,4,5,6]},
+  {id:'wash',phase:'Утро',title:'Умыться и почистить зубы',cue:'После стакана воды',minimum:'Обычный утренний уход',days:[0,1,2,3,4,5,6]},
+  {id:'shower',phase:'После тренировки',title:'Душ и завтрак',cue:'После завершения занятия',minimum:'Подготовить завтрак заранее',days:[0,2,4]},
+  {id:'start',phase:'Начало работы',title:'Выбрать первый рабочий шаг',cue:'Когда сел за стол',minimum:'Открыть проект и выбрать одно действие',days:[0,1,2,3,4]},
+  {id:'night',phase:'Вечер',title:'Подготовиться ко сну',cue:'После вечернего умывания',minimum:'Убрать телефон и подготовить вещи на утро',days:[0,1,2,3,4,5,6]}
+ ],inbox:[{id:'n1',text:'Разобрать, как объяснять транзакции на собеседовании',kind:'action',state:'new'},{id:'n2',text:'Конспект про обработку ошибок в FastAPI',kind:'material',state:'new'},{id:'n3',text:'Попробовать читать после вечернего умывания',kind:'idea',state:'new'}]};
+ const week=[{date:'9 ноября',morning:'done',focus:'done',evening:'missing',note:'Записано объяснение одного API-запроса.'},{date:'10 ноября',morning:'done',focus:'missing',evening:'missing',note:'Утренняя рутина отмечена. Остальные действия без отметки.'},{date:'11 ноября',morning:'done',focus:'skipped',evening:'done',note:'Шаг к фокусу пропущен: записана причина «не хватило времени».'},{date:'12 ноября',morning:'missing',focus:'done',evening:'done',note:'Подготовлены ответы на два вопроса об архитектуре.'},{date:'13 ноября',morning:'done',focus:'missing',evening:'done',note:'Шаг к фокусу без отметки.'},{date:'14 ноября',morning:'done',focus:'notplanned',evening:'skipped',note:'Шаг к фокусу не планировался. Вечерний ритуал пропущен.'},{date:'15 ноября',morning:'missing',focus:'notplanned',evening:'done',note:'Вечерняя рутина отмечена.'}];
+ const labels={done:'✓ Выполнено',skipped:'− Пропущено',missing:'○ Без отметки',notplanned:'Не планировалось'};
+ function valid(x){return x&&sections.some(s=>s[0]===x.page)&&Array.isArray(x.projects)&&x.projects.length===3&&x.projects.every(p=>typeof p.title==='string'&&typeof p.outcome==='string'&&Array.isArray(p.tasks)&&p.tasks.length<30&&Array.isArray(p.materials))&&Array.isArray(x.habits)&&x.habits.length>0&&x.habits.length<=20&&x.habits.every(h=>typeof h.title==='string'&&typeof h.cue==='string'&&typeof h.minimum==='string'&&phases.includes(h.phase)&&Array.isArray(h.days))&&Array.isArray(x.inbox)&&x.inbox.length<=20&&x.inbox.every(n=>typeof n.text==='string')&&x.review;}
+ function restore(x){if(valid(x))model={...model,...x};}
+ restore(window.openai?.widgetState?.privateContent?.screenConcepts);
+ let lastTriage=null;
+ function persist(){const snapshot={modelContent:{prototype:'Другие экраны Life OS',screen:model.page,focus:model.projects.find(p=>p.id===model.focus)?.title||null,scheduled:model.projects.flatMap(p=>p.tasks.filter(t=>t.today).map(t=>t.title))},privateContent:{screenConcepts:model}};if(new TextEncoder().encode(JSON.stringify(snapshot)).length<=16000)window.openai?.setWidgetState?.(snapshot)?.catch(()=>{});}
+ function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+ function append(parent,...children){parent.append(...children.filter(Boolean));return parent;}
+ function action(text,fn,cls='button'){const b=el('button',cls,text);b.type='button';b.onclick=fn;return b;}
+ function icon(name){const i=el('i');i.dataset.lucide=name;i.setAttribute('aria-hidden','true');return i;}
+ function surface(cls=''){return el('section','surface '+cls);}
+ function field(title,type,value){const label=el('label','field');const input=el(type==='textarea'?'textarea':'input');if(type!=='textarea')input.type=type;input.value=value||'';input.maxLength=type==='textarea'?600:160;label.append(el('span','',title),input);return {label,input};}
+ function selectField(title,options,value){const label=el('label','field'),select=el('select');label.append(el('span','',title),select);options.forEach(([id,text])=>{const o=el('option','',text);o.value=id;select.append(o);});select.value=value;return {label,input:select};}
+ function project(){return model.projects.find(p=>p.id===model.project)||model.projects[0];}
+ function habit(){return model.habits.find(h=>h.id===model.habit)||model.habits[0];}
+ function currentNote(){return model.inbox.find(n=>n.id===model.note&&n.state==='new')||model.inbox.find(n=>n.state==='new');}
+ function repaint(){apps.forEach(render);if(globalThis.lucide)lucide.createIcons({attrs:{width:16,height:16}});}
+ function change(fn){fn();repaint();persist();}
+ function message(app,text){const m=app.querySelector('.screen-message');if(m)m.textContent=text;}
+ function heading(main,title,sub,eyebrow){const h=el('header','head');h.append(el('p','eyebrow',eyebrow),el('h1','',title),el('p','muted',sub));main.append(h);}
+ function focusContext(main){const p=model.projects.find(p=>p.id===model.focus);const c=el('div','context');c.append(el('span','',p?'Главный фокус · '+p.title:'Сейчас без главного фокуса'));const scheduled=model.projects.flatMap(p=>p.tasks).filter(t=>t.today).length;c.append(el('span','muted',scheduled?'На сегодня: '+scheduled+' шаг(а)':'Следующий шаг можно добавить на сегодня'));main.append(c);}
+ function projectDetails(p,mode){
+  const card=surface();card.append(el('p','eyebrow','Ближайший результат'),el('p','goal',p.outcome));
+  const top=el('div','row');top.append(action(p.id===model.focus?'✓ Главный фокус':'Сделать главным фокусом',()=>change(()=>{model.focus=p.id;}),p.id===model.focus?'button active':'button'));const status=selectField('Состояние проекта',[['active','В работе'],['waiting','Ждёт'],['later','Позже']],p.status);status.label.style.marginTop='0';status.input.onchange=()=>change(()=>{p.status=status.input.value;});top.append(status.label);card.append(top);
+  const tasks=el('div','divider');tasks.append(el('h3','','Следующие действия'));p.tasks.forEach(t=>{const row=el('div','taskrow'+(t.done?' done':''));const label=el('label','grow row');const box=el('input');box.type='checkbox';box.checked=t.done;box.onchange=()=>change(()=>{t.done=box.checked;});label.append(box,el('span','tasktitle',t.title));row.append(label,action(t.today?'✓ На сегодня':'На сегодня',()=>change(()=>{t.today=!t.today;}),t.today?'button active':'button'));tasks.append(row);});card.append(tasks);
+  const form=el('form','row spaced');const input=el('input');input.type='text';input.required=true;input.maxLength=160;input.placeholder='Добавить конкретный шаг…';input.setAttribute('aria-label','Новый шаг проекта');input.style.flex='1';const submit=el('button','button','Добавить');form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(!input.value.trim()||p.tasks.length>=25)return;change(()=>p.tasks.push({id:'t'+Date.now(),title:input.value.trim(),today:false,done:false}));};card.append(form);
+  const materials=el('div','divider');materials.append(el('h3','','Материалы и знания'));if(!p.materials.length)materials.append(el('p','muted small','Здесь появятся связанные заметки и материалы.'));p.materials.forEach(m=>materials.append(append(el('div','material'),icon('file-text'),el('span','',m))));card.append(materials);
+  if(mode==='journey')card.prepend(el('p','tag','Направление → проект → действия'));
+  return card;
+ }
+ function projectsScreen(app,main,mode){
+  heading(main,'Проекты','У каждого проекта есть результат. На сегодня выбираются отдельные действия.','От направления к следующему шагу');focusContext(main);
+  if(mode==='details'){
+   const split=el('div','twocol');const list=el('div','stack');model.projects.forEach(p=>{const b=action('',()=>change(()=>{model.project=p.id;}),'selectrow');b.setAttribute('aria-pressed',String(project().id===p.id));b.append(el('p','eyebrow',p.area),el('h3','',p.title),el('span','muted small',p.id===model.focus?'Главный фокус':{active:'В работе',waiting:'Ждёт',later:'Позже'}[p.status]));list.append(b);});split.append(list,projectDetails(project(),mode));main.append(split);
+  }else if(mode==='workshop'){
+   const board=el('div','board');[['active','В работе'],['waiting','Ждёт'],['later','Позже']].forEach(([id,title])=>{const lane=el('section','lane');lane.append(el('h3','',title));const entries=model.projects.filter(p=>p.status===id);if(!entries.length)lane.append(el('p','muted small','Здесь пока пусто'));entries.forEach(p=>{const c=surface();c.append(el('p','eyebrow',p.area),el('h3','',p.title),el('p','muted small',p.outcome));if(p.id===model.focus)c.append(el('span','tag','Главный фокус'));c.append(action('Открыть проект',()=>change(()=>{model.project=p.id;})));lane.append(c);});board.append(lane);});main.append(board);const detail=projectDetails(project(),mode);detail.classList.add('spaced');detail.prepend(el('h2','',project().title));main.append(detail);
+  }else{
+   const split=el('div','twocol');const tree=el('div','stack');model.projects.forEach(p=>{const branch=el('section');branch.append(el('p','eyebrow',p.area));const b=action('',()=>change(()=>{model.project=p.id;}),'selectrow');b.setAttribute('aria-pressed',String(project().id===p.id));b.append(el('h3','',p.title));const inner=el('div','branch');inner.append(el('p','muted small',p.outcome));b.append(inner);branch.append(b);tree.append(branch);});split.append(tree,projectDetails(project(),mode));main.append(split);
+  }
+ }
+ function moveHabit(h,dir){const group=model.habits.filter(x=>x.phase===h.phase),other=group[group.indexOf(h)+dir];if(!other)return;const i=model.habits.indexOf(h),j=model.habits.indexOf(other);change(()=>{[model.habits[i],model.habits[j]]=[model.habits[j],model.habits[i]];});}
+ function habitEditor(h){
+  const card=surface();card.append(el('p','eyebrow','Настройка привычки'),el('h2','',h.title));const form=el('form');const title=field('Действие','text',h.title),cue=field('После чего начать','text',h.cue),minimum=field('Минимум / подготовка','text',h.minimum);title.input.required=true;cue.input.required=true;minimum.input.required=true;form.append(title.label,cue.label,minimum.label);const schedule=el('div','field');schedule.append(el('span','','Дни повторения'));const controls=el('div','daychecks');let draftDays=[...h.days];days.forEach((d,i)=>{const b=action(d,()=>{draftDays=draftDays.includes(i)?draftDays.filter(v=>v!==i):[...draftDays,i];b.setAttribute('aria-pressed',String(draftDays.includes(i)));},'weekday');b.setAttribute('aria-pressed',String(draftDays.includes(i)));b.setAttribute('aria-label','Повторять: '+d);controls.append(b);});schedule.append(controls);form.append(schedule);const group=model.habits.filter(x=>x.phase===h.phase);const arrows=el('div','row spaced');const up=action('↑ Раньше',()=>moveHabit(h,-1)),down=action('↓ Позже',()=>moveHabit(h,1));up.disabled=group.indexOf(h)===0;down.disabled=group.indexOf(h)===group.length-1;arrows.append(up,down);form.append(arrows);const submit=el('button','button primary spaced','Сохранить для следующих повторений');form.append(submit);form.onsubmit=e=>{e.preventDefault();if(!title.input.value.trim()||!cue.input.value.trim()||!minimum.input.value.trim())return;change(()=>{h.title=title.input.value.trim();h.cue=cue.input.value.trim();h.minimum=minimum.input.value.trim();h.days=draftDays;});};card.append(form);const preview=el('div','preview');preview.append(el('p','eyebrow','Как выглядит шаг'),el('h3','',h.title),el('p','small',h.cue+' → '+h.minimum));card.append(preview,el('p','muted small spaced','Прошлые отметки сохраняются. Без выбранных дней привычка остаётся вне расписания.'));return card;
+ }
+ function addHabitForm(phase){const form=el('form','row spaced');const input=el('input');input.type='text';input.required=true;input.maxLength=120;input.placeholder='Новая привычка…';input.setAttribute('aria-label','Добавить привычку: '+phase);input.style.flex='1';const b=el('button','button','+ Добавить');b.disabled=model.habits.length>=20;form.append(input,b);form.onsubmit=e=>{e.preventDefault();if(!input.value.trim()||model.habits.length>=20)return;change(()=>{const h={id:'h'+Date.now(),phase,title:input.value.trim(),cue:'После предыдущего шага',minimum:'Один небольшой шаг',days:[0,1,2,3,4,5,6]};const last=model.habits.map(x=>x.phase).lastIndexOf(phase);model.habits.splice(last+1,0,h);model.habit=h.id;model.phase=phase;});};return form;}
+ function routinesScreen(app,main,mode){
+  heading(main,'Мой ритм','Привычки связаны с моментами дня. Порядок помогает начать следующий шаг.','Настроить свой день');
+  if(mode==='details'){
+   const split=el('div','twocol');const list=el('section','stack');phases.forEach(phase=>{const group=el('section');group.append(el('p','eyebrow',phase));model.habits.filter(h=>h.phase===phase).forEach((h,i)=>{const b=action('',()=>change(()=>{model.habit=h.id;model.phase=h.phase;}),'selectrow');b.setAttribute('aria-pressed',String(habit().id===h.id));b.append(el('h3','',(i+1)+'. '+h.title),el('span','muted small',h.cue));group.append(b);});list.append(group);});list.append(addHabitForm(habit().phase));split.append(list,habitEditor(habit()));main.append(split);
+  }else if(mode==='workshop'){
+   const builder=el('div','builder');phases.forEach(phase=>{const g=el('details','buildergroup');g.open=phase===model.phase;g.append(el('summary','',phase));model.habits.filter(h=>h.phase===phase).forEach(h=>{const block=el('div','builderstep');block.append(el('p','eyebrow',h.cue),el('h3','',h.title),el('p','muted small',h.minimum),action('Настроить',()=>change(()=>{model.habit=h.id;model.phase=phase;}),'button ghost'));g.append(block);});g.append(addHabitForm(phase));builder.append(g);});main.append(builder);const editor=habitEditor(habit());editor.classList.add('spaced');main.append(editor);
+  }else{
+   const weeknav=el('div','daybuttons');days.forEach((d,i)=>{const count=model.habits.filter(h=>h.days.includes(i)).length;const b=action('',()=>change(()=>{model.day=i;}),'daybutton');b.setAttribute('aria-pressed',String(model.day===i));b.append(el('strong','',d),el('span','',count+' шаг(а)'));weeknav.append(b);});main.append(weeknav);const split=el('div','twocol');const list=el('div','stack');list.append(el('h2','','Ритм: '+days[model.day]));const planned=model.habits.filter(h=>h.days.includes(model.day));if(!planned.length)list.append(el('p','muted','На этот день нет запланированных привычек.'));planned.forEach(h=>{const b=action('',()=>change(()=>{model.habit=h.id;}),'selectrow');b.setAttribute('aria-pressed',String(habit().id===h.id));b.append(el('p','eyebrow',h.phase),el('h3','',h.title),el('span','muted small',h.cue));list.append(b);});const off=el('details','divider');off.append(el('summary','','Вне выбранного дня'));model.habits.filter(h=>!h.days.includes(model.day)).forEach(h=>off.append(action(h.title,()=>change(()=>{model.habit=h.id;}),'button ghost')));list.append(off);split.append(list,habitEditor(habit()));main.append(split);
+  }
+ }
+ function triage(note,type,pid){const p=model.projects.find(p=>p.id===pid)||project();lastTriage={id:note.id,type,project:p.id,materialIndex:p.materials.length};change(()=>{note.state=type;note.project=p.id;if(type==='task')p.tasks.push({id:'from-'+note.id,title:note.text,today:false,done:false});if(type==='material')p.materials.push(note.text);model.note=model.inbox.find(n=>n.state==='new')?.id||null;});}
+ function noteEditor(note,mode){const c=surface();if(!note){c.append(el('h2','','Всё разобрано'),el('p','muted','Новые мысли можно сохранить строкой выше.'));return c;}c.append(el('p','eyebrow','Разобрать входящее'),el('p','goal',note.text));const projectSelect=selectField('С каким проектом связано?',model.projects.map(p=>[p.id,p.title]),model.project);c.append(projectSelect.label);const row=el('div','row spaced');row.append(action('В действие',()=>triage(note,'task',projectSelect.input.value),'button primary'),action('В материалы',()=>triage(note,'material',projectSelect.input.value)),action('Оставить идеей',()=>triage(note,'idea',projectSelect.input.value)));c.append(row,el('p','muted small spaced','Действие появится в проекте. На сегодня оно добавляется отдельно. Материал сохранится как связанная заметка.'));return c;}
+ function inboxScreen(app,main,mode){
+  heading(main,'Входящие','Сначала сохранить. Потом решить, нужно ли действовать, изучить или оставить на будущее.','Разгрузить голову');const form=el('form','capture');const input=el('input');input.type='text';input.required=true;input.maxLength=240;input.placeholder='Мысль, идея или материал…';input.setAttribute('aria-label','Новая запись во входящие');const submit=el('button','button primary','Сохранить');form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(!input.value.trim()||model.inbox.length>=20)return;change(()=>{const n={id:'n'+Date.now(),text:input.value.trim(),kind:'idea',state:'new'};model.inbox.unshift(n);model.note=n.id;});};main.append(form);const pending=model.inbox.filter(n=>n.state==='new');
+  if(mode==='details'){
+   const split=el('div','twocol');const list=el('div','stack');list.append(el('p','eyebrow','Разобрать · '+pending.length));pending.forEach(n=>{const b=action(n.text,()=>change(()=>{model.note=n.id;}),'selectrow');b.setAttribute('aria-pressed',String(currentNote()?.id===n.id));list.append(b);});split.append(list,noteEditor(currentNote(),mode));main.append(split);
+  }else if(mode==='workshop'){
+   const split=el('div','twocol equal');const left=el('div','stack');left.append(el('p','eyebrow','По одному · осталось '+pending.length));const card=noteEditor(currentNote(),mode);card.classList.add('triagecard');left.append(card);const aside=surface('soft');aside.append(el('h2','','Что будет дальше?'),el('p','muted','Каждая мысль получает подходящее место. Идея не становится обязательством автоматически.'));const recent=model.inbox.filter(n=>n.state!=='new');recent.forEach(n=>{const row=el('div','fact');row.append(el('p','',n.text),el('span','tag',{task:'Действие в проекте',material:'Материал проекта',idea:'Идея на будущее'}[n.state]));aside.append(row);});split.append(left,aside);main.append(split);
+  }else{
+   const categories=el('div','categories');[['action','Возможные действия'],['material','Материалы'],['idea','Идеи']].forEach(([kind,title])=>{const c=surface();c.append(el('h3','',title));pending.filter(n=>n.kind===kind).forEach(n=>{const r=el('div','noterow');r.append(el('p','',n.text),action('Разобрать',()=>change(()=>{model.note=n.id;}),'button ghost'));c.append(r);});categories.append(c);});main.append(categories);const card=noteEditor(currentNote(),mode);card.classList.add('spaced');if(currentNote()){const classify=selectField('Категория записи',[['action','Возможное действие'],['material','Материал'],['idea','Идея']],currentNote().kind);classify.input.onchange=()=>change(()=>{currentNote().kind=classify.input.value;});card.append(classify.label);}main.append(card);
+  }
+  const tools=el('div','row spaced');const undo=action('Отменить последний разбор',()=>{if(!lastTriage)return;const old=lastTriage;lastTriage=null;change(()=>{const n=model.inbox.find(n=>n.id===old.id),p=model.projects.find(p=>p.id===old.project);if(n){n.state='new';delete n.project;model.note=n.id;}if(p&&old.type==='task')p.tasks=p.tasks.filter(t=>t.id!=='from-'+old.id);if(p&&old.type==='material')p.materials.splice(old.materialIndex,1);});},'button ghost');undo.disabled=!lastTriage;tools.append(undo);const ideas=model.inbox.filter(n=>n.state==='idea');if(ideas.length){const saved=el('details');saved.append(el('summary','','Идеи на будущее · '+ideas.length));ideas.forEach(n=>{const row=el('div','noterow');row.append(el('p','muted small',n.text),action('Вернуть в разбор',()=>change(()=>{n.state='new';delete n.project;model.note=n.id;lastTriage=null;}),'button ghost'));saved.append(row);});tools.append(saved);}main.append(tools);
+ }
+ function counts(key,status){return week.filter(d=>d[key]===status).length;}
+ function evidence(){const box=surface('soft');box.append(el('p','eyebrow','По записям недели'),el('h2','spaced','Наблюдения'));const list=el('ul','evidence');list.append(el('li','','Шаг к фокусу выполнен '+counts('focus','done')+' раза. Есть один явный пропуск и два дня без отметки.'),el('li','','Утренняя рутина отмечена '+counts('morning','done')+' раз. В двух днях нет отметки.'),el('li','','Для одного пропуска записана причина «не хватило времени».'));box.append(list,el('p','muted small spaced','Это наблюдения по примеру, а не объяснение причин. Дни без отметок не считаются пропусками.'));return box;}
+ function reflectionForm(keys){const form=el('form','surface');form.append(el('h2','','Решение недели'));const inputs={};keys.forEach(([key,title])=>{const f=field(title,'textarea',model.review[key]);inputs[key]=f.input;form.append(f.label);});const button=el('button','button primary spaced','Сохранить итог');form.append(button);const msg=el('p','message');msg.setAttribute('aria-live','polite');form.append(msg);form.onsubmit=e=>{e.preventDefault();Object.keys(inputs).forEach(k=>model.review[k]=inputs[k].value.trim());persist();msg.textContent='Итог сохранён в макете.';};return form;}
+ function reviewScreen(app,main,mode){
+  heading(main,'Обзор недели','9–15 ноября · демонстрационная неделя. От фактов — к одному полезному изменению.','Посмотреть и скорректировать');
+  if(mode==='details'){
+   const split=el('div','twocol equal');const left=el('div','stack');left.append(evidence());const status=surface();status.append(el('h2','','К главному фокусу'));const list=el('div');week.forEach((d,i)=>{if(d.focus==='notplanned')return;const row=el('div','fact');row.append(el('strong','',days[i]+' · '+labels[d.focus]),el('p','muted small',d.note));list.append(row);});status.append(list);left.append(status);split.append(left,reflectionForm([['result','Что сработало?'],['friction','Что мешало?'],['change','Одно изменение на следующую неделю']]));main.append(split);
+  }else if(mode==='workshop'){
+   const steps=[['result','Результаты','Что из сделанного хочется сохранить?'],['friction','Трудности','Где план оказался неудобным?'],['change','Одно изменение','Что попробуешь иначе на следующей неделе?']];const split=el('div','twocol equal');const left=el('div','stack');const nav=el('div','wizarddots');steps.forEach(([key,title],i)=>{const b=action((i+1)+'. '+title,()=>{const draft=app.querySelector('[data-wizard-text]');if(draft)model.review[steps[model.wizard][0]]=draft.value;change(()=>{model.wizard=i;});});if(model.wizard===i)b.setAttribute('aria-current','step');nav.append(b);});left.append(nav);const card=surface();const step=steps[model.wizard]||steps[0];card.append(el('p','eyebrow','Шаг '+(model.wizard+1)+' из 3'),el('h2','spaced',step[2]));const input=el('textarea','writing');input.dataset.wizardText='';input.value=model.review[step[0]];input.maxLength=600;input.setAttribute('aria-label',step[2]);card.append(input);card.append(action(model.wizard===2?'Сохранить итог':'Сохранить и продолжить →',()=>{model.review[step[0]]=input.value.trim();if(model.wizard<2)change(()=>{model.wizard++;});else{persist();message(app,'Итог недели сохранён в макете.');}},'button primary spaced'));left.append(card);split.append(left,evidence());main.append(split);
+  }else{
+   const nav=el('div','daybuttons');days.forEach((d,i)=>{const b=action('',()=>change(()=>{model.reviewDay=i;}),'daybutton');b.setAttribute('aria-pressed',String(model.reviewDay===i));b.append(el('strong','',d),el('span','',week[i].date.split(' ')[0]));nav.append(b);});main.append(nav);const split=el('div','twocol equal');const day=week[model.reviewDay]||week[1];const journal=surface();journal.append(el('p','eyebrow',day.date),el('h2','spaced','Записи дня'));[['morning','Утренняя рутина'],['focus','Шаг к фокусу'],['evening','Вечерняя рутина']].forEach(([key,title])=>{const r=el('div','fact');r.append(el('strong','',title),el('p','muted small',labels[day[key]]));journal.append(r);});journal.append(el('p','small spaced',day.note));split.append(journal,reflectionForm([['change','Одно изменение на следующую неделю']]));main.append(split);const facts=evidence();facts.classList.add('spaced');main.append(facts);
+  }
+ }
+ function render(app){
+  const nav=app.querySelector('.navigation');nav.replaceChildren();sections.forEach(([id,title,ico])=>{const b=action('',()=>change(()=>{model.page=id;}),'navbutton');b.append(icon(ico),el('span','',title));if(model.page===id)b.setAttribute('aria-current','page');nav.append(b);});const main=app.querySelector('.content');main.replaceChildren();({projects:projectsScreen,routines:routinesScreen,inbox:inboxScreen,review:reviewScreen}[model.page])(app,main,app.dataset.mode);const m=el('p','screen-message message');m.setAttribute('aria-live','polite');main.append(m);main.append(el('p','footer','Демонстрационные данные · изменения общие для вариантов · главный экран остаётся выбранным ранее · приложения и ассистент не подключены'));
+ }
+ repaint();
+ apps.forEach(app=>{const style={radius:17,spacing:24};if(globalThis.Tweak){const tweak=new Tweak({container:app,onChange:()=>{app.style.setProperty('--round',style.radius+'px');app.style.setProperty('--gap',style.spacing+'px');}});tweak.addSlider(style,'radius',{label:'Скругление блоков',min:8,max:24,unit:'px'});tweak.addSlider(style,'spacing',{label:'Расстояние между областями',min:16,max:32,unit:'px'});}});
+ window.addEventListener('openai:set_globals',e=>{const x=e.detail?.globals?.widgetState?.privateContent?.screenConcepts;if(valid(x)){restore(x);lastTriage=null;repaint();}});
+})();
+</script>
+</div>

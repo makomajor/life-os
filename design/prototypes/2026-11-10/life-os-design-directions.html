@@ -1,0 +1,280 @@
+<div id="life-design-exploration">
+<style>
+#life-design-exploration { color-scheme:light dark; }
+#life-design-exploration .concept { min-height:940px; }
+#life-design-exploration .product { --bg:light-dark(#f5f4ee,#22261f); --surface:light-dark(#fffefa,#2c3229); --ink:light-dark(#29382b,#eff3e9); --dim:light-dark(#697362,#b4beaa); --edge:light-dark(#dfE3d5,#46513d); --wash:light-dark(#e8eddd,#36442d); --brand:light-dark(#3d5730,#b8d99a); --onbrand:light-dark(#fffefa,#222c1b); --round:18px; --space:28px; font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; color:var(--ink); background:var(--bg); border:1px solid var(--edge); border-radius:20px; min-height:900px; overflow:hidden; }
+#life-design-exploration .product * { box-sizing:border-box; }
+#life-design-exploration .product [hidden] { display:none !important; }
+#life-design-exploration .product button, #life-design-exploration .product input, #life-design-exploration .product select, #life-design-exploration .product textarea { font:inherit; }
+#life-design-exploration .product button { cursor:pointer; }
+#life-design-exploration .product button:disabled { opacity:.45; cursor:default; }
+#life-design-exploration .product h1 { font-size:32px; line-height:1.15; font-weight:550; letter-spacing:-1px; margin:8px 0 10px; overflow-wrap:anywhere; }
+#life-design-exploration .product h2 { font-size:17px; line-height:1.35; font-weight:550; margin:0 0 12px; }
+#life-design-exploration .product h3 { font-size:15px; font-weight:550; margin:0 0 6px; }
+#life-design-exploration .product p { margin:0; }
+#life-design-exploration .muted { color:var(--dim); }
+#life-design-exploration .tiny { font-size:12px; }
+#life-design-exploration .overline { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--dim); }
+#life-design-exploration .brand { font-size:22px; font-weight:650; letter-spacing:-.8px; color:var(--ink); display:flex; gap:9px; align-items:center; white-space:nowrap; }
+#life-design-exploration .brand i { width:20px; height:20px; }
+#life-design-exploration .identity { display:flex; align-items:center; gap:9px; color:var(--dim); font-size:12px; }
+#life-design-exploration .avatar { display:grid; place-items:center; width:29px; height:29px; border-radius:50%; background:var(--wash); color:var(--brand); }
+#life-design-exploration .navbutton { display:flex; gap:10px; align-items:center; border:0; background:none; color:var(--dim); padding:11px 12px; border-radius:9px; text-align:left; min-height:44px; }
+#life-design-exploration .navbutton[aria-current="page"] { color:var(--brand); background:var(--wash); font-weight:550; }
+#life-design-exploration .navbutton svg { width:17px; height:17px; flex-shrink:0; }
+#life-design-exploration .content { padding:var(--space); min-width:0; }
+#life-design-exploration .pagehead { margin-bottom:24px; }
+#life-design-exploration .pagehead .muted { max-width:54ch; }
+#life-design-exploration .button { display:inline-flex; align-items:center; justify-content:center; gap:7px; background:var(--surface); color:var(--ink); border:1px solid var(--edge); padding:10px 13px; min-height:42px; border-radius:10px; }
+#life-design-exploration .button svg { width:16px; height:16px; }
+#life-design-exploration .button.primary { background:var(--brand); color:var(--onbrand); border-color:var(--brand); }
+#life-design-exploration .button.quiet { background:transparent; border-color:transparent; color:var(--dim); }
+#life-design-exploration .inline { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+#life-design-exploration .between { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+#life-design-exploration .surface { background:var(--surface); border:1px solid var(--edge); border-radius:var(--round); padding:22px; }
+#life-design-exploration .focusbox { background:var(--wash); border-radius:var(--round); padding:24px; margin-bottom:24px; }
+#life-design-exploration .focusbox h2 { font-size:23px; letter-spacing:-.5px; margin:6px 0 8px; }
+#life-design-exploration .focusselect { margin-top:12px; }
+#life-design-exploration summary { cursor:pointer; min-height:36px; padding:7px 0; }
+#life-design-exploration select, #life-design-exploration input[type="text"], #life-design-exploration textarea { max-width:100%; min-width:0; width:100%; background:var(--surface); color:var(--ink); border:1px solid var(--edge); border-radius:8px; padding:10px 12px; }
+#life-design-exploration textarea { resize:vertical; min-height:90px; }
+#life-design-exploration .daygrid { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px; align-items:start; }
+#life-design-exploration .habitarea { min-width:0; }
+#life-design-exploration .deck { position:relative; padding-bottom:23px; isolation:isolate; margin-top:14px; }
+#life-design-exploration .deck::before, #life-design-exploration .deck::after { content:''; position:absolute; border:1px solid var(--edge); background:var(--surface); border-radius:var(--round); bottom:12px; left:10px; right:10px; height:60px; z-index:-1; }
+#life-design-exploration .deck::after { left:20px; right:20px; bottom:1px; z-index:-2; background:var(--wash); }
+#life-design-exploration .habitcard { min-height:250px; background:var(--surface); border:1px solid var(--edge); border-radius:var(--round); padding:24px; touch-action:pan-y; user-select:none; }
+#life-design-exploration .habitcard h2 { font-size:25px; line-height:1.2; margin:18px 0 12px; letter-spacing:-.5px; }
+#life-design-exploration .habitcard .duration { display:inline-block; margin-top:22px; background:var(--wash); color:var(--brand); padding:4px 9px; border-radius:6px; font-size:12px; }
+#life-design-exploration .statuslabel { color:var(--brand); font-size:12px; }
+#life-design-exploration .actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+#life-design-exploration .message { min-height:34px; color:var(--dim); font-size:12px; margin-top:10px; }
+#life-design-exploration .daylist { margin:12px 0 20px; }
+#life-design-exploration .dayrow { display:flex; align-items:center; gap:9px; width:100%; padding:11px 0; border:0; border-bottom:1px solid var(--edge); background:none; color:var(--dim); text-align:left; min-height:44px; }
+#life-design-exploration .dayrow span:nth-child(2) { flex:1; }
+#life-design-exploration .dayrow.active { color:var(--brand); }
+#life-design-exploration .point { width:8px; height:8px; border:1.5px solid currentColor; border-radius:50%; flex-shrink:0; }
+#life-design-exploration .active .point { background:currentColor; }
+#life-design-exploration .focusstep { padding:17px 0; display:flex; align-items:start; gap:10px; }
+#life-design-exploration input[type="checkbox"] { accent-color:var(--brand); width:18px; height:18px; margin-top:3px; flex-shrink:0; }
+#life-design-exploration .focusstep:has(input:checked) .steptitle { text-decoration:line-through; }
+#life-design-exploration .assistant { border-top:1px solid var(--edge); padding-top:10px; margin-top:18px; }
+#life-design-exploration .assistant p { margin:8px 0; }
+#life-design-exploration .phasepath { display:none; }
+#life-design-exploration .prototype-note { margin-top:26px; color:var(--dim); font-size:11px; }
+#life-design-exploration .projectlist { display:grid; gap:14px; }
+#life-design-exploration .projectentry { background:var(--surface); border:1px solid var(--edge); border-radius:var(--round); padding:22px; text-align:left; color:var(--ink); width:100%; display:block; }
+#life-design-exploration .projectentry h2 { margin:7px 0; }
+#life-design-exploration .projectentry .arrow { float:right; }
+#life-design-exploration .tag { display:inline-block; color:var(--brand); background:var(--wash); padding:3px 8px; border-radius:6px; font-size:11px; }
+#life-design-exploration .projectdetail { margin-top:18px; }
+#life-design-exploration .projectdetail h2 { font-size:24px; margin:6px 0 18px; }
+#life-design-exploration .milestone { border-left:2px solid var(--edge); padding:4px 0 18px 17px; }
+#life-design-exploration .milestone.current { border-color:var(--brand); }
+#life-design-exploration .routinegroups { display:grid; gap:18px; }
+#life-design-exploration .routinegroup { background:var(--surface); border:1px solid var(--edge); border-radius:var(--round); padding:19px; }
+#life-design-exploration .routineitem { display:flex; align-items:center; gap:8px; padding:11px 0; border-top:1px solid var(--edge); }
+#life-design-exploration .routineitem .itemname { flex:1; min-width:0; overflow-wrap:anywhere; }
+#life-design-exploration .orderbutton { border:0; background:var(--wash); color:var(--brand); border-radius:7px; width:32px; height:32px; flex-shrink:0; }
+#life-design-exploration .addform { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+#life-design-exploration .addform input { flex:1; min-width:120px; }
+#life-design-exploration .capture { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:10px; margin:20px 0; }
+#life-design-exploration .inboxitem { padding:18px 0; border-bottom:1px solid var(--edge); }
+#life-design-exploration .inboxitem p { margin-bottom:9px; overflow-wrap:anywhere; }
+#life-design-exploration .reviewgrid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+#life-design-exploration .reviewgrid .full { grid-column:1/-1; }
+#life-design-exploration .reviewgrid label { display:grid; gap:10px; }
+#life-design-exploration .reviewlist { padding-left:18px; margin:12px 0 0; }
+#life-design-exploration .reviewlist li { padding:5px 0; }
+#life-design-exploration .cabinet { display:grid; grid-template-columns:154px minmax(0,1fr); }
+#life-design-exploration .cabinet .chrome { padding:25px 15px; border-right:1px solid var(--edge); background:var(--surface); display:flex; flex-direction:column; gap:32px; }
+#life-design-exploration .cabinet .brand { padding-left:9px; font-family:Georgia,serif; }
+#life-design-exploration .cabinet .navigation { display:grid; gap:5px; }
+#life-design-exploration .cabinet .identity { margin-top:auto; padding-left:9px; }
+#life-design-exploration .cabinet h1 { font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:36px; }
+#life-design-exploration .cabinet .focusbox { background:none; border-left:3px solid var(--brand); border-radius:0; padding:4px 0 8px 20px; }
+#life-design-exploration .cabinet .projectentry { background:transparent; border:0; border-bottom:1px solid var(--edge); border-radius:0; padding:18px 0; }
+#life-design-exploration .cabinet .routinegroup { background:none; border:0; border-bottom:1px solid var(--edge); border-radius:0; padding:8px 0 16px; }
+#life-design-exploration .route { --bg:light-dark(#f2f5f8,#1d252d); --surface:light-dark(#fff,#29333d); --ink:light-dark(#233c51,#e8f0f7); --dim:light-dark(#60778b,#adc0ce); --edge:light-dark(#d6e2ea,#405467); --wash:light-dark(#e1edf6,#314b61); --brand:light-dark(#315e83,#acd4f4); --onbrand:light-dark(#fff,#193044); }
+#life-design-exploration .route .chrome { display:flex; align-items:center; gap:22px; flex-wrap:wrap; padding:20px 25px; background:var(--surface); border-bottom:1px solid var(--edge); }
+#life-design-exploration .route .navigation { display:flex; gap:2px; flex-wrap:wrap; }
+#life-design-exploration .route .navbutton { padding:9px 11px; }
+#life-design-exploration .route .navbutton svg { display:none; }
+#life-design-exploration .route .identity { margin-left:auto; }
+#life-design-exploration .route .phasepath { display:flex; gap:0; flex-wrap:wrap; margin:6px 0 26px; }
+#life-design-exploration .route .phasebutton { flex:1; min-width:95px; padding:10px 8px; background:transparent; color:var(--dim); border:0; border-bottom:2px solid var(--edge); min-height:50px; text-align:left; }
+#life-design-exploration .route .phasebutton.active { border-color:var(--brand); color:var(--brand); }
+#life-design-exploration .route .daygrid { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); }
+#life-design-exploration .route .habitcard { min-height:280px; border-radius:12px; }
+#life-design-exploration .route .routinegroups { grid-template-columns:1fr 1fr; }
+#life-design-exploration .route .projectdetail .milestones { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+#life-design-exploration .route .projectdetail .milestone { border:0; border-top:2px solid var(--edge); padding:15px 0; }
+#life-design-exploration .route .projectdetail .milestone.current { border-color:var(--brand); }
+#life-design-exploration .studio { --bg:light-dark(#f4f3f8,#23212c); --surface:light-dark(#fff,#302d3b); --ink:light-dark(#353047,#f2eefb); --dim:light-dark(#756e85,#bdb4cf); --edge:light-dark(#e1ddea,#4f475e); --wash:light-dark(#eae4f6,#483b60); --brand:light-dark(#6b4c94,#d1b3f9); --onbrand:light-dark(#fff,#332044); display:grid; grid-template-columns:92px minmax(0,1fr); }
+#life-design-exploration .studio .chrome { padding:24px 9px; background:var(--surface); border-right:1px solid var(--edge); display:flex; flex-direction:column; align-items:center; gap:24px; }
+#life-design-exploration .studio .brand { font-size:0; }
+#life-design-exploration .studio .brand svg { width:27px; height:27px; }
+#life-design-exploration .studio .navigation { display:grid; gap:8px; width:100%; }
+#life-design-exploration .studio .navbutton { flex-direction:column; gap:5px; justify-content:center; font-size:11px; padding:10px 3px; }
+#life-design-exploration .studio .identity { margin-top:auto; }
+#life-design-exploration .studio .identity .username { display:none; }
+#life-design-exploration .studio .todaylayout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:18px; align-items:start; }
+#life-design-exploration .studio .focusbox { margin:0; min-height:200px; padding:21px; }
+#life-design-exploration .studio .focusbox h2 { font-size:21px; }
+#life-design-exploration .studio .daygrid { display:contents; }
+#life-design-exploration .studio .habitarea { grid-column:2; grid-row:1/3; }
+#life-design-exploration .studio .support { grid-column:1; }
+#life-design-exploration .studio .daylist { display:none; }
+#life-design-exploration .studio .projectlist { grid-template-columns:1fr 1fr; }
+#life-design-exploration .studio .projectentry { min-height:185px; }
+#life-design-exploration .studio .routinegroups { grid-template-columns:1fr 1fr; }
+@media(max-width:760px) {
+ #life-design-exploration .product { --space:22px; }
+ #life-design-exploration .cabinet { grid-template-columns:130px minmax(0,1fr); }
+ #life-design-exploration .cabinet .chrome { padding:22px 9px; }
+ #life-design-exploration .product .daygrid { grid-template-columns:minmax(0,1fr); gap:22px; }
+ #life-design-exploration .studio .todaylayout { grid-template-columns:1fr; }
+ #life-design-exploration .studio .habitarea { grid-column:auto; grid-row:auto; }
+ #life-design-exploration .studio .daygrid { display:contents; }
+ #life-design-exploration .studio .support { grid-column:auto; }
+ #life-design-exploration .studio .daylist { display:block; }
+ #life-design-exploration .studio .routinegroups { grid-template-columns:1fr; }
+ #life-design-exploration .concept { min-height:1280px; }
+ #life-design-exploration .product { min-height:1240px; }
+}
+@media(max-width:520px) {
+ #life-design-exploration .product { --space:18px; }
+ #life-design-exploration .cabinet, #life-design-exploration .studio { display:block; }
+ #life-design-exploration .product .chrome { padding:16px; display:block; border-right:0; border-bottom:1px solid var(--edge); }
+ #life-design-exploration .product .brand { padding:0; font-size:21px; margin-bottom:12px; }
+ #life-design-exploration .product .navigation { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3px; }
+ #life-design-exploration .product .navbutton { padding:8px 5px; flex-direction:row; justify-content:center; font-size:12px; gap:5px; }
+ #life-design-exploration .product .navbutton svg { display:none; }
+ #life-design-exploration .product .identity { display:none; }
+ #life-design-exploration .product .routinegroups, #life-design-exploration .product .projectlist, #life-design-exploration .reviewgrid { grid-template-columns:1fr; }
+ #life-design-exploration .route .projectdetail .milestones { grid-template-columns:1fr; }
+ #life-design-exploration .capture { grid-template-columns:1fr; }
+ #life-design-exploration .product input, #life-design-exploration .product textarea, #life-design-exploration .product select { font-size:16px; }
+ #life-design-exploration .orderbutton { width:38px; height:44px; }
+ #life-design-exploration .habitcard { padding:21px; }
+ #life-design-exploration .concept { min-height:1490px; }
+ #life-design-exploration .product { min-height:1450px; }
+}
+@media(prefers-reduced-motion:no-preference) { #life-design-exploration .habitcard:not(.dragging) { transition:transform .16s; } }
+</style>
+<div class="viz-carousel" aria-label="Направления дизайна Life OS" data-previous-label="Предыдущий дизайн" data-next-label="Следующий дизайн">
+  <section class="concept" data-variant="Тихий кабинет" aria-label="Тихий кабинет">
+    <div class="product cabinet" data-concept="cabinet" aria-label="Тихий кабинет — оформление приложения">
+      <header class="chrome"><div class="brand"><i data-lucide="sprout" aria-hidden="true"></i>life os.</div><nav class="navigation" aria-label="Разделы Life OS"></nav><div class="identity"><span class="avatar">М</span><span class="username">Марк</span></div></header>
+      <main class="content" data-content></main>
+    </div>
+  </section>
+  <section class="concept" data-variant="Маршрут дня" aria-label="Маршрут дня" hidden>
+    <div class="product route" data-concept="route" aria-label="Маршрут дня — оформление приложения">
+      <header class="chrome"><div class="brand"><i data-lucide="waypoints" aria-hidden="true"></i>life os.</div><nav class="navigation" aria-label="Разделы Life OS"></nav><div class="identity"><span class="avatar">М</span><span class="username">Марк</span></div></header>
+      <main class="content" data-content></main>
+    </div>
+  </section>
+  <section class="concept" data-variant="Личная студия" aria-label="Личная студия" hidden>
+    <div class="product studio" data-concept="studio" aria-label="Личная студия — оформление приложения">
+      <header class="chrome"><div class="brand"><i data-lucide="panels-top-left" aria-hidden="true"></i>life os.</div><nav class="navigation" aria-label="Разделы Life OS"></nav><div class="identity"><span class="avatar">М</span><span class="username">Марк</span></div></header>
+      <main class="content" data-content></main>
+    </div>
+  </section>
+</div>
+<template id="lde-today">
+ <header class="pagehead"><p class="overline">Вторник · 10 ноября</p><h1 data-day-title>Место для главного</h1><p class="muted">Твой фокус и привычный ритм — в одном дне.</p></header>
+ <div class="todaylayout">
+  <section class="focusbox"><p class="overline">Главный фокус · на этот период</p><h2 data-focus-title></h2><p class="muted tiny" data-focus-outcome></p><details class="focusselect"><summary class="tiny">Изменить фокус</summary><label class="tiny">Проект<select data-focus-select aria-label="Главный фокус"></select></label></details></section>
+  <div class="phasepath" aria-label="Этапы дня"></div>
+  <div class="daygrid"><section class="habitarea" aria-label="Стек ритуалов"><div class="between"><h2>Ритм дня</h2><span class="muted tiny" data-progress></span></div><div class="deck"><article class="habitcard" aria-label="Ритуал: свайп вправо — выполнено, влево — пропустить"><p class="statuslabel" data-card-phase></p><h2 data-card-title></h2><p class="muted" data-card-cue></p><span class="duration" data-card-duration></span></article></div><div class="actions"><button class="button" data-skip>← Пропустить</button><button class="button primary" data-done>Выполнено ✓</button></div><div class="between"><button class="button quiet" data-later>Позже</button><button class="button quiet" data-undo disabled>Отменить</button></div><p class="message" aria-live="polite" data-message>Свайп или кнопка — как тебе удобнее.</p></section>
+  <aside class="support"><div data-focus-action><p class="overline">Сегодня к главному</p><label class="focusstep"><input type="checkbox" data-step-check><span><span class="steptitle" data-step-title></span><br><span class="muted tiny">Один конкретный результат</span></span></label></div><div class="daylist" data-daylist></div><details class="assistant"><summary>Вместе с ассистентом</summary><p class="overline">Пример обзора</p><p class="tiny" data-assistant></p><button class="button" data-go-review>Открыть обзор</button></details></aside></div>
+ </div>
+</template>
+<template id="lde-routines">
+ <header class="pagehead"><p class="overline">Настроить под себя</p><h1>Мой ритм</h1><p class="muted">Собери цепочку, которую удобно проходить каждый день.</p></header>
+ <div class="between"><p class="muted tiny">Повторение: каждый день · без точного времени</p><button class="button" data-go-today>Пройти день →</button></div>
+ <div class="routinegroups" style="margin-top:22px" data-routinegroups></div>
+ <p class="message" aria-live="polite" data-routine-message>Порядок можно менять стрелками.</p>
+</template>
+<template id="lde-projects">
+ <header class="pagehead"><p class="overline">Направления и результаты</p><h1>Проекты</h1><p class="muted">У каждого проекта — понятный результат и следующий шаг.</p></header>
+ <div class="projectlist" data-projectlist></div><section class="projectdetail surface" data-projectdetail hidden aria-live="polite"></section>
+</template>
+<template id="lde-inbox">
+ <header class="pagehead"><p class="overline">Сохранить, разобраться позже</p><h1>Входящие</h1><p class="muted">Мысли, ссылки и идеи. Не всё должно сразу стать задачей.</p></header>
+ <form class="capture"><input type="text" required maxlength="240" aria-label="Новая мысль" placeholder="Что хочешь сохранить?"><button class="button primary" type="submit">Сохранить</button></form><div data-inboxlist></div><p class="message" data-inbox-message aria-live="polite"></p>
+</template>
+<template id="lde-review">
+ <header class="pagehead"><p class="overline">Остановиться и посмотреть</p><h1>Обзор</h1><p class="muted">Что получилось, что осталось открытым и с чего продолжить.</p></header>
+ <div class="reviewgrid"><section class="surface"><p class="overline">Главный фокус</p><h2 style="margin-top:10px" data-review-focus></h2><p data-review-step class="muted"></p></section><section class="surface"><p class="overline">Ритм этого дня</p><h2 style="margin-top:10px" data-review-count></h2><p class="muted tiny">Данные только за демонстрационный день. Для недельных закономерностей нужна история.</p></section><section class="full"><h2>Отметки дня</h2><ul class="reviewlist" data-review-list></ul></section><form class="full surface" data-reflection-form><h2>Одна мысль на завтра</h2><label><span class="muted tiny">Что стоит сохранить или изменить?</span><textarea maxlength="800" data-reflection placeholder="Например: выбрать время для шага к главной цели…"></textarea></label><button class="button primary" style="margin-top:12px">Сохранить заметку</button><p class="message" data-reflection-message aria-live="polite"></p></form></div>
+</template>
+<script>
+(() => {
+ const root=document.getElementById('life-design-exploration');
+ const navItems=[['today','Сегодня','sun'],['routines','Мой ритм','layers'],['projects','Проекты','flag'],['inbox','Входящие','inbox'],['review','Обзор','notebook-pen']];
+ const projects=[
+  {id:'career',name:'Подготовка к работе Junior Full Stack',area:'Карьера',outcome:'Уверенно объяснить свой проект на собеседовании',step:'Подготовить объяснение проекта · 20 минут',milestones:['Выбрать проект и его главный сценарий','Объяснить архитектуру своими словами','Провести пробное собеседование']},
+  {id:'lifeos',name:'Собрать свой Life OS',area:'Личный проект',outcome:'Пройти полный день в удобной системе',step:'Выбрать направление дизайна Life OS',milestones:['Согласовать ежедневный сценарий','Проверить прототип','Собрать первую рабочую версию']},
+  {id:'fitness',name:'Выстроить ритм тренировок',area:'Движение',outcome:'Подобрать выполнимое расписание занятий',step:'Посмотреть ближайшее занятие в Rhythm',milestones:['Определить дни и доступное время','Проверить расписание на практике','Обсудить, что стоит изменить']}
+ ];
+ let state={focus:'career',focusDone:{},selected:'water',steps:[
+  {id:'water',phase:'Утро',title:'Выпить стакан воды',cue:'После пробуждения · стакан уже стоит на кухне.',duration:'1 минута',status:'pending'},
+  {id:'wash',phase:'Утро',title:'Умыться и почистить зубы',cue:'После воды · перейти в ванную.',duration:'5 минут',status:'pending'},
+  {id:'move',phase:'Движение',title:'Тренировка по плану',cue:'После утренней рутины · занятие из Rhythm.',duration:'45 минут · Rhythm',status:'pending'},
+  {id:'work',phase:'Работа',title:'Выбрать первый рабочий шаг',cue:'Когда сел за стол · открыть проект и выбрать одну задачу.',duration:'2 минуты',status:'pending'},
+  {id:'evening',phase:'Вечер',title:'Завершить день и подготовиться ко сну',cue:'После вечерних дел · записать продолжение на завтра.',duration:'10 минут',status:'pending'}
+ ],inbox:[{id:'idea1',text:'Идея: собрать вопросы для пробного собеседования',moved:false},{id:'idea2',text:'Найти удобное время для вечернего чтения',moved:false}],reflection:'',pages:{cabinet:'today',route:'today',studio:'today'}};
+ const safe=s=>s&&Array.isArray(s.steps)&&s.steps.length>0&&s.steps.length<=25&&s.steps.every(x=>typeof x.id==='string'&&typeof x.title==='string'&&typeof x.phase==='string'&&['done','skipped','pending'].includes(x.status))&&Array.isArray(s.inbox)&&s.inbox.length<=30&&s.inbox.every(x=>typeof x.text==='string')&&s.focusDone&&typeof s.pages==='object';
+ function restore(saved){if(safe(saved))state={...state,...saved};}
+ restore(window.openai?.widgetState?.privateContent?.designs);
+ const apps=[...root.querySelectorAll('.product')];let undo=null;const selectedProject={};
+ function save(){window.openai?.setWidgetState?.({modelContent:{prototype:'Три направления Life OS',focus:projects.find(p=>p.id===state.focus)?.name||null,done:state.steps.filter(s=>s.status==='done').map(s=>s.title)},privateContent:{designs:state}})?.catch(()=>{});}
+ function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+ function button(text,cls,callback){const b=el('button',cls,text);b.type='button';b.onclick=callback;return b;}
+ function field(app,selector){return app.querySelector(selector);}
+ function current(){return state.steps.find(s=>s.id===state.selected);}
+ function next(from){const start=state.steps.findIndex(s=>s.id===from);for(let k=1;k<=state.steps.length;k++){const s=state.steps[(start+k+state.steps.length)%state.steps.length];if(s.status==='pending')return s.id;}return null;}
+ function go(app,page){state.pages[app.dataset.concept]=page;render(app);save();}
+ function refresh(){apps.forEach(render);}
+ function mark(status){const s=current();if(!s)return;undo={id:s.id,status:s.status};s.status=status;state.selected=next(s.id);refresh();save();}
+ function setupSwipe(card){let drag=null;function reset(){drag=null;card.classList.remove('dragging');card.style.transform='';}card.addEventListener('pointerdown',e=>{if(e.button!==0||!current())return;drag={x:e.clientX,y:e.clientY};card.setPointerCapture(e.pointerId);});card.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dy)>25&&Math.abs(dy)>Math.abs(dx)){reset();return;}if(Math.abs(dx)>8){card.classList.add('dragging');card.style.transform='translateX('+Math.max(-36,Math.min(36,dx*.3))+'px) rotate('+(dx/80)+'deg)';}});card.addEventListener('pointerup',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;reset();if(Math.abs(dx)>75&&Math.abs(dx)>Math.abs(dy)*1.5)mark(dx>0?'done':'skipped');});card.addEventListener('pointercancel',reset);card.addEventListener('lostpointercapture',reset);}
+ function fillToday(app){
+  const p=projects.find(p=>p.id===state.focus),s=current(),done=state.steps.filter(s=>s.status==='done').length;
+  field(app,'[data-day-title]').textContent={cabinet:'Место для главного',route:'Твой маршрут на сегодня',studio:'Сегодня в твоём ритме'}[app.dataset.concept];
+  field(app,'[data-focus-title]').textContent=p?p.name:'Сейчас без главного фокуса';field(app,'[data-focus-outcome]').textContent=p?'Ближайший результат: '+p.outcome:'Рутина и проекты остаются на месте.';
+  const select=field(app,'[data-focus-select]');const none=el('option','','Пока без фокуса');none.value='';select.append(none);projects.forEach(pr=>{const o=el('option','',pr.name);o.value=pr.id;select.append(o);});select.value=state.focus;select.onchange=()=>{state.focus=select.value;refresh();save();};
+  field(app,'[data-focus-action]').hidden=!p;if(p){field(app,'[data-step-title]').textContent=p.step;field(app,'[data-step-check]').checked=!!state.focusDone[p.id];field(app,'[data-step-check]').onchange=e=>{state.focusDone[p.id]=e.target.checked;refresh();save();};}
+  field(app,'[data-progress]').textContent=done+' из '+state.steps.length+' выполнено';
+  field(app,'[data-card-phase]').textContent=s?s.phase:'Ритм дня';field(app,'[data-card-title]').textContent=s?s.title:'Всё на сегодня отмечено';field(app,'[data-card-cue]').textContent=s?s.cue:'Любую отметку можно исправить, открыв этап дня.';field(app,'[data-card-duration]').textContent=s?(s.status==='pending'?s.duration:s.status==='done'?'Уже выполнено':'Отмечено как пропуск'):'День сохранён в примере';
+  field(app,'[data-done]').disabled=!s;field(app,'[data-skip]').disabled=!s;field(app,'[data-later]').disabled=state.steps.filter(s=>s.status==='pending').length<2;field(app,'[data-undo]').disabled=!undo;
+  field(app,'[data-done]').onclick=()=>mark('done');field(app,'[data-skip]').onclick=()=>mark('skipped');field(app,'[data-later]').onclick=()=>{state.selected=next(state.selected);refresh();save();};field(app,'[data-undo]').onclick=()=>{if(!undo)return;const old=state.steps.find(s=>s.id===undo.id);if(old){old.status=undo.status;state.selected=old.id;}undo=null;refresh();save();};
+  const phases=[...new Set(state.steps.map(s=>s.phase))];
+  phases.forEach((phase,index)=>{const steps=state.steps.filter(s=>s.phase===phase),first=steps.find(s=>s.status==='pending')||steps[0];const open=()=>{state.selected=first.id;refresh();save();};const row=button('','dayrow'+(s?.phase===phase?' active':''),open);const dot=el('span','point');dot.setAttribute('aria-hidden','true');row.append(dot,el('span','',phase),el('span','tiny',steps.filter(s=>s.status==='done').length+'/'+steps.length));field(app,'[data-daylist]').append(row);const path=button((index+1)+' · '+phase,'phasebutton'+(s?.phase===phase?' active':''),open);field(app,'.phasepath').append(path);});
+  field(app,'[data-assistant]').textContent=(p?(state.focusDone[p.id]?'Шаг к фокусу выполнен. Можно записать результат.':'Шаг к фокусу пока без отметки. Когда удобно выделить для него время?'):'Можно обсудить, какой проект сейчас важнее.')+' В рутине '+done+' выполнено, '+state.steps.filter(s=>s.status==='skipped').length+' пропущено. Без отметки не означает пропуск.';
+  field(app,'[data-go-review]').onclick=()=>go(app,'review');setupSwipe(field(app,'.habitcard'));
+ }
+ function fillRoutines(app){
+  field(app,'[data-go-today]').onclick=()=>go(app,'today');const phases=[...new Set(state.steps.map(s=>s.phase))];
+  phases.forEach(phase=>{const group=el('details','routinegroup');group.open=phase===phases[0];group.append(el('summary','',phase));const steps=state.steps.filter(s=>s.phase===phase);steps.forEach((s,j)=>{const row=el('div','routineitem');row.append(el('span','itemname',s.title));[-1,1].forEach(dir=>{const b=button(dir===-1?'↑':'↓','orderbutton',()=>{const other=steps[j+dir];if(!other)return;const i=state.steps.findIndex(x=>x.id===s.id),k=state.steps.findIndex(x=>x.id===other.id);[state.steps[i],state.steps[k]]=[state.steps[k],state.steps[i]];refresh();save();});b.disabled=!steps[j+dir];b.setAttribute('aria-label',(dir<0?'Поднять: ':'Опустить: ')+s.title);row.append(b);});group.append(row);});
+   const form=el('form','addform');const input=el('input');input.type='text';input.required=true;input.maxLength=100;input.placeholder='Добавить привычку…';input.setAttribute('aria-label','Новая привычка: '+phase);const submit=el('button','button','+');submit.setAttribute('aria-label','Добавить привычку: '+phase);submit.disabled=state.steps.length>=25;form.append(input,submit);form.onsubmit=e=>{e.preventDefault();const title=input.value.trim();if(!title||state.steps.length>=25)return;const id='habit-'+Date.now();const last=state.steps.map(s=>s.phase).lastIndexOf(phase);state.steps.splice(last+1,0,{id,phase,title,cue:'После предыдущего шага этой рутины.',duration:'Свой шаг',status:'pending'});if(!state.selected)state.selected=id;refresh();save();field(app,'[data-routine-message]').textContent='Добавлено в '+phase.toLowerCase()+': '+title;};group.append(form);field(app,'[data-routinegroups]').append(group);
+  });
+ }
+ function fillProjects(app){
+  projects.forEach(p=>{const b=button('','projectentry',()=>{selectedProject[app.dataset.concept]=p.id;fillProjectDetail(app,p);});b.append(el('span','overline',p.area),el('span','arrow','↗'),el('h2','',p.name),el('p','muted tiny',p.outcome));if(state.focus===p.id){const tag=el('span','tag','Главный фокус');tag.style.marginTop='14px';b.append(tag);}field(app,'[data-projectlist]').append(b);});const selected=projects.find(p=>p.id===selectedProject[app.dataset.concept]);if(selected)fillProjectDetail(app,selected);
+ }
+ function fillProjectDetail(app,p){const detail=field(app,'[data-projectdetail]');detail.hidden=false;detail.replaceChildren();detail.append(el('span','overline','Ближайший результат'),el('h2','',p.outcome));const milestones=el('div','milestones');p.milestones.forEach((m,i)=>{const row=el('div','milestone'+(i===0?' current':''));row.append(el('p','overline','Этап '+(i+1)),el('p','',m));milestones.append(row);});detail.append(milestones);detail.append(el('p','muted tiny','Следующий шаг: '+p.step));if(p.id==='lifeos'){state.inbox.filter(n=>n.moved).forEach(n=>{const note=el('p','tiny','Из входящих: '+n.text);note.style.marginTop='12px';detail.append(note);});}const actions=el('div','inline');actions.style.marginTop='18px';actions.append(button(state.focus===p.id?'Уже главный фокус':'Сделать главным фокусом','button primary',()=>{state.focus=p.id;refresh();save();}),button('Вернуться в день','button',()=>go(app,'today')));detail.append(actions);}
+ function fillInbox(app){const form=field(app,'.capture');form.onsubmit=e=>{e.preventDefault();const input=form.querySelector('input');if(!input.value.trim()||state.inbox.length>=30)return;state.inbox.unshift({id:'note-'+Date.now(),text:input.value.trim(),moved:false});refresh();save();};state.inbox.forEach(item=>{const row=el('article','inboxitem');row.append(el('p','',item.text));if(item.moved)row.append(el('span','tag','Связано с проектом Life OS'));else row.append(button('Связать с Life OS','button quiet',()=>{item.moved=true;refresh();save();}));field(app,'[data-inboxlist]').append(row);});}
+ function fillReview(app){const p=projects.find(p=>p.id===state.focus);field(app,'[data-review-focus]').textContent=p?p.name:'Фокус не выбран';field(app,'[data-review-step]').textContent=p?(state.focusDone[p.id]?'Шаг на сегодня выполнен':'Шаг на сегодня без отметки'):'';field(app,'[data-review-count]').textContent=state.steps.filter(s=>s.status==='done').length+' выполнено · '+state.steps.filter(s=>s.status==='skipped').length+' пропущено';state.steps.forEach(s=>field(app,'[data-review-list]').append(el('li','',s.title+' — '+({done:'выполнено',skipped:'пропущено',pending:'без отметки'}[s.status]))));field(app,'[data-reflection]').value=state.reflection;field(app,'[data-reflection-form]').onsubmit=e=>{e.preventDefault();state.reflection=field(app,'[data-reflection]').value.trim();save();field(app,'[data-reflection-message]').textContent='Заметка сохранена в примере.';};}
+ function render(app){
+  const page=navItems.some(n=>n[0]===state.pages[app.dataset.concept])?state.pages[app.dataset.concept]:'today';
+  const nav=field(app,'.navigation');nav.replaceChildren();navItems.forEach(([id,title,icon])=>{const b=button('','navbutton',()=>go(app,id));const i=el('i');i.dataset.lucide=icon;i.setAttribute('aria-hidden','true');b.append(i,el('span','',title));if(page===id)b.setAttribute('aria-current','page');nav.append(b);});
+  const content=field(app,'[data-content]');content.replaceChildren(root.querySelector('#lde-'+page).content.cloneNode(true));({today:fillToday,routines:fillRoutines,projects:fillProjects,inbox:fillInbox,review:fillReview}[page])(app);content.append(el('p','prototype-note','Пример данных · изменения общие для трёх дизайнов · приложения и живой ассистент не подключены'));if(globalThis.lucide)lucide.createIcons({attrs:{width:17,height:17}});
+ }
+ refresh();
+ if(globalThis.lucide)lucide.createIcons({attrs:{width:17,height:17}});
+ apps.forEach(app=>{const options={corners:18,spacing:28};if(globalThis.Tweak){const tweak=new Tweak({container:app,onChange:()=>{app.style.setProperty('--round',options.corners+'px');app.style.setProperty('--space',options.spacing+'px');}});tweak.addSlider(options,'corners',{label:'Скругление',min:4,max:28,unit:'px'});tweak.addSlider(options,'spacing',{label:'Поля страницы',min:18,max:36,unit:'px'});}});
+ window.addEventListener('openai:set_globals',e=>{const saved=e.detail?.globals?.widgetState?.privateContent?.designs;if(safe(saved)){restore(saved);undo=null;refresh();}});
+})();
+</script>
+</div>

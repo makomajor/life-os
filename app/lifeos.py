@@ -2546,7 +2546,7 @@ class LifeOSHandler(BaseHTTPRequestHandler):
             self._handle_error(exc)
 
 
-def main() -> None:
+def _main_unlocked() -> None:
     try:
         server = ThreadingHTTPServer(("127.0.0.1", PORT), LifeOSHandler)
     except OSError as exc:
@@ -2564,6 +2564,15 @@ def main() -> None:
         pass
     finally:
         server.server_close()
+
+
+def main() -> None:
+    try:
+        from .ownership import DatabaseLease
+    except ImportError:
+        from ownership import DatabaseLease
+    with DatabaseLease(DB_PATH):
+        _main_unlocked()
 
 
 if __name__ == "__main__":

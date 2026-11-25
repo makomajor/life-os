@@ -1,0 +1,1 @@
+{"type":"object","properties":{"reply":{"type":"string"},"decisions":{"type":"array","items":{"type":"string"}},"results":{"type":"array","items":{"type":"string"}},"next_actions":{"type":"array","items":{"type":"string"}}},"required":["reply","decisions","results","next_actions"],"additionalProperties":false}

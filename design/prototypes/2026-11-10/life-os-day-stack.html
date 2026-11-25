@@ -1,0 +1,159 @@
+<div id="los-day-stack">
+<style>
+#los-day-stack { color-scheme:light dark; --ds-bg:light-dark(#f6f7f3,#202521); --ds-panel:light-dark(#fff,#2b322c); --ds-text:light-dark(#25372b,#edf2e9); --ds-muted:light-dark(#647164,#b0bdae); --ds-line:light-dark(#dce3d7,#465045); --ds-green:light-dark(#365e40,#b0d8ab); --ds-tint:light-dark(#e7efdf,#354633); --ds-skip:light-dark(#815d3b,#e6bd91); --ds-shadow:light-dark(#27382512,#00000030); --ds-radius:22px; color:var(--ds-text); font:14px/1.5 system-ui,sans-serif; }
+#los-day-stack * { box-sizing:border-box; }
+#los-day-stack .window { background:var(--ds-bg); border:1px solid var(--ds-line); border-radius:20px; padding:0; overflow:hidden; }
+#los-day-stack .topbar { padding:20px 30px; border-bottom:1px solid var(--ds-line); display:flex; gap:24px; align-items:center; background:var(--ds-panel); }
+#los-day-stack .logo { font-size:20px; font-weight:650; letter-spacing:-.6px; }
+#los-day-stack .breadcrumb { color:var(--ds-muted); }
+#los-day-stack .page { padding:32px; }
+#los-day-stack h1 { margin:0; font-size:30px; letter-spacing:-.9px; font-weight:550; }
+#los-day-stack h2 { font-size:17px; font-weight:550; margin:0; }
+#los-day-stack h3 { font-size:27px; font-weight:550; letter-spacing:-.65px; margin:18px 0 8px; }
+#los-day-stack p { margin:0; }
+#los-day-stack .quiet { color:var(--ds-muted); }
+#los-day-stack .small { font-size:12px; }
+#los-day-stack .eyebrow { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--ds-muted); }
+#los-day-stack .intro { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:end; margin-bottom:28px; }
+#los-day-stack .bodygrid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(235px,1fr); gap:38px; }
+#los-day-stack .heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+#los-day-stack button { font:inherit; cursor:pointer; }
+#los-day-stack .button { border:1px solid var(--ds-line); border-radius:10px; background:var(--ds-panel); color:var(--ds-text); padding:10px 14px; min-height:44px; }
+#los-day-stack .button:disabled { opacity:.45; cursor:default; }
+#los-day-stack .positive { background:var(--ds-green); color:var(--ds-panel); border-color:var(--ds-green); }
+#los-day-stack .textbutton { background:none; border:0; color:var(--ds-muted); padding:8px 0; min-height:44px; text-decoration:underline; text-underline-offset:3px; }
+#los-day-stack .deck { position:relative; padding:0 0 45px; isolation:isolate; }
+#los-day-stack .under { position:absolute; left:13px; right:13px; bottom:25px; height:88px; border:1px solid var(--ds-line); background:var(--ds-tint); border-radius:var(--ds-radius); display:flex; align-items:end; padding:8px 18px; color:var(--ds-muted); font-size:11px; z-index:-1; }
+#los-day-stack .under.far { left:26px; right:26px; bottom:6px; background:var(--ds-bg); }
+#los-day-stack .current { position:relative; background:var(--ds-panel); border:1px solid var(--ds-line); border-radius:var(--ds-radius); padding:28px; min-height:292px; touch-action:pan-y; user-select:none; box-shadow:0 12px 25px var(--ds-shadow); }
+#los-day-stack .current.dragging { cursor:grabbing; }
+#los-day-stack .current .phase { display:flex; gap:10px; align-items:center; color:var(--ds-green); font-size:12px; }
+#los-day-stack .current .cue { color:var(--ds-muted); max-width:36ch; min-height:42px; }
+#los-day-stack .current .size { display:inline-block; background:var(--ds-tint); color:var(--ds-green); border-radius:6px; padding:4px 9px; margin-top:22px; font-size:12px; }
+#los-day-stack .gesture { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; color:var(--ds-muted); font-size:11px; margin-top:27px; }
+#los-day-stack .decision { position:absolute; right:22px; top:60px; color:var(--ds-green); background:var(--ds-tint); padding:8px 12px; border-radius:8px; opacity:0; pointer-events:none; }
+#los-day-stack .actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+#los-day-stack .secondary { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-top:4px; }
+#los-day-stack .message { min-height:40px; margin-top:10px; font-size:12px; color:var(--ds-muted); }
+#los-day-stack .daylist { display:grid; gap:0; margin-top:12px; }
+#los-day-stack .phasegroup { padding-bottom:13px; border-left:1px solid var(--ds-line); margin-left:7px; }
+#los-day-stack .phasetitle { display:flex; gap:10px; align-items:center; margin-left:-7px; margin-bottom:4px; }
+#los-day-stack .dot { width:13px; height:13px; background:var(--ds-bg); border:2px solid var(--ds-line); border-radius:50%; flex-shrink:0; }
+#los-day-stack .phasegroup.active .dot { border-color:var(--ds-green); background:var(--ds-green); }
+#los-day-stack .phasegroup.complete .dot { border-color:var(--ds-green); }
+#los-day-stack .phasecount { margin-left:auto; color:var(--ds-muted); font-size:11px; }
+#los-day-stack .dayitem { display:flex; align-items:center; width:calc(100% - 17px); margin-left:17px; text-align:left; gap:8px; padding:6px 9px; border:0; border-radius:7px; background:transparent; color:var(--ds-muted); font-size:12px; min-height:36px; }
+#los-day-stack .dayitem span:first-child { flex:1; }
+#los-day-stack .dayitem[aria-current="step"] { background:var(--ds-tint); color:var(--ds-text); }
+#los-day-stack .dayitem[data-status="done"] .result { color:var(--ds-green); }
+#los-day-stack .dayitem[data-status="skipped"] .result { color:var(--ds-skip); }
+#los-day-stack .result { font-size:11px; white-space:nowrap; }
+#los-day-stack .tasks { margin-top:26px; padding-top:20px; border-top:1px solid var(--ds-line); }
+#los-day-stack .task { display:flex; gap:10px; align-items:start; margin-top:14px; }
+#los-day-stack .task input { accent-color:var(--ds-green); margin-top:4px; }
+#los-day-stack .task:has(input:checked) span { text-decoration:line-through; color:var(--ds-muted); }
+#los-day-stack .footer { margin-top:20px; color:var(--ds-muted); font-size:11px; }
+#los-day-stack [hidden] { display:none !important; }
+@media(max-width:650px) { #los-day-stack .page { padding:24px 18px; } #los-day-stack .topbar { padding:16px 18px; } #los-day-stack .bodygrid { grid-template-columns:minmax(0,1fr); gap:24px; } #los-day-stack .current { padding:23px; } #los-day-stack .dayitem { min-height:44px; } }
+@media(prefers-reduced-motion:no-preference) { #los-day-stack .current:not(.dragging) { transition:transform .18s ease; } }
+</style>
+<div class="window" aria-label="Life OS — ритм дня">
+  <header class="topbar"><span class="logo">life os.</span><span class="breadcrumb">Сегодня / Ритм дня</span></header>
+  <main class="page">
+    <div class="intro"><div><p class="eyebrow">Вторник · 10 ноября</p><h1>День начинается с малого</h1></div><p class="quiet small" data-summary>0 выполнено · 8 впереди</p></div>
+    <div class="bodygrid">
+      <section aria-label="Стек ритуалов" data-editor>
+        <div class="heading"><h2>Ритм дня</h2><span class="quiet small" data-position>Шаг 1 из 8</span></div>
+        <div class="deck">
+          <div class="under far" aria-hidden="true" data-after></div><div class="under" aria-hidden="true" data-next></div>
+          <article class="current" aria-label="Текущий ритуал. Свайп вправо — выполнено, влево — пропустить">
+            <div class="phase"><i data-lucide="sunrise" aria-hidden="true"></i><span data-phase>Утренняя рутина</span></div>
+            <span class="decision" aria-hidden="true"></span>
+            <h3 data-title>Выпить стакан воды</h3><p class="cue" data-cue>После пробуждения · стакан уже стоит на кухне.</p>
+            <span class="size" data-size>Около 1 минуты</span>
+            <div class="gesture"><span>← Сегодня пропущу</span><span>Выполнено →</span></div>
+          </article>
+        </div>
+        <div class="actions"><button class="button" data-skip>← Пропустить</button><button class="button positive" data-done>Выполнено ✓</button></div>
+        <div class="secondary"><button class="textbutton" data-later>Вернуться позже</button><button class="textbutton" data-undo disabled>Отменить отметку</button></div>
+        <p class="message" aria-live="polite" data-message>Можно свайпнуть карточку или нажать кнопку.</p>
+      </section>
+      <aside>
+        <section aria-label="Вся последовательность дня" data-day-section><div class="heading"><h2>Весь день</h2><span class="quiet small">По порядку</span></div><div class="daylist" data-day></div></section>
+        <section class="tasks"><h2>Отдельные задачи</h2><label class="task"><input type="checkbox"><span>Подготовить объяснение проекта<br><small class="quiet">Карьера · 20 минут</small></span></label></section>
+      </aside>
+    </div>
+    <p class="footer">Пример ритуалов и порядка дня · отметки меняют только этот макет</p>
+  </main>
+</div>
+<script>
+(() => {
+  const root=document.getElementById('los-day-stack');
+  const steps=[
+    {phase:'Утренняя рутина',title:'Выпить стакан воды',cue:'После пробуждения · стакан уже стоит на кухне.',size:'Около 1 минуты'},
+    {phase:'Утренняя рутина',title:'Умыться и почистить зубы',cue:'После воды · перейти в ванную.',size:'Около 5 минут'},
+    {phase:'Утренняя рутина',title:'Немного размяться',cue:'После умывания · несколько привычных движений.',size:'Около 5 минут'},
+    {phase:'Тренировка',title:'Провести тренировку',cue:'После утренней рутины · занятие по плану Rhythm.',size:'Около 45 минут · Rhythm'},
+    {phase:'Начало работы',title:'Выбрать первый рабочий шаг',cue:'Когда сел за стол · открыть проект и выбрать одну задачу.',size:'Около 2 минут'},
+    {phase:'Вечерняя рутина',title:'Завершить рабочий день',cue:'После работы · сохранить результат и записать, с чего продолжить.',size:'Около 5 минут'},
+    {phase:'Вечерняя рутина',title:'Вечерний уход',cue:'После вечерних дел · умывание и привычный уход.',size:'Около 5 минут'},
+    {phase:'Подготовка ко сну',title:'Убрать телефон и подготовиться ко сну',cue:'После вечернего ухода · поставить телефон на зарядку подальше.',size:'Около 10 минут'}
+  ];
+  let states=steps.map(()=> 'pending'), selected=0, history=[];
+  const $=s=>root.querySelector(s);
+  const valid=a=>Array.isArray(a)&&a.length===steps.length&&a.every(v=>['pending','done','skipped'].includes(v));
+  function restore(data){if(valid(data?.states)){states=[...data.states];selected=Number.isInteger(data.selected)&&data.selected>=-1&&data.selected<steps.length?data.selected:states.indexOf('pending');history=[];}}
+  restore(window.openai?.widgetState?.privateContent);
+  function save(){window.openai?.setWidgetState?.({modelContent:{prototype:'Ритм дня',done:steps.filter((s,i)=>states[i]==='done').map(s=>s.title),skipped:steps.filter((s,i)=>states[i]==='skipped').map(s=>s.title)},privateContent:{states,selected}})?.catch(()=>{});}
+  const phases=[...new Set(steps.map(s=>s.phase))];
+  function nextPending(from){for(let offset=1;offset<=steps.length;offset++){const i=(from+offset+steps.length)%steps.length;if(states[i]==='pending')return i;}return -1;}
+  function render(){
+    const done=states.filter(s=>s==='done').length, skipped=states.filter(s=>s==='skipped').length, pending=steps.length-done-skipped;
+    $('[data-summary]').textContent=done+' выполнено'+(skipped?' · '+skipped+' пропущено':'')+' · '+pending+' впереди';
+    $('[data-position]').textContent=selected>=0?'Шаг '+(selected+1)+' из '+steps.length:'Все шаги отмечены';
+    const step=steps[selected];
+    $('[data-phase]').textContent=step?step.phase:'Ритм дня';
+    $('[data-title]').textContent=step?step.title:'На сегодня всё отмечено';
+    $('[data-cue]').textContent=step?step.cue:'Можно вернуться к любому шагу справа и исправить отметку.';
+    $('[data-size]').textContent=step?(states[selected]==='done'?'Уже выполнено · можно изменить':states[selected]==='skipped'?'Пропущено · можно изменить':step.size):done+' выполнено · '+skipped+' пропущено';
+    const upcoming=steps.map((s,i)=>i).filter(i=>states[i]==='pending'&&i!==selected);
+    const ni=selected>=0?nextPending(selected):-1;
+    $('[data-next]').textContent=ni>=0&&ni!==selected?'Дальше · '+steps[ni].title:'';
+    const ai=upcoming.find(i=>i!==ni);
+    $('[data-after]').textContent=ai!==undefined?'Затем · '+steps[ai].title:'';
+    $('.deck').style.paddingBottom=pending>1?'45px':'10px';
+    $('[data-next]').hidden=pending<=1;$('[data-after]').hidden=pending<=2;
+    $('[data-skip]').disabled=selected<0;$('[data-done]').disabled=selected<0;$('[data-later]').disabled=selected<0||pending<2;
+    $('[data-undo]').disabled=!history.length;
+    $('.gesture').hidden=selected<0;
+    const day=$('[data-day]');day.replaceChildren();
+    phases.forEach(phase=>{
+      const ids=steps.map((s,i)=>i).filter(i=>steps[i].phase===phase);
+      const group=document.createElement('div');group.className='phasegroup'+(ids.includes(selected)?' active':'')+(ids.every(i=>states[i]!=='pending')?' complete':'');
+      const head=document.createElement('div');head.className='phasetitle';const dot=document.createElement('span');dot.className='dot';dot.setAttribute('aria-hidden','true');
+      const name=document.createElement('span');name.textContent=phase;
+      const count=document.createElement('span');count.className='phasecount';count.textContent=ids.filter(i=>states[i]==='done').length+'/'+ids.length;
+      head.append(dot,name,count);group.append(head);
+      ids.forEach(i=>{const b=document.createElement('button');b.className='dayitem';b.dataset.status=states[i];if(i===selected)b.setAttribute('aria-current','step');
+        const title=document.createElement('span');title.textContent=steps[i].title;const status=document.createElement('span');status.className='result';status.textContent=states[i]==='done'?'✓ Сделано':states[i]==='skipped'?'− Пропуск':'○';
+        b.append(title,status);b.setAttribute('aria-label',steps[i].title+', '+(states[i]==='pending'?'без отметки':status.textContent));b.onclick=()=>{selected=i;render();save();$('[data-message]').textContent='Открыт шаг: '+steps[i].title;};group.append(b);
+      });day.append(group);
+    });
+  }
+  function mark(value){if(selected<0)return;history.push({states:[...states],selected});history=history.slice(-20);const title=steps[selected].title;states[selected]=value;selected=nextPending(selected);render();$('[data-message]').textContent=(value==='done'?'Выполнено: ':'Пропущено: ')+title;save();}
+  $('[data-done]').onclick=()=>mark('done');$('[data-skip]').onclick=()=>mark('skipped');
+  $('[data-later]').onclick=()=>{selected=nextPending(selected);render();$('[data-message]').textContent='Без отметки — можно вернуться позже.';save();};
+  $('[data-undo]').onclick=()=>{const prev=history.pop();if(!prev)return;states=prev.states;selected=prev.selected;render();$('[data-message]').textContent='Последняя отметка отменена.';save();};
+  const card=$('.current'), decision=$('.decision');let drag=null;
+  function resetDrag(){drag=null;card.classList.remove('dragging');card.style.transform='';decision.style.opacity=0;}
+  card.addEventListener('pointerdown',e=>{if(e.button!==0||selected<0)return;drag={x:e.clientX,y:e.clientY,id:e.pointerId};card.setPointerCapture(e.pointerId);});
+  card.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dy)>30&&Math.abs(dy)>Math.abs(dx)){resetDrag();return;}if(Math.abs(dx)<8)return;card.classList.add('dragging');const visual=Math.max(-90,Math.min(90,dx*.5));card.style.transform='translateX('+visual+'px) rotate('+(visual/22)+'deg)';decision.textContent=dx>0?'Выполнено ✓':'Пропустить';decision.style.opacity=Math.min(1,Math.abs(dx)/80);});
+  card.addEventListener('pointerup',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;resetDrag();if(Math.abs(dx)>75&&Math.abs(dx)>Math.abs(dy)*1.5)mark(dx>0?'done':'skipped');});
+  card.addEventListener('pointercancel',resetDrag);card.addEventListener('lostpointercapture',resetDrag);
+  window.addEventListener('openai:set_globals',e=>{const d=e.detail?.globals?.widgetState?.privateContent;if(valid(d?.states)){restore(d);render();}});
+  render();
+  const appearance={radius:22,showDay:true};
+  if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:()=>{root.style.setProperty('--ds-radius',appearance.radius+'px');$('[data-day-section]').hidden=!appearance.showDay;}});tweak.addSlider(appearance,'radius',{label:'Скругление карточек',min:8,max:30,unit:'px'});tweak.addToggle(appearance,'showDay',{label:'Показывать весь день'});}
+})();
+</script>
+</div>
