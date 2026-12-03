@@ -1,16 +1,17 @@
 # Life OS
 
-**10.11.2026: организация проектов и серверная архитектура.** Life OS, Rhythm и Fuel развиваются в отдельных приватных репозиториях аккаунта `makomajor`. Целевая интеграция — единый API на Mac с последующим переносом на домашний сервер; синхронизация пока не реализована. [Карта проектов и порядок работы](docs/PROJECT_ORGANIZATION.md), [актуальная архитектура](docs/APP_INTEGRATION.md).
+Life OS ist ein lokaler persönlicher Assistent für Tagesplanung, Routinen und Journaling.
 
-[Результаты организации, ссылки на репозитории и границы проверки](docs/ORGANIZATION_2026-11-10.md).
+**Stand auf `main`:** Die startbare Anwendung nutzt Python, SQLite und JavaScript. Der neuere FastAPI-Workspace mit ALPHA liegt im [offenen PR #1](https://github.com/makomajor/life-os/pull/1) und gehört noch nicht zu `main`.
 
-[Аудит MVP: полезные наработки, подтверждённые проблемы и следующий этап API](docs/MVP_REVIEW_2026-11-10.md).
+| Was suche ich? | Einstieg |
+| --- | --- |
+| Anwendung starten | [Schnellstart](#schnellstart) |
+| Module, Branches und nächste Schritte einordnen | [Projektkarte](docs/PROJECT_INDEX.md) |
+| Installation, API und Datensicherung verstehen | [Technische Dokumentation](docs/TECHNIK.md) |
+| Entscheidungen zur Integration und Git-Regeln nachlesen | [Integrationsarchitektur](docs/APP_INTEGRATION.md) · [Projektorganisation](docs/PROJECT_ORGANIZATION.md#правила-git-и-данных) |
 
-**02.11.2026: аудит и надёжность данных.** Уточнены фактическая реализация и стратегия развития; усилены импорт и восстановление, исправлены периоды проверки привычек. [Аудит, внесённые исправления и план интеграции с Rhythm / Fuel](docs/AUDIT_2026-11-02.md).
-
-**27.10.2026: быстрый ввод и настройка привычек.** Добавление действия по Enter, условия начала, следующий шаг занятия, причины пропуска и проверка небольших изменений с возможностью возврата. [Реализованные сценарии и хранение данных](docs/WORKFLOW_IMPLEMENTATION.md).
-
-Lokaler persönlicher Assistent für Ziele, Aufgaben, Routinen, Befinden, Ernährung, Training, Gewicht, Bücher und Notizen.
+Die geplante erste Integration verbindet Planner und Compass auf einem gemeinsamen Today-Bildschirm. Aufgaben lassen sich für heute auch ohne Projekt anlegen. Das ist eine Anforderung an die geplante Integration, keine Aussage zum aktuellen Stand auf `main`.
 
 ## Schnellstart
 
