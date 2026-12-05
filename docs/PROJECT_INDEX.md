@@ -25,7 +25,7 @@ Today zeigt Aufgaben und Gewohnheiten für einen Tag. Planner und Compass bleibe
 
 ## Git und Dokumentation
 
-- Ein Produkt pro Repository. Gemeinsame Schnittstellen und Architekturentscheidungen in Life OS festhalten.
+- In der Entwicklung ein Repository pro Modul. Gemeinsame Schnittstellen und Architekturentscheidungen bleiben in Life OS, dem [künftigen Monorepo](MONOREPO_FOUNDATION.md).
 - Kleine, thematisch abgegrenzte Branches und Pull Requests verwenden; vorhandene Historie nicht umschreiben. Änderungen an Produktcode von reiner Dokumentationspflege trennen.
 - Persönliche Datenbanken, Sicherungen, Exporte, Zugangsdaten und private Notizen bleiben außerhalb von Git.
 - Details und historische Bezugspunkte: [Organisation](PROJECT_ORGANIZATION.md#правила-git-и-данных) · [Bericht zur Organisation](ORGANIZATION_2026-11-10.md) · [MVP-Audit](MVP_REVIEW_2026-11-10.md) · [früherer Audit zur Datenhaltung](AUDIT_2026-11-02.md).
